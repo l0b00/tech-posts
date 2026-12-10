@@ -140,6 +140,12 @@ def main():
     if "--teste" in sys.argv:
         teste()
         return
+    # Checagem rapida do token a cada execucao (so registra no log; nao falha a execucao)
+    try:
+        conta = chamar("GET", IG_ID, {"fields": "username"})
+        print(f"Token OK: @{conta.get('username')}")
+    except ErroAPI as e:
+        print(f"AVISO token: {e}")
     agenda = json.loads(AGENDA.read_text(encoding="utf-8")) if AGENDA.exists() else []
     status = json.loads(STATUS.read_text(encoding="utf-8")) if STATUS.exists() else {}
     sha = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=RAIZ, text=True).strip()
