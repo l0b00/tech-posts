@@ -10,5 +10,10 @@
     "media_id": "18137395750668999",
     "link": "https://www.instagram.com/p/DgxC9kNDEbC/",
     "publicado_em": "2026-12-10T11:27:26+00:00"
+  },
+  "story ia exemplo de formato": {
+    "status": "erro",
+    "erro": "POST 17841476864574619/media -> HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AbPuc7M_1YO8WJ2Yku-pSTD\"}}",
+    "em": "2026-12-10T15:37:08+00:00"
   }
 }
