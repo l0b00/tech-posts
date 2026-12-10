@@ -2,7 +2,7 @@ name: Publicar no Instagram
 
 on:
   schedule:
-    - cron: "4-54/10 * * * *"     # confere a AGENDA a cada 10 min (pode atrasar em horários de pico)
+    - cron: "4,14,24,34,44,54 * * * *"     # confere a AGENDA a cada 10 min (pode atrasar em horários de pico)
     - cron: "23 11 * * 1"      # toda segunda: confere se o token continua valido
   workflow_dispatch:
     inputs:
