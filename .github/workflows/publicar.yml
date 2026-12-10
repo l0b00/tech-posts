@@ -1,0 +1,61 @@
+name: Publicar no Instagram
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"     # confere a AGENDA a cada 10 min (pode atrasar em horários de pico)
+    - cron: "23 11 * * 1"      # toda segunda: confere se o token continua valido
+  workflow_dispatch:
+    inputs:
+      teste:
+        description: "So testar token e conta (nao publica)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: publicar-instagram
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Testar token e conta
+        if: github.event_name == 'workflow_dispatch' && inputs.teste || github.event.schedule == '23 11 * * 1'
+        run: python3 scripts/publicar.py --teste
+
+      - name: Publicar itens vencidos
+        id: pub
+        if: "!(github.event_name == 'workflow_dispatch' && inputs.teste) && github.event.schedule != '23 11 * * 1'"
+        run: python3 scripts/publicar.py
+
+      - name: Salvar STATUS.json
+        if: always() && steps.pub.outcome != 'skipped'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- STATUS.json; then exit 0; fi
+          git add STATUS.json
+          git commit -m "Atualiza STATUS das publicações"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
+
+      - name: Abrir aviso (issue) se algo falhou
+        if: failure()
+        run: |
+          corpo="Execução: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          if [ -f "$RUNNER_TEMP/erros.txt" ]; then corpo="$corpo"$'\n\n```\n'"$(cat "$RUNNER_TEMP/erros.txt")"$'\n```'; fi
+          gh issue create --title "Falha na publicação do Instagram ($(date -u +%Y-%m-%d))" --body "$corpo" || true
