@@ -15,5 +15,11 @@
     "status": "erro",
     "erro": "POST 17841476864574619/media -> HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A_-lIPESsu2H6Lj6JCMpNNr\"}}",
     "em": "2026-12-10T16:32:53+00:00"
+  },
+  "post prompt resumo util": {
+    "status": "publicado",
+    "media_id": "17979171345177896",
+    "link": "https://www.instagram.com/p/DgyEr7zIU42/",
+    "publicado_em": "2026-12-10T21:02:15+00:00"
   }
 }
