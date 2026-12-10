@@ -144,7 +144,6 @@ def main():
     status = json.loads(STATUS.read_text(encoding="utf-8")) if STATUS.exists() else {}
     sha = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=RAIZ, text=True).strip()
     agora = datetime.now(timezone.utc)
-    mudou = False
     erros = []
     for item in sorted(agenda, key=lambda i: i["quando"]):
         if item["id"] in status:
@@ -152,10 +151,10 @@ def main():
         quando = datetime.fromisoformat(item["quando"])
         if quando > agora:
             continue
-        mudou = True
         if agora - quando > ATRASO_MAX:
             status[item["id"]] = {"status": "expirado", "obs": "passou mais de 6h do horario; nao publicado"}
             print(f"[expirado] {item['id']}")
+            STATUS.write_text(json.dumps(status, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             continue
         try:
             media_id, link = publicar_item(item, sha)
@@ -167,7 +166,7 @@ def main():
                                   "em": agora.isoformat(timespec="seconds")}
             erros.append(f"{item['id']}: {e}")
             print(f"[erro] {item['id']}: {e}")
-    if mudou:
+        # grava a cada item: se a execucao cair no meio, o que ja saiu fica registrado
         STATUS.write_text(json.dumps(status, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     if erros:
         Path(os.environ.get("RUNNER_TEMP", "/tmp"), "erros.txt").write_text("\n\n".join(erros), encoding="utf-8")

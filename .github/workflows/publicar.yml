@@ -14,6 +14,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write   # para o workflow disparar a proxima execucao (ciclo de 10 min)
 
 concurrency:
   group: publicar-instagram
@@ -40,6 +41,7 @@ jobs:
         run: python3 scripts/publicar.py
 
       - name: Salvar STATUS.json
+        id: salvar
         if: always() && steps.pub.outcome != 'skipped'
         run: |
           git config user.name "github-actions[bot]"
@@ -59,3 +61,26 @@ jobs:
           corpo="Execução: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
           if [ -f "$RUNNER_TEMP/erros.txt" ]; then corpo="$corpo"$'\n\n```\n'"$(cat "$RUNNER_TEMP/erros.txt")"$'\n```'; fi
           gh issue create --title "Falha na publicação do Instagram ($(date -u +%Y-%m-%d))" --body "$corpo" || true
+    outputs:
+      salvou: ${{ steps.salvar.outcome }}
+
+  # Ciclo: o agendamento (schedule) do GitHub nao estava disparando. Entao cada execucao
+  # normal espera ~9 min e dispara a proxima. Fica dentro do mesmo grupo de concorrencia,
+  # entao nunca roda mais de um ciclo em paralelo (execucoes extras ficam na fila e sao canceladas).
+  # Para parar o ciclo: Actions > Publicar no Instagram > "..." > Disable workflow.
+  proxima:
+    needs: publicar
+    # nao continua se nao conseguiu salvar o STATUS (evita publicar o mesmo item de novo)
+    if: >-
+      always() && needs.publicar.outputs.salvou != 'failure' &&
+      (github.event_name == 'workflow_dispatch' && !inputs.teste || github.event.schedule == '4,14,24,34,44,54 * * * *')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Esperar e disparar a proxima execucao
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep 540
+          gh api -X POST "repos/${{ github.repository }}/actions/workflows/publicar.yml/dispatches" \
+            -f ref=main -f 'inputs[teste]=false'
