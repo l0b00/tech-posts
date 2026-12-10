@@ -13,8 +13,11 @@ Post do feed (1080x1350):
 ]}
 Story (1080x1920): {"formato": "story", "slides": [{"tipo": "story", "rotulo": "...",
   "texto": "...", "apoio": "...", "codigo": "(opcional)", "linguagem": "(opcional)"}, ...]}
-  -> gera slide_N.jpg e story.mp4 (15s no total). Use 2 slides: 1 = gancho com contexto
-     ("Olha essa dica para ..."), 2 = a dica em si + por que funciona.
+  -> gera slide_N.jpg e story.mp4 (15s no total).
+  Preferido: 1 slide com "gancho" (frase de contexto, ex.: "Olha essa dica para ...") + "texto"
+  (a dica) + "codigo" + "apoio" (por que funciona), tudo junto na tela.
+  Quando a dica for longa demais para 1 tela: 2 slides; o 1o (gancho) fica 4s e o 2o o resto.
+  Cada slide aceita "duracao" (segundos) para ajustar.
 """
 import json
 import subprocess
@@ -239,7 +242,10 @@ def s_story(s, n, total):
         d.rounded_rectangle([x, y, x + wv + 44, y + 56], radius=28, fill=DESTAQUE)
         d.text((x + 22, y + 11), r, font=fo, fill=(255, 255, 255))
         y += 130
-    fo, ls, t = ajustar(d, s["texto"], titulo_f, W - 2 * M, 640, 84, 46, 1.15)
+    if s.get("gancho"):
+        fg, lg, tg = ajustar(d, s["gancho"], medio_f, W - 2 * M, 220, 46, 32, 1.3)
+        y = linhas(d, lg, fg, tg, y, SUAVE, 1.3, centro=True) + 36
+    fo, ls, t = ajustar(d, s["texto"], titulo_f, W - 2 * M, 560 if s.get("gancho") else 640, 84, 46, 1.15)
     y = linhas(d, ls, fo, t, y, TEXTO, 1.15, centro=True) + 50
     if s.get("codigo"):
         y = bloco_codigo(img, d, s["codigo"], s.get("linguagem", ""), y, 560) + 40
@@ -272,19 +278,29 @@ def main(caminho):
         dur = float(dados.get("duracao", 15))
         video = caminho.parent / "story.mp4"
         n = len(saidas)
-        cada = dur / n
+        # tempo de cada slide: usa "duracao" do slide se houver; senao o 1o (gancho) fica 4s
+        # e os demais dividem o restante.
+        tempos = [s_.get("duracao") for s_ in slides]
+        if n > 1 and tempos[0] is None:
+            tempos[0] = 4
+        livres = [i for i, t_ in enumerate(tempos) if t_ is None]
+        resto = max(dur - sum(t_ for t_ in tempos if t_ is not None), 2 * max(len(livres), 1))
+        for i in livres:
+            tempos[i] = resto / len(livres)
+        dur = sum(tempos)
         xf = 0.5
         cmd = ["ffmpeg", "-y", "-loglevel", "error"]
-        for sp in saidas:
-            cmd += ["-loop", "1", "-framerate", "30", "-t", f"{cada + xf:.2f}", "-i", str(sp)]
+        for sp, t_ in zip(saidas, tempos):
+            cmd += ["-loop", "1", "-framerate", "30", "-t", f"{t_ + xf:.2f}", "-i", str(sp)]
         cmd += ["-f", "lavfi", "-t", f"{dur:.2f}", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
         if n == 1:
             filtro = "[0:v]fade=t=in:st=0:d=0.6,format=yuv420p[v]"
         else:
-            partes, ant = [], "[0:v]"
+            partes, ant, acum = [], "[0:v]", 0.0
             for i in range(1, n):
+                acum += tempos[i - 1]
                 saida = f"[x{i}]"
-                partes.append(f"{ant}[{i}:v]xfade=transition=fade:duration={xf}:offset={cada * i:.2f}{saida}")
+                partes.append(f"{ant}[{i}:v]xfade=transition=fade:duration={xf}:offset={acum:.2f}{saida}")
                 ant = saida
             filtro = ";".join(partes) + f";{ant}fade=t=in:st=0:d=0.6,format=yuv420p[v]"
         cmd += ["-filter_complex", filtro, "-map", "[v]", "-map", f"{n}:a", "-t", f"{dur:.2f}",
