@@ -65,6 +65,18 @@ def chamar(metodo, caminho, params=None):
         raise ErroAPI(f"{metodo} {caminho} -> HTTP {e.code}: {corpo.replace(TOKEN, '***')}") from None
 
 
+def limitar_hashtags(legenda, maximo=5):
+    """O Instagram aceita no maximo 5 hashtags por post: mantem as 5 primeiras e remove o resto."""
+    import re
+    vistas = 0
+    def troca(m):
+        nonlocal vistas
+        vistas += 1
+        return m.group(0) if vistas <= maximo else ""
+    texto = re.sub(r"(?<!\w)#\w+", troca, legenda)
+    return re.sub(r"[ \t]{2,}", " ", texto).strip()
+
+
 def url_publica(caminho_rel, sha):
     partes = "/".join(urllib.parse.quote(p) for p in caminho_rel.split("/"))
     return f"https://raw.githubusercontent.com/{REPO}/{sha}/{partes}"
@@ -86,7 +98,7 @@ def esperar_pronto(container_id, limite_s=300):
 def publicar_item(item, sha):
     tipo = item["tipo"].upper()
     urls = [url_publica(m, sha) for m in item["midia"]]
-    legenda = item.get("legenda", "")
+    legenda = limitar_hashtags(item.get("legenda", ""))
     if tipo == "IMAGEM":
         c = chamar("POST", f"{IG_ID}/media", {"image_url": urls[0], "caption": legenda})["id"]
     elif tipo == "CARROSSEL":
