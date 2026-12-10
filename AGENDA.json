@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "id": "story ia perguntas antes",
+    "quando": "2026-12-10T00:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/ia perguntas antes/story.mp4"
+    ]
+  }
+]
