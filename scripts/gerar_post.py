@@ -12,7 +12,9 @@ Post do feed (1080x1350):
   {"tipo": "fim",     "texto": "Salve para consultar depois."}
 ]}
 Story (1080x1920): {"formato": "story", "slides": [{"tipo": "story", "rotulo": "...",
-  "texto": "...", "apoio": "...", "codigo": "(opcional)"}]}  -> gera slide_1.jpg e story.mp4 (15s)
+  "texto": "...", "apoio": "...", "codigo": "(opcional)", "linguagem": "(opcional)"}, ...]}
+  -> gera slide_N.jpg e story.mp4 (15s no total). Use 2 slides: 1 = gancho com contexto
+     ("Olha essa dica para ..."), 2 = a dica em si + por que funciona.
 """
 import json
 import subprocess
@@ -265,14 +267,30 @@ def main(caminho):
         img.save(out, "JPEG", quality=92)
         saidas.append(out)
     if dados.get("formato") == "story":
-        dur = int(dados.get("duracao", 15))
+        # Video de ~15s. Com 2+ slides, divide o tempo entre eles com transicao suave
+        # (ex.: slide 1 = gancho/contexto, slide 2 = a dica explicada).
+        dur = float(dados.get("duracao", 15))
         video = caminho.parent / "story.mp4"
-        subprocess.run([
-            "ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", "30", "-i", str(saidas[0]),
-            "-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100", "-t", str(dur),
-            "-vf", "fade=t=in:st=0:d=0.6,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast",
-            "-crf", "20", "-r", "30", "-c:a", "aac", "-b:a", "64k", "-shortest", "-movflags", "+faststart",
-            str(video)], check=True)
+        n = len(saidas)
+        cada = dur / n
+        xf = 0.5
+        cmd = ["ffmpeg", "-y", "-loglevel", "error"]
+        for sp in saidas:
+            cmd += ["-loop", "1", "-framerate", "30", "-t", f"{cada + xf:.2f}", "-i", str(sp)]
+        cmd += ["-f", "lavfi", "-t", f"{dur:.2f}", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
+        if n == 1:
+            filtro = "[0:v]fade=t=in:st=0:d=0.6,format=yuv420p[v]"
+        else:
+            partes, ant = [], "[0:v]"
+            for i in range(1, n):
+                saida = f"[x{i}]"
+                partes.append(f"{ant}[{i}:v]xfade=transition=fade:duration={xf}:offset={cada * i:.2f}{saida}")
+                ant = saida
+            filtro = ";".join(partes) + f";{ant}fade=t=in:st=0:d=0.6,format=yuv420p[v]"
+        cmd += ["-filter_complex", filtro, "-map", "[v]", "-map", f"{n}:a", "-t", f"{dur:.2f}",
+                "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", "30",
+                "-c:a", "aac", "-b:a", "64k", "-movflags", "+faststart", str(video)]
+        subprocess.run(cmd, check=True)
         saidas.append(video)
     for o in saidas:
         print(o)
