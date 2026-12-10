@@ -6,5 +6,45 @@
     "midia": [
       "stories/ia perguntas antes/story.mp4"
     ]
+  },
+  {
+    "id": "post ia inventa respostas",
+    "quando": "2026-12-10T08:00:00-03:00",
+    "tipo": "CARROSSEL",
+    "midia": [
+      "posts/ia inventa respostas/slide_1.jpg",
+      "posts/ia inventa respostas/slide_2.jpg",
+      "posts/ia inventa respostas/slide_3.jpg",
+      "posts/ia inventa respostas/slide_4.jpg",
+      "posts/ia inventa respostas/slide_5.jpg",
+      "posts/ia inventa respostas/slide_6.jpg",
+      "posts/ia inventa respostas/slide_7.jpg"
+    ],
+    "legenda": "Alucinação da IA: por que ela responde com toda a certeza… e erra?\n\nVocê pede um dado, uma lei ou uma função de código, e a IA entrega uma resposta linda, confiante e inventada. Isso acontece porque o modelo gera o texto mais provável, não consulta um banco de fatos. Quando falta informação, ele completa com algo que \"soa certo\".\n\nArraste para ver onde o risco é maior, o prompt que dá à IA permissão para dizer \"não sei\" e um passo a passo para conferir antes de usar.\n\nMande para aquele colega que copia a resposta da IA direto no relatório.\n\nVocê já caiu numa resposta inventada da IA? Conta aqui.\n\n#inteligenciaartificial #chatgpt #promptengineering #alucinacao #dicasdeia"
+  },
+  {
+    "id": "story ia exemplo de formato",
+    "quando": "2026-12-10T12:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/ia exemplo de formato/story.mp4"
+    ]
+  },
+  {
+    "id": "post prompt resumo util",
+    "quando": "2026-12-10T18:00:00-03:00",
+    "tipo": "IMAGEM",
+    "midia": [
+      "posts/prompt resumo util/slide_1.jpg"
+    ],
+    "legenda": "Prompt para resumir textos longos sem perder o que importa.\n\nPedir só \"resuma\" costuma gerar um texto menor, mas genérico, e justamente o prazo ou a decisão que você precisava some no meio. Quando você diz para quem é o resumo e o que extrair (ideia principal, pontos-chave e o que você precisa fazer), a IA separa o essencial do resto.\n\nServe para e-mails longos, atas de reunião, artigos e relatórios.\n\nSalve para usar no próximo e-mail gigante que cair na sua caixa.\n\nQual texto você mais precisa resumir no dia a dia?\n\n#inteligenciaartificial #prompt #produtividade #ianotrabalho #chatgpt"
+  },
+  {
+    "id": "story chamada alucinacao",
+    "quando": "2026-12-10T20:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/chamada alucinacao/story.mp4"
+    ]
   }
 ]

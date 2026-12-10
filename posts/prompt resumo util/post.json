@@ -1,0 +1,3 @@
+{"slides": [
+ {"tipo": "codigo", "titulo": "Pediu um resumo e a IA só encurtou o texto? Use este prompt:", "linguagem": "Prompt", "codigo": "Resuma o texto abaixo para\nalguém sem tempo:\n1. A ideia principal em 1 frase\n2. Os 3 pontos mais importantes\n3. O que eu preciso fazer\n   (prazos, decisões, tarefas)\n\n[cole o texto aqui]", "legenda": "\"Resuma\" sozinho gera um texto menor, mas genérico. Dizer para quem é e o que extrair faz a IA separar o essencial: decisões e prazos não somem no meio."}
+]}

@@ -5,3 +5,7 @@ Uma publicação por linha, a mais recente no fim. Usado para não repetir temas
 | Data | Horário | Formato | Pasta | Tema | Ideia central |
 |---|---|---|---|---|---|
 | 2026-12-10 | 00:30 | story | ia perguntas antes | IA: prompts | Pedir que a IA faça perguntas antes de responder |
+| 2026-12-10 | 08:00 | carrossel | ia inventa respostas | IA: conceitos | Alucinação: por que a IA inventa, onde o risco é maior, prompt "pode dizer não sei" e como conferir |
+| 2026-12-10 | 12:30 | story | ia exemplo de formato | IA: prompts | Mostrar um exemplo do formato desejado (few-shot) |
+| 2026-12-10 | 18:00 | imagem | prompt resumo util | IA no trabalho | Prompt de resumo estruturado: ideia principal, 3 pontos, o que fazer |
+| 2026-12-10 | 20:30 | story | chamada alucinacao | IA: conceitos | Chamada para o carrossel de alucinação do dia |

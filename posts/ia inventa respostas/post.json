@@ -1,0 +1,9 @@
+{"slides": [
+ {"tipo": "capa", "rotulo": "IA explicada", "titulo": "A IA te respondeu com toda a certeza… e estava errada?", "subtitulo": "Isso tem nome: alucinação. Entenda por que acontece e como se proteger."},
+ {"tipo": "texto", "titulo": "A situação", "corpo": "Você pede um dado, uma lei, um livro ou uma função de código.\n\nA IA responde rápido, bem escrito, cheia de confiança. Você confia, usa… e depois descobre que aquilo simplesmente não existe."},
+ {"tipo": "texto", "titulo": "Por que isso acontece", "corpo": "Um modelo de linguagem (LLM) não consulta um banco de fatos. Ele gera o texto mais provável, palavra por palavra.\n\nQuando falta informação, ele não para: completa com algo que \"soa certo\". O tom confiante não é sinal de que está correto."},
+ {"tipo": "texto", "titulo": "Onde o risco é maior", "corpo": "• Números, datas e estatísticas\n• Citações, artigos e links\n• Leis, regras e valores\n• Nomes de funções e bibliotecas de código\n• Fatos muito recentes ou muito específicos"},
+ {"tipo": "codigo", "titulo": "Dica: dê permissão para a IA dizer \"não sei\"", "linguagem": "Prompt", "codigo": "Responda só com o que você\ntem certeza. Se não souber,\ndiga \"não sei\". Separe o que\né fato do que é suposição.", "legenda": "Sem essa permissão, o modelo tende a preencher a lacuna. Com ela, ele sinaliza a dúvida em vez de inventar."},
+ {"tipo": "texto", "titulo": "Na prática", "corpo": "Pediu uma estatística para um relatório?\n\n1. Use o prompt acima\n2. Peça a fonte de cada número\n3. Abra a fonte e confira você mesmo\n\nSe a fonte não abre ou não diz aquilo, descarte o dado. Vale o mesmo para código: rode e teste antes de confiar."},
+ {"tipo": "fim", "texto": "Salve para consultar e mande para quem confia 100% na IA."}
+]}
