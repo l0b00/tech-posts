@@ -1,0 +1,3 @@
+{"slides": [
+ {"tipo": "codigo", "titulo": "Pediu ajuda com um erro e a IA deu uma resposta genérica? Use este prompt:", "linguagem": "Prompt", "codigo": "Estou com este erro em\n[linguagem e versão]:\n[cole a mensagem de erro]\n\nCódigo onde acontece:\n[cole o trecho]\n\nO que eu esperava: [...]\nO que já tentei: [...]\nExplique a causa antes\nde sugerir a correção.", "legenda": "Só o erro, sem contexto, faz a IA chutar. Com versão, código e o que você já tentou, ela vai direto à causa. E pedir a explicação primeiro te ensina a resolver sozinho da próxima vez."}
+]}

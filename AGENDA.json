@@ -46,5 +46,45 @@
     "midia": [
       "stories/chamada alucinacao/story.mp4"
     ]
+  },
+  {
+    "id": "post ia esquece a conversa",
+    "quando": "2026-12-11T08:00:00-03:00",
+    "tipo": "CARROSSEL",
+    "midia": [
+      "posts/ia esquece a conversa/slide_1.jpg",
+      "posts/ia esquece a conversa/slide_2.jpg",
+      "posts/ia esquece a conversa/slide_3.jpg",
+      "posts/ia esquece a conversa/slide_4.jpg",
+      "posts/ia esquece a conversa/slide_5.jpg",
+      "posts/ia esquece a conversa/slide_6.jpg",
+      "posts/ia esquece a conversa/slide_7.jpg"
+    ],
+    "legenda": "Janela de contexto: por que a IA esquece o que você pediu quando a conversa fica longa 🧠\n\nVocê explicou o projeto, as regras e o tom lá no começo. Dezenas de mensagens depois, a IA ignora o combinado e repete erros que você já corrigiu.\nNão é defeito: todo modelo tem um limite de texto que consegue considerar de uma vez, a janela de contexto. Quando a conversa passa disso, partes antigas são cortadas ou resumidas.\nA saída é simples: peça um resumo da conversa e recomece num chat novo só com o essencial.\n\nArraste para ver os sinais de que a conversa saturou e o prompt pronto para recomeçar ➡️\n\nSalve para a próxima conversa longa e mande para aquele colega que acha que a IA \"ficou burra\".\n\nVocê costuma abrir um chat novo para cada tarefa ou usa sempre a mesma conversa?\n\n#inteligenciaartificial #chatgpt #promptsia #dicasdeia #produtividade"
+  },
+  {
+    "id": "story ia revisa a resposta",
+    "quando": "2026-12-11T12:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/ia revisa a resposta/story.mp4"
+    ]
+  },
+  {
+    "id": "post prompt erro de codigo",
+    "quando": "2026-12-11T18:00:00-03:00",
+    "tipo": "IMAGEM",
+    "midia": [
+      "posts/prompt erro de codigo/slide_1.jpg"
+    ],
+    "legenda": "IA na programação: o prompt certo para pedir ajuda com um erro de código 💻\n\nColar só a mensagem de erro e perguntar \"por que não funciona?\" faz a IA chutar uma resposta genérica.\nQuando você informa a linguagem e a versão, o trecho de código, o que esperava e o que já tentou, ela tem o que precisa para ir direto à causa.\nE pedir a explicação antes da correção faz você entender o problema, em vez de só copiar e colar.\n\nSalve para usar no próximo bug e mande para aquele colega que vive travado em erro.\n\nQual foi o erro mais difícil que você já resolveu com ajuda da IA?\n\n#programacao #inteligenciaartificial #promptsia #dev #dicasdeprogramacao"
+  },
+  {
+    "id": "story chamada janela de contexto",
+    "quando": "2026-12-11T20:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/chamada janela de contexto/story.mp4"
+    ]
   }
 ]
