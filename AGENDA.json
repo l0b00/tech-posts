@@ -86,5 +86,15 @@
     "midia": [
       "stories/chamada janela de contexto/story.mp4"
     ]
+  },
+  {
+    "id": "reel prompt revisar texto",
+    "quando": "2026-12-12T10:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/prompt revisar texto/reel.mp4",
+      "reels/prompt revisar texto/capa.jpg"
+    ],
+    "legenda": "Prompt para revisar texto sem perder o seu jeito de escrever.\n\nQuando você pede só \"melhore este texto\", a IA não sabe o que é melhor para você. Aí ela reescreve tudo no estilo dela: palavras difíceis, frases longas e aquela cara de texto feito por robô.\n\nDizer o que manter (o seu tom), o que mudar (erros e repetições) e pedir que ela mostre o que mudou deixa você no controle: dá para aceitar ou recusar cada ajuste.\n\nSalve o prompt e mande para quem vive pedindo para a IA melhorar e-mails.\n\nQual texto você mais pede para a IA revisar?\n\n#inteligenciaartificial #chatgpt #prompts #produtividade #dicasdeia"
   }
 ]

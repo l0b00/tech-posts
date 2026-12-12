@@ -18,6 +18,14 @@ Story (1080x1920): {"formato": "story", "slides": [{"tipo": "story", "rotulo": "
   (a dica) + "codigo" + "apoio" (por que funciona), tudo junto na tela.
   Quando a dica for longa demais para 1 tela: 2 slides; o 1o (gancho) fica 4s e o 2o o resto.
   Cada slide aceita "duracao" (segundos) para ajustar.
+
+Reel (1080x1920, 18s, com a trilha): {"formato": "reel", "slides": [{"tipo": "reel",
+  "rotulo": "PROMPT", "gancho": "...", "texto": "...", "codigo": "(opcional)",
+  "linguagem": "(opcional)", "apoio": "...", "fim": "Mande para ..."}]}  ("gancho" e "texto" obrigatorios)
+  O gancho (ate ~40 letras) abre o video sozinho; depois o texto entra linha por linha, o codigo
+  aparece como se fosse digitado e o apoio (o porque) fecha. "fim" e a chamada para enviar.
+  Mude o tempo com "duracao": N (de 15 a 25). Gera reel.mp4 e capa.jpg (a capa e o gancho grande, para a grade do perfil).
+  Publique os dois: "midia": ["reels/<pasta>/reel.mp4", "reels/<pasta>/capa.jpg"].
 """
 import json
 import subprocess
@@ -37,7 +45,9 @@ DESTAQUE2 = (6, 182, 212)   # ciano
 CODIGO_BG = (30, 33, 45)
 CODIGO_TX = (226, 232, 240)
 
-FONTS = Path(__file__).resolve().parent.parent / "fonts"
+RAIZ = Path(__file__).resolve().parent.parent
+FONTS = RAIZ / "fonts"
+MUSICA = RAIZ / "musicas" / "trilha_iguana.m4a"  # feita pelo scripts/gerar_trilha.py, sem direitos de terceiros
 
 
 def f(nome, t):
@@ -259,12 +269,198 @@ TIPOS = {"capa": s_capa, "texto": s_texto, "codigo": s_codigo, "noticia": s_noti
          "fim": s_fim, "story": s_story}
 
 
+# ---------- Reel: o texto entra aos poucos. A tela do Instagram cobre o rodape e o lado direito,
+# entao tudo fica no miolo (que tambem e o pedaco que aparece na grade do perfil).
+MR = 120          # margem lateral do Reel
+TOPO_R = 200      # area segura: de TOPO_R ate BASE_R (abaixo disso ficam a legenda e o @)
+BASE_R = 1320
+
+
+def camada(ls, fo, cor, el=1.3):
+    """Linhas centralizadas num PNG transparente da largura do video."""
+    passo = int(fo.size * el)
+    img = Image.new("RGBA", (W, passo * len(ls) + fo.size // 2), (*cor, 0))
+    d = ImageDraw.Draw(img)
+    for i, l in enumerate(ls):
+        d.text(((W - d.textlength(l, font=fo)) / 2, i * passo), l, font=fo, fill=(*cor, 255))
+    return img
+
+
+def pilula_r(texto):
+    fo = medio_f(30)
+    d = ImageDraw.Draw(Image.new("RGB", (W, 10)))
+    wv = d.textlength(texto, font=fo)
+    img = Image.new("RGBA", (W, 60), (*DESTAQUE, 0))
+    d = ImageDraw.Draw(img)
+    x = (W - wv - 44) / 2
+    d.rounded_rectangle([x, 0, x + wv + 44, 56], radius=28, fill=(*DESTAQUE, 255))
+    d.text((x + 22, 11), texto, font=fo, fill=(255, 255, 255, 255))
+    return img
+
+
+def codigo_r(codigo, linguagem, alt_max):
+    """Cartao escuro (sem as linhas) e uma camada por linha, para entrarem como se fossem digitadas."""
+    d = ImageDraw.Draw(Image.new("RGB", (W, 10)))
+    larg = W - 2 * MR
+    ls = codigo.split("\n")
+    t = 34
+    for t in range(34, 20, -2):
+        if max(d.textlength(l, font=mono_f(t)) for l in ls) <= larg - 64 and len(ls) * t * 1.5 + 110 <= alt_max:
+            break
+    fo = mono_f(t)
+    passo = int(t * 1.5)
+    alt = len(ls) * passo + 100
+    cartao = Image.new("RGBA", (W, alt), (*CODIGO_BG, 0))
+    dc = ImageDraw.Draw(cartao)
+    dc.rounded_rectangle([MR, 0, W - MR, alt], radius=24, fill=(*CODIGO_BG, 255))
+    for i, c in enumerate([(255, 95, 86), (255, 189, 46), (39, 201, 63)]):
+        dc.ellipse([MR + 30 + i * 30, 28, MR + 48 + i * 30, 46], fill=(*c, 255))
+    if linguagem:
+        fl = medio_f(22)
+        dc.text((W - MR - 30 - dc.textlength(linguagem, font=fl), 24), linguagem, font=fl,
+                fill=(148, 163, 184, 255))
+    linhas_img = []
+    for i, l in enumerate(ls):
+        li = Image.new("RGBA", (W, passo), (*CODIGO_TX, 0))
+        ImageDraw.Draw(li).text((MR + 32, 0), l, font=fo, fill=(*CODIGO_TX, 255))
+        linhas_img.append((li, 76 + i * passo))
+    return cartao, linhas_img, alt
+
+
+def montar_reel(s, dur):
+    """Devolve as camadas: (imagem, y, entra, sai). sai=None fica ate o fim."""
+    d = ImageDraw.Draw(Image.new("RGB", (W, H)))
+    larg = W - 2 * MR
+    faixa = Image.new("RGBA", (W, 16), (*DESTAQUE, 255))
+    ImageDraw.Draw(faixa).rectangle([W * 2 // 3, 0, W, 16], fill=(*DESTAQUE2, 255))
+    camadas = [(faixa, 0, 0, None)]
+
+    # 1) gancho sozinho no meio da tela
+    fg, lg, tg = ajustar(d, s["gancho"], titulo_f, larg, 460, 92, 56, 1.15)
+    img = camada(lg, fg, TEXTO, 1.15)
+    camadas.append((img, int(H / 2 - 120 - img.height / 2), 0, 2.6))
+
+    # 2) o corpo: rotulo, texto, codigo e apoio, centralizados na area segura
+    partes = []  # (tipo, dados, altura)
+    if s.get("rotulo"):
+        partes.append(("rotulo", pilula_r(s["rotulo"].upper()), 60 + 50))
+    ft, lt, tt = ajustar(d, s["texto"], bold_f, larg, 300 if s.get("codigo") else 480, 64, 40, 1.2)
+    partes.append(("texto", (lt, ft, tt), int(len(lt) * tt * 1.2) + 50))
+    if s.get("codigo"):
+        cartao, lc, altc = codigo_r(s["codigo"], s.get("linguagem", ""), 480)
+        partes.append(("codigo", (cartao, lc), altc + 50))
+    if s.get("apoio"):
+        fa, la, ta = ajustar(d, s["apoio"], corpo_f, larg, 200, 36, 28, 1.4)
+        partes.append(("apoio", (la, fa, ta), int(len(la) * ta * 1.4) + 40))
+    fim = None
+    if s.get("fim"):
+        ff, lf, tf = ajustar(d, s["fim"], medio_f, larg, 110, 38, 30, 1.3)
+        fim = camada(lf, ff, DESTAQUE, 1.3)
+    total = sum(p[2] for p in partes) + (fim.height + 30 if fim else 0)
+    y = max(TOPO_R, int((TOPO_R + BASE_R) / 2 - total / 2))
+
+    quando = 2.9
+    for tipo, dd, alt in partes:
+        if tipo == "rotulo":
+            camadas.append((dd, y, quando, None))
+        elif tipo == "texto":
+            ls, fo, t = dd
+            passo = int(t * 1.2)
+            for i, l in enumerate(ls):
+                camadas.append((camada([l], fo, TEXTO, 1.2), y + i * passo, quando, None))
+                quando += 0.45
+        elif tipo == "codigo":
+            cartao, lc = dd
+            quando += 0.2
+            camadas.append((cartao, y, quando, None))
+            quando += 0.5
+            intervalo = min(0.6, 4.0 / max(len(lc), 1))
+            for li, dy in lc:
+                camadas.append((li, y + dy, quando, None))
+                quando += intervalo
+        elif tipo == "apoio":
+            ls, fo, t = dd
+            quando += 0.4
+            camadas.append((camada(ls, fo, SUAVE, 1.4), y, quando, None))
+            quando += 1.0
+        y += alt
+
+    # 3) a chamada final, logo abaixo do corpo
+    if fim:
+        camadas.append((fim, y + 30, max(quando + 0.5, dur - 4.5), None))
+    return camadas
+
+
+def capa_reel(s):
+    """Capa da grade: o rotulo e o gancho, grandes, no meio (o pedaco que a grade mostra)."""
+    capa = Image.new("RGB", (W, H), FUNDO)
+    d = ImageDraw.Draw(capa)
+    d.rectangle([0, 0, W, 16], fill=DESTAQUE)
+    d.rectangle([W * 2 // 3, 0, W, 16], fill=DESTAQUE2)
+    fg, lg, tg = ajustar(d, s["gancho"], titulo_f, W - 2 * MR, 520, 100, 60, 1.15)
+    alt = len(lg) * tg * 1.15
+    y = H / 2 - alt / 2 + (40 if s.get("rotulo") else 0)
+    if s.get("rotulo"):
+        p = pilula_r(s["rotulo"].upper())
+        capa.paste(p, (0, int(y - 110)), p)
+    linhas(d, lg, fg, tg, y, TEXTO, 1.15, centro=True)
+    return capa
+
+
+def faixa_de_audio(com_musica, dur):
+    """Entrada, filtro e taxa de som para o ffmpeg. Sem musica (ou sem o arquivo), faixa muda."""
+    if com_musica and MUSICA.exists():
+        return (["-i", str(MUSICA)],
+                ["-af", f"afade=t=in:st=0:d=0.5,afade=t=out:st={max(dur - 2, 0)}:d=2,apad"], "128k")
+    return ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"], [], "64k"
+
+
+def gerar_reel(s, dados, pasta):
+    import tempfile
+    dur = int(dados.get("duracao", 18))
+    camadas = montar_reel(s, dur)
+    capa_reel(s).save(pasta / "capa.jpg", "JPEG", quality=92)
+    with tempfile.TemporaryDirectory() as tmp:
+        cor = "0x%02X%02X%02X" % FUNDO
+        entradas = ["-f", "lavfi", "-i", f"color=c={cor}:s={W}x{H}:r=30:d={dur}"]
+        filtros, atual = ["[0:v]format=gbrp[v0]"], "v0"
+        for i, (img, y, entra, sai) in enumerate(camadas, 1):
+            png = Path(tmp) / f"c{i}.png"
+            img.save(png)
+            entradas += ["-loop", "1", "-framerate", "30", "-t", str(dur), "-i", str(png)]
+            efeito = "format=rgba"
+            if entra > 0:
+                efeito += f",fade=t=in:st={entra:.2f}:d=0.35:alpha=1"
+            if sai is not None:
+                efeito += f",fade=t=out:st={sai:.2f}:d=0.3:alpha=1"
+            filtros.append(f"[{i}:v]{efeito}[c{i}]")
+            filtros.append(f"[{atual}][c{i}]overlay=0:{y}:format=gbrp[v{i}]")
+            atual = f"v{i}"
+        filtros.append(f"[{atual}]scale=out_color_matrix=bt709:out_range=tv,format=yuv420p[v]")
+        audio, filtro, taxa = faixa_de_audio(dados.get("musica", True), dur)
+        video = pasta / "reel.mp4"
+        subprocess.run([
+            "ffmpeg", "-y", "-loglevel", "error", *entradas, *audio,
+            "-filter_complex", ";".join(filtros),
+            "-map", "[v]", "-map", f"{len(camadas) + 1}:a", "-t", str(dur), *filtro,
+            "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-r", "30", "-g", "60",
+            "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
+            "-c:a", "aac", "-b:a", taxa, "-movflags", "+faststart",
+            str(video),
+        ], check=True)
+    return [video, pasta / "capa.jpg"]
+
+
 def main(caminho):
     global W, H
     caminho = Path(caminho)
     dados = json.loads(caminho.read_text(encoding="utf-8"))
-    if dados.get("formato") == "story":
+    if dados.get("formato") in ("story", "reel"):
         W, H = 1080, 1920
+    if dados.get("formato") == "reel":
+        for o in gerar_reel(dados["slides"][0], dados, caminho.parent):
+            print(o)
+        return
     slides = dados["slides"]
     saidas = []
     for i, s in enumerate(slides, 1):

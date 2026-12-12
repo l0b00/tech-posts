@@ -1,0 +1,3 @@
+{"formato": "reel", "duracao": 18, "slides": [
+ {"tipo": "reel", "rotulo": "PROMPT", "gancho": "Pare de pedir \"melhore este texto\"", "texto": "Peça assim e o texto continua com a sua cara:", "linguagem": "Prompt", "codigo": "Revise o texto abaixo.\nMantenha o meu jeito de escrever.\nCorrija erros e corte repetições.\nNão use palavras difíceis.\nMostre o que mudou e por quê.\n[cole o texto aqui]", "apoio": "\"Melhore\" não diz o que é melhor, então a IA reescreve no estilo dela. Dizendo o que manter e o que mudar, o texto continua seu.", "fim": "Mande para quem vive pedindo para a IA melhorar e-mails."}
+]}

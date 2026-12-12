@@ -10,8 +10,9 @@ Cada item da AGENDA.json:
 {
   "id": "texto unico",
   "quando": "2026-12-10T18:00:00-03:00",
-  "tipo": "IMAGEM" | "CARROSSEL" | "STORY",
+  "tipo": "IMAGEM" | "CARROSSEL" | "STORY" | "REEL",
   "midia": ["posts/<pasta>/slide_1.jpg", ...]   (STORY: ["stories/<pasta>/story.mp4"])
+                                                 (REEL: ["reels/<pasta>/reel.mp4", "reels/<pasta>/capa.jpg"])
   "legenda": "texto"                              (nao usado em STORY)
 }
 O resultado (publicado / erro / expirado, link) vai para STATUS.json, nunca para a AGENDA,
@@ -113,6 +114,11 @@ def publicar_item(item, sha):
     elif tipo == "STORY":
         chave = "video_url" if urls[0].lower().endswith((".mp4", ".mov")) else "image_url"
         c = chamar("POST", f"{IG_ID}/media", {"media_type": "STORIES", chave: urls[0]})["id"]
+    elif tipo == "REEL":
+        params = {"media_type": "REELS", "video_url": urls[0], "caption": legenda, "share_to_feed": "true"}
+        if len(urls) > 1:
+            params["cover_url"] = urls[1]
+        c = chamar("POST", f"{IG_ID}/media", params)["id"]
     else:
         raise ErroAPI(f"tipo desconhecido: {tipo}")
     esperar_pronto(c)
