@@ -14,3 +14,7 @@ Uma publicação por linha, a mais recente no fim. Usado para não repetir temas
 | 2026-12-11 | 18:00 | imagem | prompt erro de codigo | IA na programação | Prompt para pedir ajuda com erro: versão, trecho, esperado, já tentado, explicar a causa antes |
 | 2026-12-11 | 20:30 | story | chamada janela de contexto | IA: conceitos | Chamada para o carrossel de janela de contexto do dia |
 | 2026-12-12 | 10:00 | reel | prompt revisar texto | IA: prompts | Prompt para revisar texto mantendo o jeito de escrever: o que manter, o que mudar, mostrar o que mudou |
+| 2026-12-12 | 08:00 | carrossel | o que nao colar na ia | IA: cuidados | Privacidade: o que nunca colar na IA, por que importa (histórico, treino, LGPD) e prompt com marcadores no lugar dos dados reais |
+| 2026-12-12 | 12:30 | story | resposta em tabela | IA: prompts | Pedir comparação de opções em tabela com recomendação para o seu caso |
+| 2026-12-12 | 18:00 | reel | chatgpt voz ao vivo | IA: notícias | ChatGPT troca as vozes Avançada/Padrão pelo GPT-Live (11/12): interromper, pensar em silêncio; prompt de simulação de entrevista |
+| 2026-12-12 | 20:30 | story | chamada chatgpt voz | IA: notícias | Chamada para o Reel da nova voz do ChatGPT |

@@ -1,0 +1,16 @@
+{
+ "formato": "reel",
+ "duracao": 20,
+ "slides": [
+  {
+   "tipo": "reel",
+   "rotulo": "NOTÍCIA",
+   "gancho": "A voz do ChatGPT mudou. E agora?",
+   "texto": "Desde 11/12, a voz do ChatGPT usa o GPT-Live: ele ouve e fala ao mesmo tempo, e você pode interromper.",
+   "codigo": "Simule uma entrevista para [vaga].\nUma pergunta por vez.\nMe interrompa se eu enrolar.",
+   "linguagem": "Prompt (fale em voz alta)",
+   "apoio": "Conversa mais natural deixa o treino de entrevista ou idioma mais real. Fonte: OpenAI.",
+   "fim": "Mande para quem está se preparando para uma entrevista."
+  }
+ ]
+}

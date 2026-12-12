@@ -1,100 +1,141 @@
 [
-  {
-    "id": "story ia perguntas antes",
-    "quando": "2026-12-10T00:30:00-03:00",
-    "tipo": "STORY",
-    "midia": [
-      "stories/ia perguntas antes/story.mp4"
-    ]
-  },
-  {
-    "id": "post ia inventa respostas",
-    "quando": "2026-12-10T08:00:00-03:00",
-    "tipo": "CARROSSEL",
-    "midia": [
-      "posts/ia inventa respostas/slide_1.jpg",
-      "posts/ia inventa respostas/slide_2.jpg",
-      "posts/ia inventa respostas/slide_3.jpg",
-      "posts/ia inventa respostas/slide_4.jpg",
-      "posts/ia inventa respostas/slide_5.jpg",
-      "posts/ia inventa respostas/slide_6.jpg",
-      "posts/ia inventa respostas/slide_7.jpg"
-    ],
-    "legenda": "Alucinação da IA: por que ela responde com toda a certeza… e erra?\n\nVocê pede um dado, uma lei ou uma função de código, e a IA entrega uma resposta linda, confiante e inventada. Isso acontece porque o modelo gera o texto mais provável, não consulta um banco de fatos. Quando falta informação, ele completa com algo que \"soa certo\".\n\nArraste para ver onde o risco é maior, o prompt que dá à IA permissão para dizer \"não sei\" e um passo a passo para conferir antes de usar.\n\nMande para aquele colega que copia a resposta da IA direto no relatório.\n\nVocê já caiu numa resposta inventada da IA? Conta aqui.\n\n#inteligenciaartificial #chatgpt #promptengineering #alucinacao #dicasdeia"
-  },
-  {
-    "id": "story ia exemplo de formato",
-    "quando": "2026-12-10T12:30:00-03:00",
-    "tipo": "STORY",
-    "midia": [
-      "stories/ia exemplo de formato/story.mp4"
-    ]
-  },
-  {
-    "id": "post prompt resumo util",
-    "quando": "2026-12-10T18:00:00-03:00",
-    "tipo": "IMAGEM",
-    "midia": [
-      "posts/prompt resumo util/slide_1.jpg"
-    ],
-    "legenda": "Prompt para resumir textos longos sem perder o que importa.\n\nPedir só \"resuma\" costuma gerar um texto menor, mas genérico, e justamente o prazo ou a decisão que você precisava some no meio. Quando você diz para quem é o resumo e o que extrair (ideia principal, pontos-chave e o que você precisa fazer), a IA separa o essencial do resto.\n\nServe para e-mails longos, atas de reunião, artigos e relatórios.\n\nSalve para usar no próximo e-mail gigante que cair na sua caixa.\n\nQual texto você mais precisa resumir no dia a dia?\n\n#inteligenciaartificial #prompt #produtividade #ianotrabalho #chatgpt"
-  },
-  {
-    "id": "story chamada alucinacao",
-    "quando": "2026-12-10T20:30:00-03:00",
-    "tipo": "STORY",
-    "midia": [
-      "stories/chamada alucinacao/story.mp4"
-    ]
-  },
-  {
-    "id": "post ia esquece a conversa",
-    "quando": "2026-12-11T08:00:00-03:00",
-    "tipo": "CARROSSEL",
-    "midia": [
-      "posts/ia esquece a conversa/slide_1.jpg",
-      "posts/ia esquece a conversa/slide_2.jpg",
-      "posts/ia esquece a conversa/slide_3.jpg",
-      "posts/ia esquece a conversa/slide_4.jpg",
-      "posts/ia esquece a conversa/slide_5.jpg",
-      "posts/ia esquece a conversa/slide_6.jpg",
-      "posts/ia esquece a conversa/slide_7.jpg"
-    ],
-    "legenda": "Janela de contexto: por que a IA esquece o que você pediu quando a conversa fica longa 🧠\n\nVocê explicou o projeto, as regras e o tom lá no começo. Dezenas de mensagens depois, a IA ignora o combinado e repete erros que você já corrigiu.\nNão é defeito: todo modelo tem um limite de texto que consegue considerar de uma vez, a janela de contexto. Quando a conversa passa disso, partes antigas são cortadas ou resumidas.\nA saída é simples: peça um resumo da conversa e recomece num chat novo só com o essencial.\n\nArraste para ver os sinais de que a conversa saturou e o prompt pronto para recomeçar ➡️\n\nSalve para a próxima conversa longa e mande para aquele colega que acha que a IA \"ficou burra\".\n\nVocê costuma abrir um chat novo para cada tarefa ou usa sempre a mesma conversa?\n\n#inteligenciaartificial #chatgpt #promptsia #dicasdeia #produtividade"
-  },
-  {
-    "id": "story ia revisa a resposta",
-    "quando": "2026-12-11T12:30:00-03:00",
-    "tipo": "STORY",
-    "midia": [
-      "stories/ia revisa a resposta/story.mp4"
-    ]
-  },
-  {
-    "id": "post prompt erro de codigo",
-    "quando": "2026-12-11T18:00:00-03:00",
-    "tipo": "IMAGEM",
-    "midia": [
-      "posts/prompt erro de codigo/slide_1.jpg"
-    ],
-    "legenda": "IA na programação: o prompt certo para pedir ajuda com um erro de código 💻\n\nColar só a mensagem de erro e perguntar \"por que não funciona?\" faz a IA chutar uma resposta genérica.\nQuando você informa a linguagem e a versão, o trecho de código, o que esperava e o que já tentou, ela tem o que precisa para ir direto à causa.\nE pedir a explicação antes da correção faz você entender o problema, em vez de só copiar e colar.\n\nSalve para usar no próximo bug e mande para aquele colega que vive travado em erro.\n\nQual foi o erro mais difícil que você já resolveu com ajuda da IA?\n\n#programacao #inteligenciaartificial #promptsia #dev #dicasdeprogramacao"
-  },
-  {
-    "id": "story chamada janela de contexto",
-    "quando": "2026-12-11T20:30:00-03:00",
-    "tipo": "STORY",
-    "midia": [
-      "stories/chamada janela de contexto/story.mp4"
-    ]
-  },
-  {
-    "id": "reel prompt revisar texto",
-    "quando": "2026-12-12T10:00:00-03:00",
-    "tipo": "REEL",
-    "midia": [
-      "reels/prompt revisar texto/reel.mp4",
-      "reels/prompt revisar texto/capa.jpg"
-    ],
-    "legenda": "Prompt para revisar texto sem perder o seu jeito de escrever.\n\nQuando você pede só \"melhore este texto\", a IA não sabe o que é melhor para você. Aí ela reescreve tudo no estilo dela: palavras difíceis, frases longas e aquela cara de texto feito por robô.\n\nDizer o que manter (o seu tom), o que mudar (erros e repetições) e pedir que ela mostre o que mudou deixa você no controle: dá para aceitar ou recusar cada ajuste.\n\nSalve o prompt e mande para quem vive pedindo para a IA melhorar e-mails.\n\nQual texto você mais pede para a IA revisar?\n\n#inteligenciaartificial #chatgpt #prompts #produtividade #dicasdeia"
-  }
+ {
+  "id": "story ia perguntas antes",
+  "quando": "2026-12-10T00:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/ia perguntas antes/story.mp4"
+  ]
+ },
+ {
+  "id": "post ia inventa respostas",
+  "quando": "2026-12-10T08:00:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/ia inventa respostas/slide_1.jpg",
+   "posts/ia inventa respostas/slide_2.jpg",
+   "posts/ia inventa respostas/slide_3.jpg",
+   "posts/ia inventa respostas/slide_4.jpg",
+   "posts/ia inventa respostas/slide_5.jpg",
+   "posts/ia inventa respostas/slide_6.jpg",
+   "posts/ia inventa respostas/slide_7.jpg"
+  ],
+  "legenda": "Alucinação da IA: por que ela responde com toda a certeza… e erra?\n\nVocê pede um dado, uma lei ou uma função de código, e a IA entrega uma resposta linda, confiante e inventada. Isso acontece porque o modelo gera o texto mais provável, não consulta um banco de fatos. Quando falta informação, ele completa com algo que \"soa certo\".\n\nArraste para ver onde o risco é maior, o prompt que dá à IA permissão para dizer \"não sei\" e um passo a passo para conferir antes de usar.\n\nMande para aquele colega que copia a resposta da IA direto no relatório.\n\nVocê já caiu numa resposta inventada da IA? Conta aqui.\n\n#inteligenciaartificial #chatgpt #promptengineering #alucinacao #dicasdeia"
+ },
+ {
+  "id": "story ia exemplo de formato",
+  "quando": "2026-12-10T12:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/ia exemplo de formato/story.mp4"
+  ]
+ },
+ {
+  "id": "post prompt resumo util",
+  "quando": "2026-12-10T18:00:00-03:00",
+  "tipo": "IMAGEM",
+  "midia": [
+   "posts/prompt resumo util/slide_1.jpg"
+  ],
+  "legenda": "Prompt para resumir textos longos sem perder o que importa.\n\nPedir só \"resuma\" costuma gerar um texto menor, mas genérico, e justamente o prazo ou a decisão que você precisava some no meio. Quando você diz para quem é o resumo e o que extrair (ideia principal, pontos-chave e o que você precisa fazer), a IA separa o essencial do resto.\n\nServe para e-mails longos, atas de reunião, artigos e relatórios.\n\nSalve para usar no próximo e-mail gigante que cair na sua caixa.\n\nQual texto você mais precisa resumir no dia a dia?\n\n#inteligenciaartificial #prompt #produtividade #ianotrabalho #chatgpt"
+ },
+ {
+  "id": "story chamada alucinacao",
+  "quando": "2026-12-10T20:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada alucinacao/story.mp4"
+  ]
+ },
+ {
+  "id": "post ia esquece a conversa",
+  "quando": "2026-12-11T08:00:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/ia esquece a conversa/slide_1.jpg",
+   "posts/ia esquece a conversa/slide_2.jpg",
+   "posts/ia esquece a conversa/slide_3.jpg",
+   "posts/ia esquece a conversa/slide_4.jpg",
+   "posts/ia esquece a conversa/slide_5.jpg",
+   "posts/ia esquece a conversa/slide_6.jpg",
+   "posts/ia esquece a conversa/slide_7.jpg"
+  ],
+  "legenda": "Janela de contexto: por que a IA esquece o que você pediu quando a conversa fica longa 🧠\n\nVocê explicou o projeto, as regras e o tom lá no começo. Dezenas de mensagens depois, a IA ignora o combinado e repete erros que você já corrigiu.\nNão é defeito: todo modelo tem um limite de texto que consegue considerar de uma vez, a janela de contexto. Quando a conversa passa disso, partes antigas são cortadas ou resumidas.\nA saída é simples: peça um resumo da conversa e recomece num chat novo só com o essencial.\n\nArraste para ver os sinais de que a conversa saturou e o prompt pronto para recomeçar ➡️\n\nSalve para a próxima conversa longa e mande para aquele colega que acha que a IA \"ficou burra\".\n\nVocê costuma abrir um chat novo para cada tarefa ou usa sempre a mesma conversa?\n\n#inteligenciaartificial #chatgpt #promptsia #dicasdeia #produtividade"
+ },
+ {
+  "id": "story ia revisa a resposta",
+  "quando": "2026-12-11T12:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/ia revisa a resposta/story.mp4"
+  ]
+ },
+ {
+  "id": "post prompt erro de codigo",
+  "quando": "2026-12-11T18:00:00-03:00",
+  "tipo": "IMAGEM",
+  "midia": [
+   "posts/prompt erro de codigo/slide_1.jpg"
+  ],
+  "legenda": "IA na programação: o prompt certo para pedir ajuda com um erro de código 💻\n\nColar só a mensagem de erro e perguntar \"por que não funciona?\" faz a IA chutar uma resposta genérica.\nQuando você informa a linguagem e a versão, o trecho de código, o que esperava e o que já tentou, ela tem o que precisa para ir direto à causa.\nE pedir a explicação antes da correção faz você entender o problema, em vez de só copiar e colar.\n\nSalve para usar no próximo bug e mande para aquele colega que vive travado em erro.\n\nQual foi o erro mais difícil que você já resolveu com ajuda da IA?\n\n#programacao #inteligenciaartificial #promptsia #dev #dicasdeprogramacao"
+ },
+ {
+  "id": "story chamada janela de contexto",
+  "quando": "2026-12-11T20:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada janela de contexto/story.mp4"
+  ]
+ },
+ {
+  "id": "post o que nao colar na ia",
+  "quando": "2026-12-12T08:00:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/o que nao colar na ia/slide_1.jpg",
+   "posts/o que nao colar na ia/slide_2.jpg",
+   "posts/o que nao colar na ia/slide_3.jpg",
+   "posts/o que nao colar na ia/slide_4.jpg",
+   "posts/o que nao colar na ia/slide_5.jpg",
+   "posts/o que nao colar na ia/slide_6.jpg",
+   "posts/o que nao colar na ia/slide_7.jpg"
+  ],
+  "legenda": "Privacidade na IA: o que nunca colar no ChatGPT (e como pedir a mesma ajuda sem expor ninguém) 🔒\n\nNa correria, é comum colar a planilha de clientes, o contrato ou o print da conversa e pedir \"organiza isso para mim\".\nSó que esse texto sai do seu computador e pode ficar salvo no histórico da conta e, dependendo da ferramenta e das configurações, ser usado para treinar modelos.\nA boa notícia: a IA quase nunca precisa do dado real. Troque nomes e números por marcadores como [CLIENTE] e [VALOR] e preencha depois.\n\nArraste para ver a lista do que não colar e o prompt com marcadores 👉\n\nSalve e mande para aquele colega que cola a planilha inteira no chat.\n\nVocê já colou na IA algo que depois achou que não devia?\n\n#inteligenciaartificial #privacidade #chatgpt #lgpd #dicasdeia"
+ },
+ {
+  "id": "reel prompt revisar texto",
+  "quando": "2026-12-12T10:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/prompt revisar texto/reel.mp4",
+   "reels/prompt revisar texto/capa.jpg"
+  ],
+  "legenda": "Prompt para revisar texto sem perder o seu jeito de escrever.\n\nQuando você pede só \"melhore este texto\", a IA não sabe o que é melhor para você. Aí ela reescreve tudo no estilo dela: palavras difíceis, frases longas e aquela cara de texto feito por robô.\n\nDizer o que manter (o seu tom), o que mudar (erros e repetições) e pedir que ela mostre o que mudou deixa você no controle: dá para aceitar ou recusar cada ajuste.\n\nSalve o prompt e mande para quem vive pedindo para a IA melhorar e-mails.\n\nQual texto você mais pede para a IA revisar?\n\n#inteligenciaartificial #chatgpt #prompts #produtividade #dicasdeia"
+ },
+ {
+  "id": "story resposta em tabela",
+  "quando": "2026-12-12T12:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/resposta em tabela/story.mp4"
+  ]
+ },
+ {
+  "id": "reel chatgpt voz ao vivo",
+  "quando": "2026-12-12T18:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/chatgpt voz ao vivo/reel.mp4",
+   "reels/chatgpt voz ao vivo/capa.jpg"
+  ],
+  "legenda": "ChatGPT: o modo de voz mudou, e isso deixa o treino de entrevista muito mais real 🎙️\n\nDesde 11 de dezembro, a voz do ChatGPT passou a usar o GPT-Live no lugar das vozes Avançada e Padrão.\nA diferença: ele ouve e fala ao mesmo tempo. Você pode interromper no meio da resposta, ele dá aqueles \"aham\" de conversa e espera em silêncio enquanto você pensa.\nNa prática, isso deixa simulações de entrevista e treino de idioma bem mais parecidos com uma conversa de verdade. Teste o prompt do vídeo falando em voz alta.\n\nMande para quem está se preparando para uma entrevista.\n\nVocê usa o modo de voz ou prefere digitar?\n\nFonte: Central de Ajuda da OpenAI\n\n#chatgpt #inteligenciaartificial #entrevistadeemprego #novidadesia #dicasdeia"
+ },
+ {
+  "id": "story chamada chatgpt voz",
+  "quando": "2026-12-12T20:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada chatgpt voz/story.mp4"
+  ]
+ }
 ]
