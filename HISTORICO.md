@@ -18,3 +18,8 @@ Uma publicação por linha, a mais recente no fim. Usado para não repetir temas
 | 2026-12-12 | 12:30 | story | resposta em tabela | IA: prompts | Pedir comparação de opções em tabela com recomendação para o seu caso |
 | 2026-12-12 | 18:00 | reel | chatgpt voz ao vivo | IA: notícias | ChatGPT troca as vozes Avançada/Padrão pelo GPT-Live (11/12): interromper, pensar em silêncio; prompt de simulação de entrevista |
 | 2026-12-12 | 20:30 | story | chamada chatgpt voz | IA: notícias | Chamada para o Reel da nova voz do ChatGPT |
+| 2026-12-13 | 08:00 | carrossel | prompt em 4 partes | IA: prompts | Estrutura de prompt em 4 partes (contexto, tarefa, formato, limites), modelo pronto e antes/depois |
+| 2026-12-13 | 10:00 | reel | ia professor particular | IA nos estudos | Prompt para a IA explicar e depois testar com 3 perguntas, corrigindo os erros |
+| 2026-12-13 | 12:30 | story | ia advogado do diabo | IA: prompts | Pedir que a IA argumente contra a sua decisão para achar riscos |
+| 2026-12-13 | 18:00 | reel | chatgpt novo modelo astra | IA: notícias | GPT-6.3 Astra (11/12): entende áudio e vídeo direto, 3x mais uso nos planos pagos |
+| 2026-12-13 | 20:30 | story | chamada gpt astra | IA: notícias | Chamada para o Reel do GPT-6.3 Astra |

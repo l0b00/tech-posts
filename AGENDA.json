@@ -137,5 +137,56 @@
   "midia": [
    "stories/chamada chatgpt voz/story.mp4"
   ]
+ },
+ {
+  "id": "post prompt em 4 partes",
+  "quando": "2026-12-13T08:00:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/prompt em 4 partes/slide_1.jpg",
+   "posts/prompt em 4 partes/slide_2.jpg",
+   "posts/prompt em 4 partes/slide_3.jpg",
+   "posts/prompt em 4 partes/slide_4.jpg",
+   "posts/prompt em 4 partes/slide_5.jpg",
+   "posts/prompt em 4 partes/slide_6.jpg",
+   "posts/prompt em 4 partes/slide_7.jpg"
+  ],
+  "legenda": "Prompt melhor em 4 partes: o modelo que acaba com as respostas genéricas da IA ✍️\n\nVocê pede \"faça um post sobre o nosso produto\" e recebe um texto bonito, vago e que serviria para qualquer empresa.\nA IA não sabe quem você é, para quem é o texto nem o que vai fazer com ele, então ela chuta o meio-termo.\nA solução é simples: contexto, tarefa, formato e limites. Uma frase para cada parte já muda o resultado.\n\nArraste para ver o modelo pronto e um antes e depois 👉\n\nSalve o modelo e mande para quem ainda escreve prompt de uma linha.\n\nQual pedido para a IA sempre te devolve uma resposta genérica?\n\n#prompts #inteligenciaartificial #chatgpt #dicasdeia #produtividade"
+ },
+ {
+  "id": "reel ia professor particular",
+  "quando": "2026-12-13T10:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/ia professor particular/reel.mp4",
+   "reels/ia professor particular/capa.jpg"
+  ],
+  "legenda": "Prompt para estudar com IA: ela explica e depois te testa 📚\n\nReler o material várias vezes dá a sensação de que você aprendeu, mas na hora da prova o conteúdo some.\nO que fixa de verdade é ter que responder. Com esse prompt, a IA explica o assunto de forma simples, faz 3 perguntas, uma por vez, e corrige mostrando onde você errou.\nAssim você descobre o que ainda não entendeu antes da prova, não durante.\n\nMande para quem está estudando para prova ou concurso.\n\nQual assunto você testaria primeiro?\n\n#estudos #inteligenciaartificial #prompts #concursos #dicasdeia"
+ },
+ {
+  "id": "story ia advogado do diabo",
+  "quando": "2026-12-13T12:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/ia advogado do diabo/story.mp4"
+  ]
+ },
+ {
+  "id": "reel chatgpt novo modelo astra",
+  "quando": "2026-12-13T18:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/chatgpt novo modelo astra/reel.mp4",
+   "reels/chatgpt novo modelo astra/capa.jpg"
+  ],
+  "legenda": "ChatGPT tem modelo novo: o GPT-6.3 Astra entende áudio e vídeo direto 🎧\n\nA OpenAI lançou o GPT-6.3 Astra em 11 de dezembro, para os planos Plus, Pro, Business, Edu e Enterprise.\nA grande mudança: pela primeira vez o modelo percebe som e movimento direto, sem transformar tudo em texto antes. Por isso ele capta tom de voz e sons de fundo que uma transcrição perderia.\nPara quem assina Plus, Pro ou Business, o limite de uso é 3 vezes maior que o do GPT-6.2 Astra.\n\nMande para quem paga o ChatGPT e ainda não viu.\n\nO que você mandaria primeiro para ele analisar: um áudio ou um vídeo?\n\nFonte: OpenAI (anúncio oficial) e MacRumors\n\n#chatgpt #openai #inteligenciaartificial #novidadesia #dicasdeia"
+ },
+ {
+  "id": "story chamada gpt astra",
+  "quando": "2026-12-13T20:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada gpt astra/story.mp4"
+  ]
  }
 ]

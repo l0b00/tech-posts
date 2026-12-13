@@ -1,0 +1,3 @@
+{"formato": "reel", "duracao": 18, "slides": [
+ {"tipo": "reel", "rotulo": "PROMPT", "gancho": "Você lê, lê e não fixa nada?", "texto": "Use a IA como professor que explica e depois te testa:", "linguagem": "Prompt", "codigo": "Explique [assunto] de forma simples,\ncom um exemplo do dia a dia.\nDepois me faça 3 perguntas,\numa por vez, e espere a resposta.\nCorrija e explique onde errei.", "apoio": "Responder perguntas fixa muito mais do que reler. E a correção mostra exatamente o que você ainda não entendeu.", "fim": "Mande para quem está estudando para prova ou concurso."}
+]}
