@@ -23,3 +23,8 @@ Uma publicação por linha, a mais recente no fim. Usado para não repetir temas
 | 2026-12-13 | 12:30 | story | ia advogado do diabo | IA: prompts | Pedir que a IA argumente contra a sua decisão para achar riscos |
 | 2026-12-13 | 18:00 | reel | chatgpt novo modelo astra | IA: notícias | GPT-6.3 Astra (11/12): entende áudio e vídeo direto, 3x mais uso nos planos pagos |
 | 2026-12-13 | 20:30 | story | chamada gpt astra | IA: notícias | Chamada para o Reel do GPT-6.3 Astra |
+| 2026-12-14 | 08:00 | carrossel | o que e agente de ia | IA: conceitos | Agente de IA x chat: como funciona (objetivo, etapas, ferramentas, conferência), modelo de pedido com "não faça sem perguntar", exemplo e cuidados |
+| 2026-12-14 | 10:00 | reel | prompt formula excel | IA no trabalho | Prompt para a IA montar fórmula do Excel descrevendo as colunas e pedindo explicação de cada parte |
+| 2026-12-14 | 12:30 | story | ia tres versoes | IA: prompts | Pedir 3 versões bem diferentes e qual a IA usaria |
+| 2026-12-14 | 18:00 | reel | gemini nano banana 3 | IA: notícias | Nano Banana 3 (8/12) no app Gemini: edição em camadas, isolar objetos e fundo transparente |
+| 2026-12-14 | 20:30 | story | chamada nano banana 3 | IA: notícias | Chamada para o Reel do Nano Banana 3 |

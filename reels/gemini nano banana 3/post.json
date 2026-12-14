@@ -1,0 +1,3 @@
+{"formato": "reel", "duracao": 18, "slides": [
+ {"tipo": "reel", "rotulo": "NOTÍCIA", "gancho": "O Gemini agora edita imagem em camadas", "texto": "O Nano Banana 3 (8/12) separa fundo, objetos e texto para você editar cada parte.", "linguagem": "Prompt", "codigo": "Tire o fundo desta foto\ne deixe transparente.", "apoio": "Dá para trocar uma cor ou tirar o fundo sem refazer a imagem inteira, direto no app Gemini. Fonte: 9to5Google.", "fim": "Mande para quem faz arte para redes sociais."}
+]}

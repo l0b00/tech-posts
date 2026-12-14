@@ -188,5 +188,57 @@
   "midia": [
    "stories/chamada gpt astra/story.mp4"
   ]
+ },
+ {
+  "id": "post o que e agente de ia",
+  "quando": "2026-12-14T08:00:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/o que e agente de ia/slide_1.jpg",
+   "posts/o que e agente de ia/slide_2.jpg",
+   "posts/o que e agente de ia/slide_3.jpg",
+   "posts/o que e agente de ia/slide_4.jpg",
+   "posts/o que e agente de ia/slide_5.jpg",
+   "posts/o que e agente de ia/slide_6.jpg",
+   "posts/o que e agente de ia/slide_7.jpg",
+   "posts/o que e agente de ia/slide_8.jpg"
+  ],
+  "legenda": "Agente de IA: o que é, como funciona e como delegar uma tarefa sem dor de cabeça 🤖\n\nVocê pede ao chat um roteiro de viagem e recebe uma lista. Pesquisar, comparar e montar a planilha continua sendo trabalho seu.\nUm agente de IA tenta fazer essa parte também: recebe um objetivo, divide em etapas, usa ferramentas como busca na web e arquivos, confere o resultado e te entrega pronto.\nO segredo para usar bem é dizer o objetivo, o que ele pode usar e, principalmente, o que ele não pode fazer sem te perguntar.\n\nArraste para ver o modelo de pedido, um exemplo prático e os cuidados 👉\n\nSalve o modelo e mande para quem ainda acha que IA só serve para conversar.\n\nQue tarefa chata você delegaria primeiro para um agente?\n\n#agentesdeia #inteligenciaartificial #iasemmisterio #produtividade #dicasdeia"
+ },
+ {
+  "id": "reel prompt formula excel",
+  "quando": "2026-12-14T10:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/prompt formula excel/reel.mp4",
+   "reels/prompt formula excel/capa.jpg"
+  ],
+  "legenda": "Prompt para fórmula do Excel: descreva a planilha e deixe a IA montar 📊\n\nPedir só \"me dá uma fórmula de soma por mês\" costuma gerar fórmula apontando para a coluna errada.\nQuando você diz o que tem em cada coluna e o resultado que quer, a IA acerta as referências de primeira.\nE pedindo para explicar cada parte, você aprende a ajustar sozinho na próxima vez.\n\nMande para aquele colega que sofre com PROCV.\n\nQual fórmula você mais trava no Excel?\n\n#excel #prompts #inteligenciaartificial #planilhas #dicasdeia"
+ },
+ {
+  "id": "story ia tres versoes",
+  "quando": "2026-12-14T12:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/ia tres versoes/story.mp4"
+  ]
+ },
+ {
+  "id": "reel gemini nano banana 3",
+  "quando": "2026-12-14T18:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/gemini nano banana 3/reel.mp4",
+   "reels/gemini nano banana 3/capa.jpg"
+  ],
+  "legenda": "Gemini: o novo Nano Banana 3 edita imagem em camadas 🍌\n\nO Google lançou em 8 de dezembro o Nano Banana 3, novo modelo de imagem que já está no app Gemini.\nEle separa a imagem em fundo, objetos e texto e preenche o que ficava escondido. Na prática, dá para trocar a cor de um objeto, mudar uma fonte ou tirar o fundo sem refazer a imagem inteira.\nTambém gera fundos transparentes, bom para adesivos, ícones e recortes de fotos.\n\nMande para quem faz arte para redes sociais.\n\nO que você editaria primeiro: uma foto sua ou uma arte do trabalho?\n\nFonte: 9to5Google\n\n#gemini #nanobanana #inteligenciaartificial #edicaodeimagem #novidadesia"
+ },
+ {
+  "id": "story chamada nano banana 3",
+  "quando": "2026-12-14T20:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada nano banana 3/story.mp4"
+  ]
  }
 ]

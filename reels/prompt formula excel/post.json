@@ -1,0 +1,3 @@
+{"formato": "reel", "duracao": 18, "slides": [
+ {"tipo": "reel", "rotulo": "PROMPT", "gancho": "Travou numa fórmula do Excel?", "texto": "Descreva a planilha e o resultado, e deixe a IA montar a fórmula:", "linguagem": "Prompt", "codigo": "Minha planilha tem: A = nome,\nB = data, C = valor.\nQuero [o que calcular].\nMe dê a fórmula do Excel em\nportuguês e explique cada parte.", "apoio": "Dizer o que tem em cada coluna evita fórmula apontando para o lugar errado. E a explicação te ensina a ajustar sozinho.", "fim": "Mande para aquele colega que sofre com PROCV."}
+]}
