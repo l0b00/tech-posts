@@ -240,5 +240,57 @@
   "midia": [
    "stories/chamada nano banana 3/story.mp4"
   ]
+ },
+ {
+  "id": "post email dificil com ia",
+  "quando": "2026-12-15T08:00:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/email dificil com ia/slide_1.jpg",
+   "posts/email dificil com ia/slide_2.jpg",
+   "posts/email dificil com ia/slide_3.jpg",
+   "posts/email dificil com ia/slide_4.jpg",
+   "posts/email dificil com ia/slide_5.jpg",
+   "posts/email dificil com ia/slide_6.jpg",
+   "posts/email dificil com ia/slide_7.jpg",
+   "posts/email dificil com ia/slide_8.jpg"
+  ],
+  "legenda": "IA no trabalho: como escrever aquele e-mail difícil que você adia há dias ✉️\n\nCobrar um cliente, recusar um pedido, avisar que o prazo vai estourar: o e-mail fica aberto e a primeira frase nunca sai certa.\nPedir só \"escreva um e-mail\" não resolve, porque a IA não sabe quem vai ler nem o que você quer que aconteça depois.\nQuando você conta a situação, a relação com a pessoa, o objetivo e o tom, ela acerta o equilíbrio entre firme e educado. E ainda aponta a frase que pode soar mal.\n\nArraste para ver os 4 passos, o prompt pronto e um exemplo de cobrança 👉\n\nSalve para o próximo e-mail difícil e mande para quem trava na hora de cobrar.\n\nQual e-mail você mais adia: cobrar, recusar ou dar notícia ruim?\n\n#ianotrabalho #emailprofissional #prompts #inteligenciaartificial #produtividade"
+ },
+ {
+  "id": "reel prompt planejar semana",
+  "quando": "2026-12-15T10:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/prompt planejar semana/reel.mp4",
+   "reels/prompt planejar semana/capa.jpg"
+  ],
+  "legenda": "Prompt para planejar a semana com IA quando a lista de tarefas não cabe no tempo 🗓️\n\nPedir \"me ajude a organizar minha semana\" gera um plano bonito e impossível de cumprir.\nQuando você passa as tarefas com prazos e quantas horas livres tem por dia, a IA distribui o trabalho de segunda a sexta, começando pelo mais urgente.\nE pedir a lista do que dá para adiar tira da cabeça o peso de tentar fazer tudo.\n\nMande para quem começa toda segunda já atrasado.\n\nVocê planeja a semana ou vai resolvendo o que aparece?\n\n#prompts #produtividade #organizacao #inteligenciaartificial #dicasdeia"
+ },
+ {
+  "id": "story diga para quem e o texto",
+  "quando": "2026-12-15T12:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/diga para quem e o texto/story.mp4"
+  ]
+ },
+ {
+  "id": "reel chatgpt skydive",
+  "quando": "2026-12-15T18:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/chatgpt skydive/reel.mp4",
+   "reels/chatgpt skydive/capa.jpg"
+  ],
+  "legenda": "ChatGPT: o novo Skydive deixa a IA controlar o seu computador 🖱️\n\nA OpenAI lançou em 14 de dezembro o Skydive, no app do ChatGPT para Mac.\nEle vê a tela ao vivo e clica, digita e troca de aplicativo enquanto você pede por voz ou texto. Você acompanha cada passo e retoma o controle só mexendo o mouse.\nPor enquanto vale para os planos Pro (fora da Europa e do Reino Unido) e Business Premium; o Windows deve vir depois. Antes de enviar mensagens ou apagar arquivos, ele para e pede a sua revisão.\nNa prática: dá para delegar aquele passo a passo repetitivo entre apps, mas continua valendo conferir o que ele fez.\n\nMande para quem ainda faz tudo no mouse.\n\nQue tarefa do computador você deixaria a IA fazer primeiro?\n\nFonte: The Decoder\n\n#chatgpt #openai #agentesdeia #inteligenciaartificial #novidadesia"
+ },
+ {
+  "id": "story chamada skydive",
+  "quando": "2026-12-15T20:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada skydive/story.mp4"
+  ]
  }
 ]

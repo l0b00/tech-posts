@@ -1,0 +1,3 @@
+{"formato": "reel", "duracao": 19, "slides": [
+ {"tipo": "reel", "rotulo": "PROMPT", "gancho": "Semana cheia e não sabe por onde começar?", "texto": "Jogue tudo na IA e peça um plano que caiba no seu tempo:", "linguagem": "Prompt", "codigo": "Minhas tarefas: [lista + prazos].\nTenho [X] horas livres por dia.\nMonte um plano de segunda a\nsexta, o mais urgente primeiro,\ne diga o que dá para adiar.", "apoio": "Com prazos e horas reais, a IA não monta um plano impossível. E a lista do que adiar tira o peso da cabeça.", "fim": "Mande para quem começa toda segunda já atrasado."}
+]}

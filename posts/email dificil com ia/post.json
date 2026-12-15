@@ -1,0 +1,10 @@
+{"slides": [
+ {"tipo": "capa", "rotulo": "IA no trabalho", "titulo": "Aquele e-mail difícil que você adia há dias? A IA ajuda a escrever.", "subtitulo": "Cobrar, recusar ou dar uma notícia ruim sem soar grosso nem fraco, em 4 passos."},
+ {"tipo": "texto", "titulo": "A situação", "corpo": "Você precisa cobrar um cliente atrasado, dizer não a um pedido ou avisar que o prazo vai estourar.\n\nO e-mail fica aberto, você reescreve a primeira frase cinco vezes e acaba mandando algo duro demais ou mole demais."},
+ {"tipo": "texto", "titulo": "Por que pedir só \"escreva um e-mail\" falha", "corpo": "A IA não sabe quem é a pessoa, como está a relação de vocês nem o que você quer que aconteça depois.\n\nSem isso, ela chuta um tom genérico. Com contexto, ela acerta o equilíbrio entre firme e educado."},
+ {"tipo": "texto", "titulo": "Os 4 passos", "corpo": "1. Conte a situação e a relação com a pessoa\n2. Diga o objetivo: o que ela deve fazer depois de ler\n3. Escolha o tom: firme, gentil, direto\n4. Peça para a IA apontar o que pode soar mal"},
+ {"tipo": "codigo", "titulo": "O prompt", "linguagem": "Prompt", "codigo": "Preciso escrever um e-mail difícil.\nSituação: [o que aconteceu].\nPara: [quem é e como é a relação].\nObjetivo: [o que ela deve fazer].\nTom: firme, mas educado.\nAté 120 palavras. Depois, diga\nque frase pode soar mal.", "legenda": "O último pedido é o pulo do gato: a IA revisa o próprio texto do ponto de vista de quem vai ler."},
+ {"tipo": "texto", "titulo": "Exemplo prático", "corpo": "\"Situação: cliente com fatura vencida há 20 dias. Para: cliente antigo, relação boa. Objetivo: pagar até sexta ou me dar uma data. Tom: firme, mas educado.\"\n\nResultado: um e-mail curto, com data clara e sem ameaça, e um alerta de que \"conforme combinado\" pode soar acusatório."},
+ {"tipo": "texto", "titulo": "Antes de enviar", "corpo": "• Troque nomes e valores reais por [marcadores] no prompt\n• Leia em voz alta: soa como você?\n• Confira datas, números e o que foi combinado\n• Quem envia é você, não a IA"},
+ {"tipo": "fim", "texto": "Salve para o próximo e-mail difícil e mande para quem trava na hora de cobrar."}
+]}

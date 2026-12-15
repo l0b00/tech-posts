@@ -28,3 +28,8 @@ Uma publicação por linha, a mais recente no fim. Usado para não repetir temas
 | 2026-12-14 | 12:30 | story | ia tres versoes | IA: prompts | Pedir 3 versões bem diferentes e qual a IA usaria |
 | 2026-12-14 | 18:00 | reel | gemini nano banana 3 | IA: notícias | Nano Banana 3 (8/12) no app Gemini: edição em camadas, isolar objetos e fundo transparente |
 | 2026-12-14 | 20:30 | story | chamada nano banana 3 | IA: notícias | Chamada para o Reel do Nano Banana 3 |
+| 2026-12-15 | 08:00 | carrossel | email dificil com ia | IA no trabalho | E-mail difícil (cobrar, recusar, notícia ruim): 4 passos, prompt com situação/relação/objetivo/tom e pedido para apontar frase que soa mal, exemplo de cobrança |
+| 2026-12-15 | 10:00 | reel | prompt planejar semana | IA no trabalho | Prompt para planejar a semana com tarefas, prazos e horas livres, mais lista do que adiar |
+| 2026-12-15 | 12:30 | story | diga para quem e o texto | IA: prompts | Dizer para quem é a explicação (chefe, cliente leigo, colega da área) |
+| 2026-12-15 | 18:00 | reel | chatgpt skydive | IA: notícias | Skydive (14/12): ChatGPT controla o computador no Mac, Pro e Business Premium, revisão antes de enviar/apagar |
+| 2026-12-15 | 20:30 | story | chamada skydive | IA: notícias | Chamada para o Reel do Skydive |
