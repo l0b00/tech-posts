@@ -1,0 +1,3 @@
+{"formato": "reel", "duracao": 19, "slides": [
+ {"tipo": "reel", "rotulo": "PROMPT", "gancho": "Saiu da reunião sem saber quem faz o quê?", "texto": "Cole suas anotações e peça uma ata com tarefas:", "linguagem": "Prompt", "codigo": "Minhas notas da reunião: [cole].\nOrganize em: decisões, tarefas\n(quem, o quê, até quando) e\ndúvidas em aberto. Não invente\nnada que não esteja nas notas.", "apoio": "Separar decisão de tarefa mostra o que ficou sem dono. E o \"não invente\" impede a IA de criar prazos que ninguém combinou.", "fim": "Mande para quem sempre sai da reunião perguntando \"e agora?\"."}
+]}

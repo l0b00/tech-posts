@@ -292,5 +292,57 @@
   "midia": [
    "stories/chamada skydive/story.mp4"
   ]
+ },
+ {
+  "id": "post ia responde com seu documento",
+  "quando": "2026-12-16T08:00:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/ia responde com seu documento/slide_1.jpg",
+   "posts/ia responde com seu documento/slide_2.jpg",
+   "posts/ia responde com seu documento/slide_3.jpg",
+   "posts/ia responde com seu documento/slide_4.jpg",
+   "posts/ia responde com seu documento/slide_5.jpg",
+   "posts/ia responde com seu documento/slide_6.jpg",
+   "posts/ia responde com seu documento/slide_7.jpg",
+   "posts/ia responde com seu documento/slide_8.jpg"
+  ],
+  "legenda": "IA com seus documentos: como fazer ela responder com base no SEU arquivo, e não no que ela acha 📄\n\nVocê pergunta sobre o edital, o contrato ou a política da empresa, e a IA responde com segurança... regras que não estão em lugar nenhum do documento.\nIsso acontece porque, sem a fonte na conversa, ela completa a lacuna com o que é mais provável.\nA ideia do RAG é o contrário: primeiro a fonte, depois a resposta. E um prompt simples obriga a IA a citar o trecho e a dizer \"não encontrei\" quando a informação não está lá.\n\nArraste para entender o RAG sem mistério, pegar o prompt pronto e ver um exemplo com edital 👉\n\nSalve para a próxima vez que for perguntar algo sobre um PDF e mande para quem estuda com edital.\n\nVocê já pegou a IA inventando algo que \"estava\" no seu documento?\n\n#inteligenciaartificial #rag #prompts #dicasdeia #iaparaestudar"
+ },
+ {
+  "id": "reel prompt ata de reuniao",
+  "quando": "2026-12-16T10:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/prompt ata de reuniao/reel.mp4",
+   "reels/prompt ata de reuniao/capa.jpg"
+  ],
+  "legenda": "Prompt para transformar anotações de reunião em ata com tarefas 📝\n\nA reunião acaba, todo mundo concorda com tudo e, dois dias depois, ninguém sabe quem ficou de fazer o quê.\nCole suas anotações na IA e peça para separar decisões, tarefas (quem, o quê, até quando) e dúvidas em aberto.\nSeparar decisão de tarefa mostra na hora o que ficou sem dono. E o \"não invente\" impede a IA de criar prazos que ninguém combinou.\n\nMande para quem sempre sai da reunião perguntando \"e agora?\".\n\nSuas reuniões terminam com tarefa definida ou com \"a gente vê\"?\n\n#ianotrabalho #prompts #produtividade #reuniao #inteligenciaartificial"
+ },
+ {
+  "id": "story ia um passo por vez",
+  "quando": "2026-12-16T12:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/ia um passo por vez/story.mp4"
+  ]
+ },
+ {
+  "id": "reel gemini live agente",
+  "quando": "2026-12-16T18:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/gemini live agente/reel.mp4",
+   "reels/gemini live agente/capa.jpg"
+  ],
+  "legenda": "Gemini Live: a IA de voz do Google agora continua trabalhando depois que você desliga 🎙️\n\nO Google anunciou em 14 de dezembro o Gemini 4 Live, novo modelo por trás do modo de conversa por voz do Gemini.\nAgora dá para pedir várias tarefas de uma vez por voz, mostrar a câmera ou a tela do celular, e o trabalho segue mesmo depois que a chamada termina.\nOs recursos estão chegando de graça no Android e no iPhone, em mais de 70 idiomas, nos países onde o Gemini Live já funciona (Reino Unido e Europa ficam de fora por enquanto).\nNa prática: em vez de digitar pedido por pedido, você fala tudo de uma vez e volta depois para ver o resultado.\n\nMande para quem ainda digita tudo para a IA.\n\nVocê usa mais a IA digitando ou falando?\n\nFonte: Google (blog oficial)\n\n#gemini #google #iadevoz #inteligenciaartificial #novidadesia"
+ },
+ {
+  "id": "story chamada gemini live",
+  "quando": "2026-12-16T20:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada gemini live/story.mp4"
+  ]
  }
 ]

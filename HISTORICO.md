@@ -33,3 +33,8 @@ Uma publicação por linha, a mais recente no fim. Usado para não repetir temas
 | 2026-12-15 | 12:30 | story | diga para quem e o texto | IA: prompts | Dizer para quem é a explicação (chefe, cliente leigo, colega da área) |
 | 2026-12-15 | 18:00 | reel | chatgpt skydive | IA: notícias | Skydive (14/12): ChatGPT controla o computador no Mac, Pro e Business Premium, revisão antes de enviar/apagar |
 | 2026-12-15 | 20:30 | story | chamada skydive | IA: notícias | Chamada para o Reel do Skydive |
+| 2026-12-16 | 08:00 | carrossel | ia responde com seu documento | IA: conceitos | RAG sem mistério: por que a IA inventa sobre o seu arquivo, fonte antes da pergunta, prompt "use só o documento, cite o trecho, diga não encontrei", exemplo com edital |
+| 2026-12-16 | 10:00 | reel | prompt ata de reuniao | IA no trabalho | Prompt para transformar notas de reunião em ata: decisões, tarefas (quem, o quê, prazo), dúvidas, sem inventar |
+| 2026-12-16 | 12:30 | story | ia um passo por vez | IA: prompts | Pedir que a IA guie um passo por vez e espere o "feito" |
+| 2026-12-16 | 18:00 | reel | gemini live agente | IA: notícias | Gemini 4 Live (14/12): várias tarefas por voz, câmera/tela, continua após a chamada; grátis, 70+ idiomas |
+| 2026-12-16 | 20:30 | story | chamada gemini live | IA: notícias | Chamada para o Reel do Gemini 4 Live |
