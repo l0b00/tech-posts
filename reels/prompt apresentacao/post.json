@@ -1,0 +1,3 @@
+{"formato": "reel", "duracao": 19, "slides": [
+ {"tipo": "reel", "rotulo": "PROMPT", "gancho": "Apresentação amanhã e nada pronto?", "texto": "Peça o roteiro antes de abrir os slides:", "linguagem": "Prompt", "codigo": "Vou apresentar [tema] para\n[público] em [X] minutos.\nMonte o roteiro: 1 ideia por slide,\ntítulo, 3 tópicos curtos e o que\neu falo. No fim, 3 perguntas\nque podem me fazer.", "apoio": "Começar pelo roteiro evita slide cheio de texto. E as perguntas no fim te preparam para a parte que mais assusta.", "fim": "Mande para quem vai apresentar algo esta semana."}
+]}

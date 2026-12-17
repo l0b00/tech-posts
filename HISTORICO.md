@@ -38,3 +38,8 @@ Uma publicação por linha, a mais recente no fim. Usado para não repetir temas
 | 2026-12-16 | 12:30 | story | ia um passo por vez | IA: prompts | Pedir que a IA guie um passo por vez e espere o "feito" |
 | 2026-12-16 | 18:00 | reel | gemini live agente | IA: notícias | Gemini 4 Live (14/12): várias tarefas por voz, câmera/tela, continua após a chamada; grátis, 70+ idiomas |
 | 2026-12-16 | 20:30 | story | chamada gemini live | IA: notícias | Chamada para o Reel do Gemini 4 Live |
+| 2026-12-17 | 08:00 | carrossel | instrucoes personalizadas | IA: ferramentas | Instruções personalizadas (ChatGPT, Claude, Gemini Gem): o que são, onde ficam, modelo pronto, exemplo da professora e cuidados |
+| 2026-12-17 | 10:00 | reel | prompt apresentacao | IA no trabalho | Prompt para roteiro de apresentação: 1 ideia por slide, 3 tópicos, fala e 3 perguntas prováveis |
+| 2026-12-17 | 12:30 | story | ia melhora seu pedido | IA: prompts | Pedir que a IA reescreva o pedido de forma mais clara antes de responder |
+| 2026-12-17 | 18:00 | reel | gemini lyria 4 musica | IA: notícias | Lyria 4 do Google (15/12): música de 45s a 5min a partir de gravação/cantarolar, edição por seção e instrumento; Flow Music, Gemini só Ultra (prévia) |
+| 2026-12-17 | 20:30 | story | chamada lyria 4 | IA: notícias | Chamada para o Reel do Lyria 4 |

@@ -344,5 +344,57 @@
   "midia": [
    "stories/chamada gemini live/story.mp4"
   ]
+ },
+ {
+  "id": "post instrucoes personalizadas",
+  "quando": "2026-12-17T08:00:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/instrucoes personalizadas/slide_1.jpg",
+   "posts/instrucoes personalizadas/slide_2.jpg",
+   "posts/instrucoes personalizadas/slide_3.jpg",
+   "posts/instrucoes personalizadas/slide_4.jpg",
+   "posts/instrucoes personalizadas/slide_5.jpg",
+   "posts/instrucoes personalizadas/slide_6.jpg",
+   "posts/instrucoes personalizadas/slide_7.jpg",
+   "posts/instrucoes personalizadas/slide_8.jpg"
+  ],
+  "legenda": "Instruções personalizadas na IA: pare de explicar quem você é em todo chat novo ⚙️\n\nTodo chat novo começa do zero: você repete sua profissão, o tom que prefere, que não quer textão. Se esquece, a resposta vem genérica e no formato errado.\nChatGPT, Claude e Gemini têm um espaço fixo onde você escreve isso uma vez só, e esse texto entra em toda conversa antes da sua primeira mensagem.\nResultado: respostas no seu nível, no seu tom e sem precisar corrigir de novo.\n\nArraste para ver onde fica em cada ferramenta, pegar o modelo pronto e ver um exemplo prático 👉\n\nSalve para configurar hoje e mande para quem ainda começa todo chat com \"sou fulano e trabalho com...\".\n\nO que você colocaria nas suas instruções?\n\n#inteligenciaartificial #chatgpt #dicasdeia #prompts #produtividade"
+ },
+ {
+  "id": "reel prompt apresentacao",
+  "quando": "2026-12-17T10:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/prompt apresentacao/reel.mp4",
+   "reels/prompt apresentacao/capa.jpg"
+  ],
+  "legenda": "Prompt para montar uma apresentação: comece pelo roteiro, não pelos slides 🎤\n\nApresentação amanhã, PowerPoint aberto e nenhuma ideia de por onde começar. O erro comum é sair enchendo slide de texto.\nDiga à IA o tema, o público e quanto tempo você tem, e peça um roteiro: uma ideia por slide, título, 3 tópicos curtos e o que você fala em cada um.\nNo fim, ela ainda lista 3 perguntas que podem te fazer, para você chegar preparado na parte que mais assusta.\n\nMande para quem vai apresentar algo esta semana.\n\nVocê prefere apresentar com muito ou pouco texto no slide?\n\n#ianotrabalho #prompts #apresentacao #produtividade #inteligenciaartificial"
+ },
+ {
+  "id": "story ia melhora seu pedido",
+  "quando": "2026-12-17T12:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/ia melhora seu pedido/story.mp4"
+  ]
+ },
+ {
+  "id": "reel gemini lyria 4 musica",
+  "quando": "2026-12-17T18:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/gemini lyria 4 musica/reel.mp4",
+   "reels/gemini lyria 4 musica/capa.jpg"
+  ],
+  "legenda": "IA de música do Google: o Lyria 4 transforma uma melodia cantarolada em música completa 🎵\n\nO Google lançou em 15 de dezembro o Lyria 4, novo modelo de geração de música.\nVocê parte de uma gravação sua (um riff no violão, uma batida, uma melodia cantarolada) e ele monta uma faixa de 45 segundos a 5 minutos, planejando antes a estrutura: introdução, verso, refrão.\nO diferencial é editar por partes: refazer só o refrão ou trocar um instrumento sem mexer no resto. Cada faixa sai com a marca d'água invisível SynthID.\nOnde usar: já no Google Flow Music; no app Gemini, por enquanto só como prévia para assinantes do Google AI Ultra.\n\nMande para o amigo que vive gravando ideias de música no celular.\n\nVocê usaria IA para compor ou acha que tira a graça?\n\nFonte: Google (blog oficial) e 9to5Google\n\n#google #gemini #iamusica #inteligenciaartificial #novidadesia"
+ },
+ {
+  "id": "story chamada lyria 4",
+  "quando": "2026-12-17T20:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada lyria 4/story.mp4"
+  ]
  }
 ]
