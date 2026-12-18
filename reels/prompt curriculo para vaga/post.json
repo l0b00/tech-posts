@@ -1,0 +1,3 @@
+{"formato": "reel", "duracao": 19, "slides": [
+ {"tipo": "reel", "rotulo": "PROMPT", "gancho": "Mandou currículo e ninguém respondeu?", "texto": "Ajuste o currículo para cada vaga com este prompt:", "linguagem": "Prompt", "codigo": "Abaixo, meu currículo e a vaga.\nListe o que a vaga pede e meu\ncurrículo não mostra. Reescreva\n3 tópicos com as palavras da vaga,\nsem inventar experiência.", "apoio": "Muitas empresas filtram currículos por palavras da vaga. Assim você mostra o que já fez, na língua de quem vai ler.", "fim": "Mande para quem está procurando emprego."}
+]}

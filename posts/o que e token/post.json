@@ -1,0 +1,9 @@
+{"slides": [
+ {"tipo": "capa", "rotulo": "IA sem mistério", "titulo": "A IA cortou a resposta no meio ou disse que você atingiu o limite?", "subtitulo": "Os culpados são os tokens. Entenda em 1 minuto e use isso a seu favor."},
+ {"tipo": "texto", "titulo": "A situação", "corpo": "Você pede um texto longo e a resposta para no meio da frase.\n\nOu a conversa fica enorme e a IA começa a esquecer o começo. Ou aparece o aviso de que você atingiu o limite do plano.\n\nTudo isso tem a mesma origem: os tokens."},
+ {"tipo": "texto", "titulo": "O que é um token", "corpo": "A IA não lê palavras inteiras: ela quebra o texto em pedaços menores, os tokens.\n\nUma palavra curta pode ser 1 token. Uma longa, como \"inteligência\", vira vários pedaços.\n\nEm português, o mesmo texto costuma gastar mais tokens do que em inglês."},
+ {"tipo": "texto", "titulo": "Por que isso importa", "corpo": "Tudo conta: sua pergunta, os arquivos que você manda, o histórico da conversa e a resposta.\n\n• Cada resposta tem um tamanho máximo\n• A conversa inteira tem um limite (a janela de contexto)\n• O uso do plano e o preço da API são medidos em tokens"},
+ {"tipo": "codigo", "titulo": "Prompt para gastar menos", "linguagem": "Prompt", "codigo": "Responda em no máximo 5 tópicos,\nsem introdução nem resumo final.\nSe a resposta for longa, divida\nem partes e pare no fim de cada\numa até eu dizer \"continue\".", "legenda": "Resposta mais enxuta gasta menos e não é cortada no meio."},
+ {"tipo": "texto", "titulo": "Exemplo prático", "corpo": "Lucas pediu um relatório de 10 páginas de uma vez e a resposta parou na metade.\n\nNa segunda tentativa, pediu primeiro só o sumário. Depois, uma seção por vez.\n\nE em vez de mandar o PDF inteiro, colou só o capítulo que importava. Resultado completo, sem corte."},
+ {"tipo": "fim", "texto": "Salve para lembrar na próxima resposta cortada e mande para quem vive batendo no limite da IA."}
+]}

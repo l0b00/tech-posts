@@ -396,5 +396,56 @@
   "midia": [
    "stories/chamada lyria 4/story.mp4"
   ]
+ },
+ {
+  "id": "post o que e token",
+  "quando": "2026-12-18T08:00:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/o que e token/slide_1.jpg",
+   "posts/o que e token/slide_2.jpg",
+   "posts/o que e token/slide_3.jpg",
+   "posts/o que e token/slide_4.jpg",
+   "posts/o que e token/slide_5.jpg",
+   "posts/o que e token/slide_6.jpg",
+   "posts/o que e token/slide_7.jpg"
+  ],
+  "legenda": "Token na IA: por que a resposta para no meio e o limite chega tão rápido ✂️\n\nVocê pede um texto longo e a IA corta no meio da frase. Ou a conversa cresce e ela esquece o começo. Ou aparece o aviso de limite do plano.\nTudo isso vem dos tokens: a IA não lê palavras inteiras, e sim pedaços de texto, e tudo conta, da sua pergunta ao histórico do chat.\nEntendendo isso, você pede respostas em partes, manda só o trecho que importa e para de bater no limite.\n\nArraste para entender o que é token, pegar o prompt para gastar menos e ver um exemplo prático 👉\n\nSalve para lembrar na próxima resposta cortada e mande para quem vive batendo no limite da IA.\n\nJá teve uma resposta cortada no meio? O que você estava pedindo?\n\n#inteligenciaartificial #iasemmisterio #chatgpt #dicasdeia #prompts"
+ },
+ {
+  "id": "reel prompt curriculo para vaga",
+  "quando": "2026-12-18T10:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/prompt curriculo para vaga/reel.mp4",
+   "reels/prompt curriculo para vaga/capa.jpg"
+  ],
+  "legenda": "Prompt para adaptar o currículo a cada vaga, sem inventar nada 📄\n\nMandar o mesmo currículo para todas as vagas é o jeito mais rápido de não ser chamado. Muitas empresas filtram pelas palavras que aparecem na descrição da vaga.\nCole o seu currículo e o anúncio da vaga e peça para a IA listar o que a vaga pede e o seu currículo não mostra.\nDepois, ela reescreve 3 tópicos com as palavras da vaga, mostrando o que você já fez. A regra de ouro: sem inventar experiência.\n\nMande para quem está procurando emprego.\n\nVocê adapta o currículo para cada vaga ou manda sempre o mesmo?\n\n#ianotrabalho #prompts #curriculo #empregos #inteligenciaartificial"
+ },
+ {
+  "id": "story ia diz o que nao tem certeza",
+  "quando": "2026-12-18T12:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/ia diz o que nao tem certeza/story.mp4"
+  ]
+ },
+ {
+  "id": "reel ia nao esquece quando pede",
+  "quando": "2026-12-18T18:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/ia nao esquece quando pede/reel.mp4",
+   "reels/ia nao esquece quando pede/capa.jpg"
+  ],
+  "legenda": "Privacidade na IA: pedir para o ChatGPT ou o Claude esquecer nem sempre funciona 🔒\n\nUm estudo da Universidade Nacional de Singapura e da ETH Zurich, divulgado em 16/12, testou se as IAs com memória obedecem pedidos como \"esqueça isso\" ou \"não guarde\".\nResultado: mesmo depois de dizer que tinha esquecido, ChatGPT e Claude voltaram a usar a informação restrita em 39% a 65% dos casos.\nNa prática: a confirmação no chat não é prova. Confira e apague a memória nas configurações da ferramenta e, na dúvida, não conte o que você não quer guardado.\n\nMande para quem conta tudo para a IA.\n\nVocê já pediu para uma IA esquecer alguma coisa?\n\nFonte: The Decoder\n\n#privacidade #inteligenciaartificial #chatgpt #claude #seguranca"
+ },
+ {
+  "id": "story chamada ia nao esquece",
+  "quando": "2026-12-18T20:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada ia nao esquece/story.mp4"
+  ]
  }
 ]

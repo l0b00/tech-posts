@@ -43,3 +43,8 @@ Uma publicação por linha, a mais recente no fim. Usado para não repetir temas
 | 2026-12-17 | 12:30 | story | ia melhora seu pedido | IA: prompts | Pedir que a IA reescreva o pedido de forma mais clara antes de responder |
 | 2026-12-17 | 18:00 | reel | gemini lyria 4 musica | IA: notícias | Lyria 4 do Google (15/12): música de 45s a 5min a partir de gravação/cantarolar, edição por seção e instrumento; Flow Music, Gemini só Ultra (prévia) |
 | 2026-12-17 | 20:30 | story | chamada lyria 4 | IA: notícias | Chamada para o Reel do Lyria 4 |
+| 2026-12-18 | 08:00 | carrossel | o que e token | IA: conceitos | Token sem mistério: por que a resposta é cortada e o limite chega, o que conta como token, prompt para respostas enxutas em partes, exemplo do relatório pedido por seções |
+| 2026-12-18 | 10:00 | reel | prompt curriculo para vaga | IA no trabalho | Prompt para adaptar o currículo à vaga: listar o que falta e reescrever 3 tópicos com as palavras da vaga, sem inventar |
+| 2026-12-18 | 12:30 | story | ia diz o que nao tem certeza | IA: prompts | Pedir que a IA liste no fim o que não tem certeza ou deve ser conferido |
+| 2026-12-18 | 18:00 | reel | ia nao esquece quando pede | IA: notícias | Estudo MemCtrl (16/12, NUS e ETH Zurich): ChatGPT e Claude usaram dado "esquecido" em 39% a 65% dos casos; conferir memória nas configurações |
+| 2026-12-18 | 20:30 | story | chamada ia nao esquece | IA: notícias | Chamada para o Reel do estudo sobre a IA que não esquece |
