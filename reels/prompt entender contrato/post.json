@@ -1,0 +1,3 @@
+{"formato": "reel", "duracao": 19, "slides": [
+ {"tipo": "reel", "rotulo": "PROMPT", "gancho": "Vai assinar sem entender o contrato?", "texto": "Peça para a IA traduzir o contrato para o português do dia a dia:", "linguagem": "Prompt", "codigo": "Explique este contrato em\nlinguagem simples. Liste multas,\nprazos, renovação automática e\ncomo cancelar. Aponte o que for\narriscado para mim e cite a cláusula.", "apoio": "Você chega às perguntas certas antes de assinar. Tire nomes e documentos e, se o valor for alto, confirme com um advogado.", "fim": "Mande para quem vai alugar, contratar ou assinar algo."}
+]}

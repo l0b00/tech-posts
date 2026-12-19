@@ -447,5 +447,56 @@
   "midia": [
    "stories/chamada ia nao esquece/story.mp4"
   ]
+ },
+ {
+  "id": "post modo raciocinio da ia",
+  "quando": "2026-12-19T08:00:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/modo raciocinio da ia/slide_1.jpg",
+   "posts/modo raciocinio da ia/slide_2.jpg",
+   "posts/modo raciocinio da ia/slide_3.jpg",
+   "posts/modo raciocinio da ia/slide_4.jpg",
+   "posts/modo raciocinio da ia/slide_5.jpg",
+   "posts/modo raciocinio da ia/slide_6.jpg",
+   "posts/modo raciocinio da ia/slide_7.jpg"
+  ],
+  "legenda": "Modo de raciocínio da IA: por que às vezes ela fica \"pensando\" antes de responder 🧠\n\nVocê pede uma conta ou a correção de um código e a IA responde na hora, cheia de confiança, e errada.\nNo modo de raciocínio (\"Pensar\", \"Thinking\" ou parecido nos apps), ela primeiro divide o problema em etapas e confere as contas antes de responder.\nEle é ótimo para contas, lógica, código difícil e planos com várias etapas. Para reescrever, resumir ou traduzir, o modo rápido basta, e gasta menos do seu limite.\n\nArraste para ver quando usar cada um, o prompt para quando não há esse botão e um exemplo prático 👉\n\nSalve para lembrar quando a conta não fechar e mande para quem usa a IA sempre no mesmo modo.\n\nVocê já usa o modo de raciocínio ou nem sabia que ele existia?\n\n#inteligenciaartificial #iasemmisterio #chatgpt #dicasdeia #prompts"
+ },
+ {
+  "id": "reel prompt entender contrato",
+  "quando": "2026-12-19T10:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/prompt entender contrato/reel.mp4",
+   "reels/prompt entender contrato/capa.jpg"
+  ],
+  "legenda": "Prompt para entender um contrato antes de assinar, em linguagem simples 📑\n\nAluguel, plano de academia, contrato de serviço: a gente assina sem ler porque o texto parece escrito para não ser entendido.\nCole o contrato e peça para a IA explicar em português do dia a dia e listar multas, prazos, renovação automática e como cancelar.\nO pulo do gato: pedir que ela aponte o que é arriscado para você e cite a cláusula, assim você confere no texto original.\nAntes de colar, tire nomes, CPF e endereços. E se o valor for alto, leve as dúvidas a um advogado: a IA ajuda a chegar às perguntas certas, não substitui a revisão profissional.\n\nMande para quem vai alugar, contratar ou assinar algo.\n\nQual contrato você já assinou sem ler até o fim?\n\n#ianotrabalho #prompts #contratos #inteligenciaartificial #dicasdeia"
+ },
+ {
+  "id": "story diga o que ja tentou",
+  "quando": "2026-12-19T12:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/diga o que ja tentou/story.mp4"
+  ]
+ },
+ {
+  "id": "reel claude voz e traducao",
+  "quando": "2026-12-19T18:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/claude voz e traducao/reel.mp4",
+   "reels/claude voz e traducao/capa.jpg"
+  ],
+  "legenda": "Claude: agora dá para ditar textos em quase qualquer app e traduzir conversas por voz 🎙️\n\nA Anthropic lançou em 17/12, em beta, o \"quick write\": no app do Claude para computador (Mac, Windows e Linux), você dita ou pede um texto em quase qualquer app ou site, sem abrir o chat.\nNo celular (iPhone e Android), a tradução ao vivo deixa duas pessoas conversarem em línguas diferentes usando um aparelho só, nos planos Pro, Max e Ultra.\nO ditado passou de 23 para 60 idiomas, e o modo de voz, de 15 para 50. Idiomas além do inglês ainda estão em beta.\n\nMande para quem vai viajar para fora.\n\nVocê usaria a tradução ao vivo numa viagem ou prefere se virar sozinho?\n\nFonte: Anthropic (blog do Claude, 17/12/2026)\n\n#inteligenciaartificial #claude #noticiasdeia #traducao #ferramentasdeia"
+ },
+ {
+  "id": "story chamada claude voz",
+  "quando": "2026-12-19T20:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada claude voz/story.mp4"
+  ]
  }
 ]

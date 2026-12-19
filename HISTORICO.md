@@ -48,3 +48,8 @@ Uma publicação por linha, a mais recente no fim. Usado para não repetir temas
 | 2026-12-18 | 12:30 | story | ia diz o que nao tem certeza | IA: prompts | Pedir que a IA liste no fim o que não tem certeza ou deve ser conferido |
 | 2026-12-18 | 18:00 | reel | ia nao esquece quando pede | IA: notícias | Estudo MemCtrl (16/12, NUS e ETH Zurich): ChatGPT e Claude usaram dado "esquecido" em 39% a 65% dos casos; conferir memória nas configurações |
 | 2026-12-18 | 20:30 | story | chamada ia nao esquece | IA: notícias | Chamada para o Reel do estudo sobre a IA que não esquece |
+| 2026-12-19 | 08:00 | carrossel | modo raciocinio da ia | IA: conceitos | Modo de raciocínio x modo rápido: o que é, quando usar cada um, prompt para dividir em etapas e conferir contas, exemplo da divisão de despesas da viagem |
+| 2026-12-19 | 10:00 | reel | prompt entender contrato | IA no dia a dia | Prompt para explicar contrato em linguagem simples: multas, prazos, renovação, cancelamento, riscos com a cláusula; tirar dados e confirmar com advogado |
+| 2026-12-19 | 12:30 | story | diga o que ja tentou | IA: prompts | Contar o que já tentou antes de pedir ajuda, para a IA não sugerir o óbvio |
+| 2026-12-19 | 18:00 | reel | claude voz e traducao | IA: notícias | Claude (17/12, beta): quick write para ditar/pedir texto em quase qualquer app no computador e tradução ao vivo no celular (Pro, Max, Ultra); ditado 23→60 idiomas |
+| 2026-12-19 | 20:30 | story | chamada claude voz | IA: notícias | Chamada para o Reel do Claude com ditado e tradução por voz |
