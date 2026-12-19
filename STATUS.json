@@ -266,5 +266,11 @@
     "status": "erro",
     "erro": "POST 17841476864574619/media_publish -> HTTP 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"Restringimos determinadas atividades para proteger nossa comunidade. Diga-nos se você acha que cometemos um equívoco.\",\"error_user_title\":\"a ação foi bloqueada\",\"fbtrace_id\":\"AcLAYiIHdkO86ZhTtah5uJq\"}}",
     "em": "2026-12-19T11:03:32+00:00"
+  },
+  "reel prompt entender contrato": {
+    "status": "publicado",
+    "media_id": "18141768956509253",
+    "link": "https://www.instagram.com/reel/DhIZprmpBcd/",
+    "publicado_em": "2026-12-19T13:07:47+00:00"
   }
 }
