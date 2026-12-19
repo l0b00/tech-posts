@@ -261,5 +261,10 @@
     "media_id": "18103370426418370",
     "link": "https://www.instagram.com/stories/0_iguana01/4055192757392732339",
     "publicado_em": "2026-12-18T23:31:05+00:00"
+  },
+  "post modo raciocinio da ia": {
+    "status": "erro",
+    "erro": "POST 17841476864574619/media_publish -> HTTP 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"Restringimos determinadas atividades para proteger nossa comunidade. Diga-nos se você acha que cometemos um equívoco.\",\"error_user_title\":\"a ação foi bloqueada\",\"fbtrace_id\":\"AcLAYiIHdkO86ZhTtah5uJq\"}}",
+    "em": "2026-12-19T11:03:32+00:00"
   }
 }
