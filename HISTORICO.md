@@ -53,3 +53,8 @@ Uma publicação por linha, a mais recente no fim. Usado para não repetir temas
 | 2026-12-19 | 12:30 | story | diga o que ja tentou | IA: prompts | Contar o que já tentou antes de pedir ajuda, para a IA não sugerir o óbvio |
 | 2026-12-19 | 18:00 | reel | claude voz e traducao | IA: notícias | Claude (17/12, beta): quick write para ditar/pedir texto em quase qualquer app no computador e tradução ao vivo no celular (Pro, Max, Ultra); ditado 23→60 idiomas |
 | 2026-12-19 | 20:30 | story | chamada claude voz | IA: notícias | Chamada para o Reel do Claude com ditado e tradução por voz |
+| 2026-12-20 | 08:00 | carrossel | aprender programacao com ia | IA na programação | Aprender a programar com IA sem dependência: pedir dicas graduais em vez de código pronto, prompt "uma dica por vez", exemplo da soma de pares, explicar linha por linha e pedir exercício parecido |
+| 2026-12-20 | 10:00 | reel | prompt roteiro de viagem | IA no dia a dia | Prompt para roteiro de viagem com orçamento, passeios agrupados por região, deslocamento e plano B para chuva; conferir preços e horários |
+| 2026-12-20 | 12:30 | story | diga o tamanho da resposta | IA: prompts | Dizer o tamanho da resposta (máx. 5 linhas, perguntar antes de continuar) |
+| 2026-12-20 | 18:00 | reel | chatgpt ve pela camera | IA: notícias | GPT-Live-1.2 (18/12): voz do ChatGPT escuta, fala e vê; vídeo ao vivo e tela compartilhada no celular nos planos pagos; pode ler errado letra pequena |
+| 2026-12-20 | 20:30 | story | chamada chatgpt camera | IA: notícias | Chamada para o Reel do ChatGPT com vídeo ao vivo |

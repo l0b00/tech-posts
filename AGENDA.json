@@ -498,5 +498,57 @@
   "midia": [
    "stories/chamada claude voz/story.mp4"
   ]
+ },
+ {
+  "id": "post aprender programacao com ia",
+  "quando": "2026-12-20T08:00:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/aprender programacao com ia/slide_1.jpg",
+   "posts/aprender programacao com ia/slide_2.jpg",
+   "posts/aprender programacao com ia/slide_3.jpg",
+   "posts/aprender programacao com ia/slide_4.jpg",
+   "posts/aprender programacao com ia/slide_5.jpg",
+   "posts/aprender programacao com ia/slide_6.jpg",
+   "posts/aprender programacao com ia/slide_7.jpg",
+   "posts/aprender programacao com ia/slide_8.jpg"
+  ],
+  "legenda": "Aprender programação com IA sem virar dependente: use a IA como professora, não como cola 💻\n\nVocê trava num exercício, cola o enunciado na IA e recebe o código pronto. Funciona, mas no dia seguinte, num problema parecido, você trava de novo.\nO raciocínio ficou com a IA. O truque é combinar antes como ela deve ajudar: uma dica por vez, perguntas que levam você a achar o erro e a solução só quando você pedir.\nAssim quem faz o esforço de quebrar o problema em partes é você, e é isso que faz o conceito ficar.\n\nArraste para ver o prompt pronto, um exemplo passo a passo e mais 2 jeitos de estudar com IA 👉\n\nSalve para o próximo exercício e mande para quem está aprendendo a programar.\n\nVocê usa a IA para estudar ou para entregar o exercício pronto? Conta aí.\n\n#programacao #aprenderaprogramar #inteligenciaartificial #dicasdeia #python"
+ },
+ {
+  "id": "reel prompt roteiro de viagem",
+  "quando": "2026-12-20T10:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/prompt roteiro de viagem/reel.mp4",
+   "reels/prompt roteiro de viagem/capa.jpg"
+  ],
+  "legenda": "Prompt para montar o roteiro de viagem com o seu orçamento e o seu ritmo ✈️\n\nFim de ano chegando e o roteiro ainda é um monte de abas abertas e prints soltos?\nDiga à IA o destino, os dias, quantas pessoas e o orçamento, e peça para agrupar os passeios por região, com o tempo de deslocamento entre eles.\nO pulo do gato: pedir um plano B para dia de chuva, assim a viagem não trava se o tempo virar.\nA IA pode errar preço, horário ou até um lugar que já fechou: confira tudo nos sites oficiais antes de reservar.\n\nMande para quem vai viajar com você.\n\nQual é o seu próximo destino?\n\n#viagem #prompts #inteligenciaartificial #dicasdeia #roteirodeviagem"
+ },
+ {
+  "id": "story diga o tamanho da resposta",
+  "quando": "2026-12-20T12:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/diga o tamanho da resposta/story.mp4"
+  ]
+ },
+ {
+  "id": "reel chatgpt ve pela camera",
+  "quando": "2026-12-20T18:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/chatgpt ve pela camera/reel.mp4",
+   "reels/chatgpt ve pela camera/capa.jpg"
+  ],
+  "legenda": "ChatGPT com vídeo ao vivo: o novo modelo de voz escuta, fala e vê ao mesmo tempo 📷\n\nA OpenAI lançou em 18/12 o GPT-Live-1.2, novo modelo de voz do ChatGPT. Nos planos pagos (Plus, Pro, Business e Enterprise), dá para ligar o vídeo ao vivo ou compartilhar a tela durante a conversa por voz, no iOS e no Android.\nNa prática: em vez de descrever um erro, uma configuração confusa ou uma placa em outra língua, você aponta a câmera e pergunta na hora.\nComo ligar: comece uma conversa por voz e toque no ícone de vídeo no canto superior direito; para a tela, use o menu + e \"Compartilhar tela\".\nCuidado: a própria OpenAI avisa que ele pode perder movimentos rápidos e ler errado letras pequenas. Confira antes de seguir a instrução.\n\nMande para quem sempre te liga pedindo ajuda com o celular.\n\nPara que você usaria a IA vendo pela câmera?\n\nFonte: OpenAI\n\n#chatgpt #openai #inteligenciaartificial #noticiasdeia #dicasdeia"
+ },
+ {
+  "id": "story chamada chatgpt camera",
+  "quando": "2026-12-20T20:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada chatgpt camera/story.mp4"
+  ]
  }
 ]
