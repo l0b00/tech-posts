@@ -1,0 +1,14 @@
+{
+ "formato": "reel",
+ "duracao": 20,
+ "slides": [
+  {
+   "tipo": "reel",
+   "rotulo": "NOTÍCIA",
+   "gancho": "O ChatGPT agora controla o Windows",
+   "texto": "O Skydive, que vê a tela, clica e digita por você, era só do Mac e chegou ao Windows. Quem assina o Plus testa 1 hora por semana, sem pagar a mais, até 2/1.",
+   "apoio": "Comece por algo simples, como organizar uma pasta, e feche banco e senhas antes, porque ele vê o que está na tela. Fonte: OpenAI e Neowin.",
+   "fim": "Mande para quem assina o ChatGPT e usa Windows."
+  }
+ ]
+}

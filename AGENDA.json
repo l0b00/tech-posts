@@ -550,5 +550,57 @@
   "midia": [
    "stories/chamada chatgpt camera/story.mp4"
   ]
+ },
+ {
+  "id": "post texto com cara de ia",
+  "quando": "2026-12-21T08:00:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/texto com cara de ia/slide_1.jpg",
+   "posts/texto com cara de ia/slide_2.jpg",
+   "posts/texto com cara de ia/slide_3.jpg",
+   "posts/texto com cara de ia/slide_4.jpg",
+   "posts/texto com cara de ia/slide_5.jpg",
+   "posts/texto com cara de ia/slide_6.jpg",
+   "posts/texto com cara de ia/slide_7.jpg",
+   "posts/texto com cara de ia/slide_8.jpg"
+  ],
+  "legenda": "Prompt para tirar a cara de robô do texto feito com IA ✍️\n\nVocê pede um texto, copia, cola e envia. Está correto, mas quem lê percebe: abertura vazia, palavras grandiosas e nenhum detalhe real.\nIsso acontece porque a IA não sabe como você fala, então escreve do jeito mais genérico possível.\nA saída é dar a ela duas coisas: uma amostra dos seus textos e os fatos que só você conhece. O resto é ler em voz alta e ajustar o que travar.\n\nArraste para ver os 4 sinais que entregam, o prompt pronto e um exemplo de antes e depois 👉\n\nSalve para o próximo texto e mande para aquele colega que copia e cola direto da IA.\n\nQual palavra faz você pensar na hora \"isso foi a IA que escreveu\"? Conta aí.\n\n#prompts #inteligenciaartificial #dicasdeia #escrita #chatgpt"
+ },
+ {
+  "id": "reel prompt ideia de presente",
+  "quando": "2026-12-21T10:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/prompt ideia de presente/reel.mp4",
+   "reels/prompt ideia de presente/capa.jpg"
+  ],
+  "legenda": "Prompt para ter ideia de presente de Natal quando você já não sabe mais o que dar 🎁\n\n\"Sugira um presente para o meu pai\" rende sempre a mesma lista: carteira, perfume, meia.\nA resposta muda quando você descreve a pessoa: do que ela gosta, do que ela reclama, o que ela já tem e quanto você quer gastar.\nPeça também o motivo de cada sugestão. Assim fica fácil descartar o que não combina e pedir outras.\nA IA pode errar preço e disponibilidade: confira na loja, e veja o prazo de entrega antes de pagar.\n\nMande para quem deixa tudo para a última hora.\n\nQual foi o presente mais certeiro que você já deu?\n\n#natal #ideiasdepresente #prompts #inteligenciaartificial #dicasdeia"
+ },
+ {
+  "id": "story peca uma analogia",
+  "quando": "2026-12-21T12:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/peca uma analogia/story.mp4"
+  ]
+ },
+ {
+  "id": "reel skydive no windows",
+  "quando": "2026-12-21T18:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/skydive no windows/reel.mp4",
+   "reels/skydive no windows/capa.jpg"
+  ],
+  "legenda": "ChatGPT no Windows: o Skydive, que vê a tela, clica e digita por você, saiu da exclusividade do Mac 💻\n\nO recurso chegou ao aplicativo do ChatGPT para Windows em 18/12. E quem assina o Plus ou o Business Standard pode testar por até 1 hora por semana, sem pagar a mais, até 2 de janeiro.\nComo achar: atualize o aplicativo do ChatGPT no computador e procure o Skydive na barra lateral. A liberação é gradual, então pode demorar a aparecer.\nPara começar, peça algo simples e fácil de conferir, como organizar uma pasta de downloads.\nCuidado: ele acompanha o que está na sua tela. Feche banco, senhas e documentos sigilosos antes, e fique de olho no que ele faz.\n\nMande para quem assina o ChatGPT e usa Windows.\n\nQual tarefa chata do computador você passaria para a IA?\n\nFonte: OpenAI e Neowin\n\n#chatgpt #windows #openai #inteligenciaartificial #noticiasdeia"
+ },
+ {
+  "id": "story chamada skydive windows",
+  "quando": "2026-12-21T20:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada skydive windows/story.mp4"
+  ]
  }
 ]

@@ -1,0 +1,14 @@
+{
+ "formato": "story",
+ "slides": [
+  {
+   "tipo": "story",
+   "rotulo": "Dica rápida",
+   "gancho": "Leu a explicação três vezes e ainda não entendeu?",
+   "texto": "Peça uma comparação com algo que você já conhece",
+   "codigo": "Explique o que é uma API\ncomparando com um restaurante.\nDepois diga onde essa\ncomparação deixa de valer.",
+   "linguagem": "Prompt",
+   "apoio": "O assunto novo se apoia no que você já sabe, e a última linha evita que você aprenda errado."
+  }
+ ]
+}

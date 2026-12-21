@@ -1,0 +1,16 @@
+{
+ "formato": "reel",
+ "duracao": 19,
+ "slides": [
+  {
+   "tipo": "reel",
+   "rotulo": "PROMPT",
+   "gancho": "Natal chegando e nenhuma ideia de presente?",
+   "texto": "Descreva a pessoa para a IA, e não só a idade dela:",
+   "linguagem": "Prompt",
+   "codigo": "Sugira 5 presentes até R$ 100\npara meu pai: 60 anos, adora\nchurrasco e reclama de dor nas\ncostas. Ele já tem facas.\nDiga por que cada um combina\ne qual dá para comprar hoje.",
+   "apoio": "Gostos, queixas e o que ela já tem tiram a IA do óbvio. Confira preço e prazo de entrega na loja.",
+   "fim": "Mande para quem deixa tudo para a última hora."
+  }
+ ]
+}

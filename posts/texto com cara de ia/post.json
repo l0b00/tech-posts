@@ -1,0 +1,46 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "IA: prompts",
+   "titulo": "Seu texto está com cara de robô?",
+   "subtitulo": "Todo mundo percebe quando a IA escreveu sozinha. Veja como deixar o texto com a sua cara."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "A situação",
+   "corpo": "Você pede um texto para a IA, copia, cola e envia. Está correto, mas soa estranho.\n\nFrases certinhas demais, elogios vagos e um final que poderia servir para qualquer empresa.\n\nQuem lê percebe, e a mensagem perde força justamente quando você queria parecer próximo."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "4 sinais que entregam",
+   "corpo": "• Abertura vazia: \"No mundo acelerado de hoje...\"\n\n• Palavras grandiosas: \"revolucionário\", \"jornada\", \"potencializar\"\n\n• Tudo em listas de três, com o mesmo ritmo\n\n• Nenhum detalhe real: sem nome, número ou situação concreta"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Por que isso acontece",
+   "corpo": "A IA escreve a partir dos padrões mais comuns que aprendeu. Sem saber como você fala, ela vai para o caminho do meio: um texto genérico, que serve para todos.\n\nA saída é dar a ela o que falta: uma amostra da sua escrita e fatos que só você conhece."
+  },
+  {
+   "tipo": "codigo",
+   "titulo": "Copie e use",
+   "linguagem": "Prompt",
+   "codigo": "Vou colar 2 textos que escrevi.\nObserve meu tom, o tamanho das\nfrases e as palavras que uso.\nDepois escreva [o que você quer]\nnesse estilo, usando só estes\nfatos: [seus fatos].\nEvite clichês e frases de efeito.\nSe faltar um detalhe, pergunte.",
+   "legenda": "Antes de colar seus textos, tire nomes e dados pessoais."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Exemplo prático",
+   "corpo": "Carla tem uma confeitaria e quer avisar os clientes do recesso.\n\nSem contexto: \"Agradecemos a sua parceria nesta jornada incrível. Desejamos um ano repleto de realizações!\"\n\nCom amostra e fatos: \"Oi! A gente para no dia 24 e volta dia 5. Quer bolo para o começo de janeiro? Me chama até terça que eu já separo a sua data.\""
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O toque final é seu",
+   "corpo": "Antes de enviar, leia em voz alta.\n\n• Travou numa frase? Reescreva do jeito que você falaria.\n\n• Corte a primeira frase e veja se faz falta. Muitas vezes não faz.\n\n• Coloque um detalhe que só você saberia contar."
+  },
+  {
+   "tipo": "fim",
+   "texto": "Salve para o próximo texto e mande para quem copia e cola direto da IA."
+  }
+ ]
+}

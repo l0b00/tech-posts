@@ -58,3 +58,8 @@ Uma publicação por linha, a mais recente no fim. Usado para não repetir temas
 | 2026-12-20 | 12:30 | story | diga o tamanho da resposta | IA: prompts | Dizer o tamanho da resposta (máx. 5 linhas, perguntar antes de continuar) |
 | 2026-12-20 | 18:00 | reel | chatgpt ve pela camera | IA: notícias | GPT-Live-1.2 (18/12): voz do ChatGPT escuta, fala e vê; vídeo ao vivo e tela compartilhada no celular nos planos pagos; pode ler errado letra pequena |
 | 2026-12-20 | 20:30 | story | chamada chatgpt camera | IA: notícias | Chamada para o Reel do ChatGPT com vídeo ao vivo |
+| 2026-12-21 | 08:00 | carrossel | texto com cara de ia | IA: prompts | Texto com cara de robô: 4 sinais, por que acontece, prompt com amostra dos seus textos + fatos reais, exemplo da confeitaria e revisão em voz alta |
+| 2026-12-21 | 10:00 | reel | prompt ideia de presente | IA no dia a dia | Prompt para ideia de presente de Natal descrevendo gostos, queixas, o que a pessoa já tem e o orçamento |
+| 2026-12-21 | 12:30 | story | peca uma analogia | IA: prompts | Pedir uma comparação com algo conhecido e onde ela deixa de valer |
+| 2026-12-21 | 18:00 | reel | skydive no windows | IA: notícias | Skydive chega ao Windows (18/12): Plus e Business Standard testam 1h por semana até 2/1; fechar banco e senhas antes |
+| 2026-12-21 | 20:30 | story | chamada skydive windows | IA: notícias | Chamada para o Reel do Skydive no Windows |
