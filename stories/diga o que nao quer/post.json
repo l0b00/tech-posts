@@ -1,0 +1,14 @@
+{
+ "formato": "story",
+ "slides": [
+  {
+   "tipo": "story",
+   "rotulo": "Dica rápida",
+   "gancho": "A IA sempre entrega o que você não pediu?",
+   "texto": "Diga também o que você NÃO quer na resposta",
+   "codigo": "Escreva um convite para a\nconfraternização da equipe.\nSem emojis, sem rimas e sem\nfrases como \"momento especial\".",
+   "linguagem": "Prompt",
+   "apoio": "Cortar o que você já sabe que não gosta poupa várias idas e vindas, e a resposta sai mais perto do que você queria."
+  }
+ ]
+}

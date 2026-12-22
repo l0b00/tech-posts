@@ -1,0 +1,46 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "IA no trabalho",
+   "titulo": "Sua planilha tem respostas que você não vê",
+   "subtitulo": "Veja como usar a IA para analisar dados sem saber fórmula nenhuma, e sem cair em conta errada."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "A situação",
+   "corpo": "Você tem uma planilha de vendas, gastos ou atendimentos com centenas de linhas.\n\nSabe que ali dentro tem a resposta para \"o que mais vende?\" ou \"onde estou gastando demais?\", mas não sabe por onde começar.\n\nMontar tabela dinâmica e gráfico leva uma tarde inteira."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "A dica",
+   "corpo": "ChatGPT, Claude e Gemini aceitam o arquivo da planilha. Mas não peça \"analise isso\" logo de cara.\n\n1. Primeiro, peça que ela descreva as colunas e aponte problemas: célula vazia, data em formato errado, nome repetido.\n\n2. Depois, faça uma pergunta de cada vez.\n\n3. Peça sempre a conta por trás de cada número."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Por que funciona",
+   "corpo": "Se a IA entendeu errado uma coluna (por exemplo, achou que \"valor\" era quantidade), todas as respostas seguintes saem erradas.\n\nA descrição inicial mostra na hora se ela leu certo. E pedir a conta deixa você conferir em vez de confiar no escuro."
+  },
+  {
+   "tipo": "codigo",
+   "titulo": "Copie e use",
+   "linguagem": "Prompt",
+   "codigo": "Anexei minha planilha de [tema].\nAntes de analisar, descreva cada\ncoluna e aponte dados faltando\nou estranhos.\nDepois responda: [sua pergunta].\nMostre a conta de cada número\ne sugira 1 gráfico que explique.",
+   "legenda": "Tire nomes, CPFs e telefones antes de enviar."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Exemplo prático",
+   "corpo": "Ana tem uma loja online e anexou as vendas do ano.\n\nA IA avisou: \"38 linhas estão sem data e há o mesmo produto escrito de 2 jeitos\". Ana corrigiu.\n\nDepois perguntou o que caiu no 2º semestre. Resposta: as capinhas, com a conta por mês e um gráfico de linhas. Ana conferiu 2 meses na planilha e bateu."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Cuidados",
+   "corpo": "• Confira por amostragem: pegue 2 ou 3 números e refaça na planilha.\n\n• Planilha muito grande pode ser lida só em parte. Pergunte quantas linhas ela considerou.\n\n• Dados da empresa: veja antes se a política do seu trabalho permite enviar."
+  },
+  {
+   "tipo": "fim",
+   "texto": "Salve para a próxima planilha e mande para quem perde a tarde montando relatório."
+  }
+ ]
+}

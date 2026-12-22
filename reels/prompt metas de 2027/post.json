@@ -1,0 +1,16 @@
+{
+ "formato": "reel",
+ "duracao": 19,
+ "slides": [
+  {
+   "tipo": "reel",
+   "rotulo": "PROMPT",
+   "gancho": "Suas metas de ano novo morrem em fevereiro?",
+   "texto": "Peça para a IA transformar a meta em passos pequenos:",
+   "linguagem": "Prompt",
+   "codigo": "Minha meta para 2027: [meta].\nTenho [X] horas por semana.\nDivida em passos de 15 minutos\npara janeiro e diga como medir\no progresso. Pergunte o que\njá me fez desistir antes.",
+   "apoio": "Meta grande assusta, passo pequeno cabe na rotina. E a última linha faz o plano contornar o que te travou antes.",
+   "fim": "Mande para quem já está fazendo a lista de metas."
+  }
+ ]
+}

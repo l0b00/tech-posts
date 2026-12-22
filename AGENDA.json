@@ -602,5 +602,57 @@
   "midia": [
    "stories/chamada skydive windows/story.mp4"
   ]
+ },
+ {
+  "id": "post analisar planilha com ia",
+  "quando": "2026-12-22T08:00:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/analisar planilha com ia/slide_1.jpg",
+   "posts/analisar planilha com ia/slide_2.jpg",
+   "posts/analisar planilha com ia/slide_3.jpg",
+   "posts/analisar planilha com ia/slide_4.jpg",
+   "posts/analisar planilha com ia/slide_5.jpg",
+   "posts/analisar planilha com ia/slide_6.jpg",
+   "posts/analisar planilha com ia/slide_7.jpg",
+   "posts/analisar planilha com ia/slide_8.jpg"
+  ],
+  "legenda": "IA no trabalho: como analisar uma planilha com IA sem saber fórmula nenhuma 📊\n\nVocê tem centenas de linhas de vendas ou gastos e sabe que a resposta está ali, mas montar tabela dinâmica leva a tarde toda.\nChatGPT, Claude e Gemini aceitam o arquivo da planilha. O segredo é não pedir \"analise isso\" logo de cara.\nPrimeiro peça que a IA descreva as colunas e aponte dados faltando ou estranhos. Se ela leu uma coluna errado, todas as respostas saem erradas.\nDepois, uma pergunta por vez, sempre pedindo a conta por trás de cada número, para você conferir.\n\nArraste para ver o prompt pronto, o exemplo da loja da Ana e os cuidados antes de enviar 👉\n\nSalve para a próxima planilha e mande para aquele colega que perde a tarde montando relatório.\n\nQual planilha você analisaria primeiro com a IA?\n\n#planilha #excel #inteligenciaartificial #dicasdeia #produtividade"
+ },
+ {
+  "id": "reel prompt metas de 2027",
+  "quando": "2026-12-22T10:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/prompt metas de 2027/reel.mp4",
+   "reels/prompt metas de 2027/capa.jpg"
+  ],
+  "legenda": "Prompt para metas de ano novo que não morrem em fevereiro 🎯\n\n\"Vou ler 20 livros em 2027\" parece ótimo em dezembro e pesa demais em janeiro.\nO que funciona é quebrar a meta em passos pequenos, que cabem no tempo que você realmente tem.\nPeça para a IA dividir em passos de 15 minutos para janeiro e dizer como medir o progresso.\nA última linha do prompt é a mais importante: ela faz a IA perguntar o que já te fez desistir antes, e o plano já nasce contornando isso.\n\nMande para quem já está fazendo a lista de metas.\n\nQual é a sua meta número 1 para 2027?\n\n#metas2027 #anonovo #prompts #inteligenciaartificial #produtividade"
+ },
+ {
+  "id": "story diga o que nao quer",
+  "quando": "2026-12-22T12:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/diga o que nao quer/story.mp4"
+  ]
+ },
+ {
+  "id": "reel claude sonnet 5.6 gratis",
+  "quando": "2026-12-22T18:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/claude sonnet 5.6 gratis/reel.mp4",
+   "reels/claude sonnet 5.6 gratis/capa.jpg"
+  ],
+  "legenda": "Claude: o plano grátis ganhou modelo novo, o Sonnet 5.6 🤖\n\nA Anthropic lançou em 21/12 o Claude Sonnet 5.6 e o Claude Opus 5.6.\nO Sonnet 5.6 virou o modelo padrão de quem usa o Claude de graça e foi pensado para o dia a dia: corrigir erros, escrever relatórios, preencher formulários.\nQuem assina um plano pago pode usar os dois. O Opus 5.6 é o indicado para trabalhos longos e difíceis, já que consegue seguir horas numa tarefa complexa com pouca orientação.\nNa prática: use o Sonnet para o dia a dia e deixe o Opus para o que é grande, como revisar um projeto inteiro. Os modelos anteriores continuam no seletor, se quiser comparar.\n\nMande para quem usa o Claude no plano grátis.\n\nVocê usa mais o Claude, o ChatGPT ou o Gemini?\n\nFonte: Anthropic\n\n#claude #anthropic #inteligenciaartificial #noticiasdeia #ia"
+ },
+ {
+  "id": "story chamada claude 5.6",
+  "quando": "2026-12-22T20:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada claude 5.6/story.mp4"
+  ]
  }
 ]

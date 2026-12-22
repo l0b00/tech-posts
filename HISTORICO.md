@@ -63,3 +63,8 @@ Uma publicação por linha, a mais recente no fim. Usado para não repetir temas
 | 2026-12-21 | 12:30 | story | peca uma analogia | IA: prompts | Pedir uma comparação com algo conhecido e onde ela deixa de valer |
 | 2026-12-21 | 18:00 | reel | skydive no windows | IA: notícias | Skydive chega ao Windows (18/12): Plus e Business Standard testam 1h por semana até 2/1; fechar banco e senhas antes |
 | 2026-12-21 | 20:30 | story | chamada skydive windows | IA: notícias | Chamada para o Reel do Skydive no Windows |
+| 2026-12-22 | 08:00 | carrossel | analisar planilha com ia | IA no trabalho | Analisar planilha com IA: pedir primeiro a descrição das colunas e problemas, uma pergunta por vez, a conta de cada número; prompt, exemplo da loja da Ana e cuidados (amostragem, dados pessoais) |
+| 2026-12-22 | 10:00 | reel | prompt metas de 2027 | IA no dia a dia | Prompt para metas de ano novo: passos de 15 min para janeiro, como medir e perguntar o que já fez desistir |
+| 2026-12-22 | 12:30 | story | diga o que nao quer | IA: prompts | Dizer o que NÃO quer na resposta (sem emojis, rimas, clichês) |
+| 2026-12-22 | 18:00 | reel | claude sonnet 5.6 gratis | IA: notícias | Claude Sonnet 5.6 e Opus 5.6 (21/12): Sonnet vira padrão no plano grátis, pagos têm os dois; Opus para tarefas longas |
+| 2026-12-22 | 20:30 | story | chamada claude 5.6 | IA: notícias | Chamada para o Reel do Claude Sonnet 5.6 e Opus 5.6 |
