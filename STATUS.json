@@ -353,5 +353,11 @@
     "status": "erro",
     "erro": "POST 17841476864574619/media_publish -> HTTP 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"Restringimos determinadas atividades para proteger nossa comunidade. Diga-nos se você acha que cometemos um equívoco.\",\"error_user_title\":\"a ação foi bloqueada\",\"fbtrace_id\":\"ACKHbnvgKypea1fZd3rumTA\"}}",
     "em": "2026-12-22T11:08:48+00:00"
+  },
+  "reel prompt metas de 2027": {
+    "status": "publicado",
+    "media_id": "18107382926640062",
+    "link": "https://www.instagram.com/reel/DhQHa12hH9S/",
+    "publicado_em": "2026-12-22T13:03:18+00:00"
   }
 }
