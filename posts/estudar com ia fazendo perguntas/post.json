@@ -1,0 +1,46 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "IA nos estudos",
+   "titulo": "Você relê a matéria e na prova dá branco?",
+   "subtitulo": "Use a IA para te testar, não para resumir. É assim que o conteúdo fica na cabeça."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "A situação",
+   "corpo": "Você lê o resumo, grifa, relê de novo. Parece que aprendeu.\n\nNa hora da prova, branco.\n\nPedir mais um resumo para a IA não ajuda: você só reconhece o texto quando vê, mas não consegue lembrar sozinho."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "A dica",
+   "corpo": "Transforme a IA na sua examinadora:\n\n1. Cole sua anotação ou o conteúdo da aula.\n\n2. Peça uma pergunta por vez, sem a resposta junto.\n\n3. Responda com suas palavras antes de ver a correção.\n\n4. No fim, peça a lista do que você errou."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Por que funciona",
+   "corpo": "Tentar lembrar a resposta, em vez de reler, é o que os estudos de aprendizagem chamam de prática de recuperação (ou recordação ativa).\n\nO esforço de buscar na memória é o que fixa o conteúdo.\n\nE cada erro mostra exatamente o que revisar, sem precisar reler o capítulo todo."
+  },
+  {
+   "tipo": "codigo",
+   "titulo": "Copie e use",
+   "linguagem": "Prompt",
+   "codigo": "Vou colar minha anotação de [matéria].\nFaça 1 pergunta por vez, só sobre\no que está no texto, sem a resposta.\nEspere eu responder, corrija e\nexplique o erro. No fim, liste\no que preciso revisar.",
+   "legenda": "\"Só sobre o que está no texto\" evita que ela cobre matéria que não caiu."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Exemplo prático",
+   "corpo": "Lucas tem prova de biologia sobre células e colou o resumo do caderno.\n\nA IA perguntou: \"Qual a função da mitocôndria?\" Ele respondeu: \"produzir proteína\".\n\nEla corrigiu: quem produz proteína é o ribossomo; a mitocôndria gera energia para a célula.\n\nNo fim, a lista de revisão tinha 3 itens, não o capítulo inteiro."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Cuidados",
+   "corpo": "• Se a correção da IA discordar de você, confira no livro ou no caderno. Ela também erra.\n\n• Repita no dia seguinte, só com o que você errou.\n\n• Não peça para ela responder por você: o ganho está no seu esforço de lembrar."
+  },
+  {
+   "tipo": "fim",
+   "texto": "Salve para a próxima prova e mande para aquele amigo que estuda só relendo resumo."
+  }
+ ]
+}

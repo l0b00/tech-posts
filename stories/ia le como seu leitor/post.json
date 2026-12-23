@@ -1,0 +1,14 @@
+{
+ "formato": "story",
+ "slides": [
+  {
+   "tipo": "story",
+   "rotulo": "Dica rápida",
+   "gancho": "Escreveu algo importante e não sabe se ficou claro?",
+   "texto": "Peça para a IA ler como o seu leitor",
+   "codigo": "Leia este e-mail como se fosse\nmeu chefe, com pressa. Diga onde\nvocê se perderia ou teria dúvida.",
+   "linguagem": "Prompt",
+   "apoio": "Ela aponta o trecho confuso antes de quem importa ler, e você corrige só o que precisa."
+  }
+ ]
+}

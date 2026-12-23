@@ -1,0 +1,16 @@
+{
+ "formato": "reel",
+ "duracao": 19,
+ "slides": [
+  {
+   "tipo": "reel",
+   "rotulo": "PROMPT",
+   "gancho": "Mensagem de Natal com cara de copiada?",
+   "texto": "Dê para a IA o que só você sabe sobre a pessoa:",
+   "linguagem": "Prompt",
+   "codigo": "Escreva uma mensagem de Natal\npara [nome], [relação].\nCite isto que vivemos em 2026:\n[fato]. Tom [carinhoso/leve],\naté 4 linhas, sem clichês\ncomo \"luz\" e \"paz\".",
+   "apoio": "A IA não conhece a história de vocês. É o fato real que faz a pessoa sentir que a mensagem foi escrita para ela.",
+   "fim": "Mande para quem ainda vai escrever as mensagens de Natal."
+  }
+ ]
+}

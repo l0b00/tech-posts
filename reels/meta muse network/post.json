@@ -1,0 +1,14 @@
+{
+ "formato": "reel",
+ "duracao": 19,
+ "slides": [
+  {
+   "tipo": "reel",
+   "rotulo": "NOTÍCIA",
+   "gancho": "Sua IA vai combinar o jantar por você",
+   "texto": "A Meta lançou em 21/12 o Muse Network: o seu Muse, agente de IA da Meta, conversa com o Muse de quem você autorizar para marcar planos e lembretes.",
+   "apoio": "Você escolhe o que cada contato pode ver e acompanha a conversa entre as IAs. Fonte: Meta.",
+   "fim": "Mande para quem sempre organiza os encontros da turma."
+  }
+ ]
+}

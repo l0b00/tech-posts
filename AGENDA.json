@@ -654,5 +654,57 @@
   "midia": [
    "stories/chamada claude 5.6/story.mp4"
   ]
+ },
+ {
+  "id": "post estudar com ia fazendo perguntas",
+  "quando": "2026-12-23T08:00:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/estudar com ia fazendo perguntas/slide_1.jpg",
+   "posts/estudar com ia fazendo perguntas/slide_2.jpg",
+   "posts/estudar com ia fazendo perguntas/slide_3.jpg",
+   "posts/estudar com ia fazendo perguntas/slide_4.jpg",
+   "posts/estudar com ia fazendo perguntas/slide_5.jpg",
+   "posts/estudar com ia fazendo perguntas/slide_6.jpg",
+   "posts/estudar com ia fazendo perguntas/slide_7.jpg",
+   "posts/estudar com ia fazendo perguntas/slide_8.jpg"
+  ],
+  "legenda": "IA nos estudos: pare de pedir resumo e peça para a IA te testar 📚\n\nReler e grifar dá a sensação de que você aprendeu, mas na prova vem o branco: você só reconhece o texto quando vê.\nO que fixa o conteúdo é tentar lembrar a resposta sozinho, a chamada prática de recuperação.\nPor isso, cole sua anotação e peça para a IA fazer uma pergunta por vez, corrigir e listar no fim o que você errou.\nAssim você revisa só o que precisa, e não o capítulo inteiro.\n\nArraste para ver o prompt pronto e o exemplo da prova de biologia ➡️\n\nSalve para a próxima prova e mande para aquele amigo que estuda só relendo resumo.\n\nComo você costuma estudar para prova?\n\n#estudarcomia #inteligenciaartificial #dicasdeestudo #chatgpt #promptsdeia"
+ },
+ {
+  "id": "reel prompt mensagem de natal",
+  "quando": "2026-12-23T10:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/prompt mensagem de natal/reel.mp4",
+   "reels/prompt mensagem de natal/capa.jpg"
+  ],
+  "legenda": "Prompt para mensagem de Natal que não parece copiada da internet 🎄\n\nQuando você pede só \"escreva uma mensagem de Natal\", a IA devolve aquele texto genérico de luz, paz e renovação, igual ao de todo mundo.\nO segredo é entregar o que só você sabe: quem é a pessoa, o que vocês viveram em 2026 e o tom que combina com a relação.\nO limite de linhas e a proibição de clichês fazem o resto. Depois, leia em voz alta e ajuste com o seu jeito de falar.\n\nMande para quem ainda vai escrever as mensagens de Natal.\n\nPara quem você vai mandar a primeira mensagem?\n\n#promptsdeia #natal #inteligenciaartificial #chatgpt #ianodiaadia"
+ },
+ {
+  "id": "story ia le como seu leitor",
+  "quando": "2026-12-23T12:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/ia le como seu leitor/story.mp4"
+  ]
+ },
+ {
+  "id": "reel meta muse network",
+  "quando": "2026-12-23T18:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/meta muse network/reel.mp4",
+   "reels/meta muse network/capa.jpg"
+  ],
+  "legenda": "Meta Muse: agora a sua IA conversa com a IA dos seus amigos 🤝\n\nA Meta lançou em 21/12 o Muse Network. Com ele, o seu Muse (o agente pessoal de IA da Meta) se conecta ao Muse de pessoas que você escolher, como família, amigos e colegas.\nAs IAs combinam planos, lembretes e tarefas em segundo plano: marcar o jantar de aniversário, reorganizar quem busca as crianças quando um voo atrasa, preparar follow-ups para você aprovar.\nVocê define o que cada contato pode ver, acompanha a conversa entre as IAs em tempo real e, por padrão, o Muse pergunta antes de compartilhar algo além do permitido. Segundo a Meta, chega onde o Muse está disponível e também no WhatsApp.\nDica: comece liberando pouco e só para quem você confia.\n\nMande para quem sempre organiza os encontros da turma.\n\nVocê deixaria a sua IA combinar planos por você?\n\nFonte: Meta\n\n#meta #muse #agentesdeia #noticiasdeia #inteligenciaartificial"
+ },
+ {
+  "id": "story chamada muse network",
+  "quando": "2026-12-23T20:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada muse network/story.mp4"
+  ]
  }
 ]
