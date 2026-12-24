@@ -73,3 +73,8 @@ Uma publicação por linha, a mais recente no fim. Usado para não repetir temas
 | 2026-12-23 | 12:30 | story | ia le como seu leitor | IA: prompts | Pedir que a IA leia o texto como o leitor (chefe com pressa) e diga onde se perderia |
 | 2026-12-23 | 18:00 | reel | meta muse network | IA: notícias | Meta Muse Network (21/12): o Muse conversa com o Muse de contatos autorizados para combinar planos e lembretes; você controla o que cada um vê e acompanha a conversa |
 | 2026-12-23 | 20:30 | story | chamada muse network | IA: notícias | Chamada para o Reel do Muse Network da Meta |
+| 2026-12-24 | 08:00 | carrossel | golpe da voz clonada | IA: cuidados | Golpe da voz clonada por IA (pedido de Pix com a voz de parente): como funciona, palavra-código da família, ligar de volta no número salvo, mensagem pronta para o grupo, exemplo da Dona Marta |
+| 2026-12-24 | 10:00 | reel | prompt cronograma da ceia | IA no dia a dia | Prompt para cronograma da ceia de trás para frente: horário, pessoas, pratos, 1 forno, o que adiantar |
+| 2026-12-24 | 12:30 | story | edite a sua pergunta | IA: prompts | Editar a primeira mensagem (lápis) em vez de acumular correções na conversa |
+| 2026-12-24 | 18:00 | reel | chatgpt anota reunioes | IA: notícias | Dot do ChatGPT anota reuniões (22/12): app do Mac, áudio do computador, notas e tarefas, sem entrar na chamada; só Business e Enterprise; pedir permissão a todos |
+| 2026-12-24 | 20:30 | story | chamada chatgpt reunioes | IA: notícias | Chamada para o Reel do ChatGPT que anota reuniões |

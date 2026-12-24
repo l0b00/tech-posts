@@ -1,0 +1,12 @@
+{
+ "formato": "story",
+ "slides": [
+  {
+   "tipo": "story",
+   "rotulo": "Dica rápida",
+   "gancho": "A IA entendeu errado e a conversa virou uma bagunça de correções?",
+   "texto": "Edite a sua primeira mensagem em vez de corrigir depois",
+   "apoio": "Corrigindo no meio, o erro continua na conversa e pode voltar. Editando o pedido (o lápis na sua mensagem), a IA responde do zero, já do jeito certo."
+  }
+ ]
+}

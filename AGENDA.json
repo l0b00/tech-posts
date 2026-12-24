@@ -706,5 +706,57 @@
   "midia": [
    "stories/chamada muse network/story.mp4"
   ]
+ },
+ {
+  "id": "post golpe da voz clonada",
+  "quando": "2026-12-24T08:00:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/golpe da voz clonada/slide_1.jpg",
+   "posts/golpe da voz clonada/slide_2.jpg",
+   "posts/golpe da voz clonada/slide_3.jpg",
+   "posts/golpe da voz clonada/slide_4.jpg",
+   "posts/golpe da voz clonada/slide_5.jpg",
+   "posts/golpe da voz clonada/slide_6.jpg",
+   "posts/golpe da voz clonada/slide_7.jpg",
+   "posts/golpe da voz clonada/slide_8.jpg"
+  ],
+  "legenda": "Golpe da voz clonada com IA: como não cair neste fim de ano 📞\n\nCom alguns áudios das redes ou mensagens de voz, golpistas usam IA para imitar a voz de um filho, neto ou amigo e pedir um Pix urgente.\nA voz parece idêntica, e o golpe aposta na pressa e na emoção para você agir antes de pensar.\nA defesa mais simples é combinar com a família uma palavra-código que não aparece nas redes. Sem a palavra, desligue e ligue de volta para o número que você já tem salvo.\n\nArraste para ver a mensagem pronta para o grupo da família e um exemplo real de como funciona ➡️\n\nSalve e mande no grupo da família antes da ceia de hoje.\n\nAlguém da sua família já recebeu uma ligação estranha assim?\n\n#golpe #inteligenciaartificial #deepfake #segurancadigital #iacuidados"
+ },
+ {
+  "id": "reel prompt cronograma da ceia",
+  "quando": "2026-12-24T10:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/prompt cronograma da ceia/reel.mp4",
+   "reels/prompt cronograma da ceia/capa.jpg"
+  ],
+  "legenda": "Prompt para organizar a ceia de Natal sem correria 🎄\n\nCeia hoje à noite e a lista de pratos ainda solta na cabeça? O risco é tudo ficar pronto na mesma hora, ou o peru disputar o forno com a farofa.\nPeça para a IA montar o cronograma de trás para frente: você diz a hora da ceia, quantas pessoas, os pratos e quantos fornos tem.\nEla devolve o que fazer a cada hora e o que dá para adiantar agora de manhã. Confira os tempos de forno da sua receita.\n\nMande para quem vai cozinhar a ceia hoje.\n\nQual prato da sua ceia dá mais trabalho?\n\n#promptsdeia #natal #ceiadenatal #inteligenciaartificial #ianodiaadia"
+ },
+ {
+  "id": "story edite a sua pergunta",
+  "quando": "2026-12-24T12:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/edite a sua pergunta/story.mp4"
+  ]
+ },
+ {
+  "id": "reel chatgpt anota reunioes",
+  "quando": "2026-12-24T18:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/chatgpt anota reunioes/reel.mp4",
+   "reels/chatgpt anota reunioes/capa.jpg"
+  ],
+  "legenda": "ChatGPT agora anota suas reuniões, sem entrar na chamada 📝\n\nDesde 22/12, a OpenAI começou a liberar no app do ChatGPT para Mac uma função em que o dot (o assistente do ChatGPT) acompanha a reunião pelo áudio do computador.\nEle transcreve, entrega notas e tarefas no fim e você pode perguntar em particular o que foi dito durante a chamada. Se você prometer mandar algo, ele oferece um rascunho.\nPor enquanto é só para os planos Business e Enterprise (no Enterprise, o administrador precisa ativar).\nCuidado: ele não avisa os outros participantes, então peça permissão a todos antes de gravar.\n\nMande para quem sai de toda reunião sem saber o que ficou combinado.\n\nVocê usaria uma IA para anotar suas reuniões?\n\nFonte: OpenAI (notas de versão do ChatGPT)\n\n#chatgpt #openai #noticiasdeia #ianotrabalho #inteligenciaartificial"
+ },
+ {
+  "id": "story chamada chatgpt reunioes",
+  "quando": "2026-12-24T20:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada chatgpt reunioes/story.mp4"
+  ]
  }
 ]

@@ -1,0 +1,14 @@
+{
+ "formato": "reel",
+ "duracao": 19,
+ "slides": [
+  {
+   "tipo": "reel",
+   "rotulo": "NOTÍCIA",
+   "gancho": "O ChatGPT agora anota suas reuniões",
+   "texto": "Desde 22/12, no app do Mac, o dot do ChatGPT escuta a reunião pelo áudio do computador e entrega notas e tarefas, sem entrar na chamada.",
+   "apoio": "Por enquanto só nos planos Business e Enterprise, e peça permissão a todos antes de gravar. Fonte: OpenAI.",
+   "fim": "Mande para quem sai de toda reunião sem saber o que ficou combinado."
+  }
+ ]
+}

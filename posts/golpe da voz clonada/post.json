@@ -1,0 +1,46 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "IA: cuidados",
+   "titulo": "Ligaram com a voz do seu filho pedindo Pix?",
+   "subtitulo": "Golpistas já usam IA para imitar a voz de quem você ama. Veja como se proteger neste fim de ano."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "A situação",
+   "corpo": "O telefone toca. É a voz do seu filho, nervoso: bateu o carro, precisa de um Pix agora e pede para você não contar a ninguém.\n\nA voz é idêntica.\n\nMas quem está falando é um golpista usando inteligência artificial."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Como o golpe funciona",
+   "corpo": "Ferramentas de clonagem de voz aprendem o jeito de falar de uma pessoa a partir de áudios curtos: vídeos nas redes, mensagens de voz, uma ligação gravada.\n\nO golpista digita o texto e a IA fala com aquela voz.\n\nExiste também a versão em vídeo, com o rosto copiado: o chamado deepfake."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "A defesa: uma palavra-código",
+   "corpo": "Combine com a família uma palavra ou pergunta que só vocês sabem.\n\n1. Escolha algo que não aparece nas redes (nada de nome do pet ou data de aniversário).\n\n2. Se alguém ligar pedindo dinheiro com urgência, peça a palavra.\n\n3. Sem a palavra, desligue e ligue de volta para o número que você já tem salvo."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Por que funciona",
+   "corpo": "Esse golpe depende de pressa e emoção: você age antes de pensar.\n\nA IA copia a voz, mas não sabe o que só a família combinou.\n\nE ligar de volta tira o golpista da linha, porque ele não controla o número verdadeiro da pessoa."
+  },
+  {
+   "tipo": "codigo",
+   "titulo": "Mande no grupo da família",
+   "linguagem": "Mensagem",
+   "codigo": "Família, golpistas já imitam\nvoz com IA. Vamos combinar uma\npalavra-código: se alguém ligar\npedindo dinheiro com pressa,\npergunte a palavra. Sem ela,\ndesligue e ligue de volta.",
+   "legenda": "A palavra em si, combine pessoalmente ou por ligação, nunca por escrito no grupo."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Exemplo prático",
+   "corpo": "Dona Marta recebeu uma ligação com a voz do neto: \"Vó, me meti numa encrenca, preciso de dinheiro agora.\"\n\nEla perguntou: \"Qual é a nossa palavra?\" Silêncio. A ligação caiu.\n\nEla ligou para o neto no número salvo. Ele estava no trabalho, tudo bem."
+  },
+  {
+   "tipo": "fim",
+   "texto": "Salve e mande no grupo da família antes da ceia de hoje."
+  }
+ ]
+}

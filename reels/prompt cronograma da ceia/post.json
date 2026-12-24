@@ -1,0 +1,16 @@
+{
+ "formato": "reel",
+ "duracao": 19,
+ "slides": [
+  {
+   "tipo": "reel",
+   "rotulo": "PROMPT",
+   "gancho": "Ceia hoje e nada organizado?",
+   "texto": "Peça para a IA montar o cronograma de trás para frente:",
+   "linguagem": "Prompt",
+   "codigo": "Ceia às [22h] para [8] pessoas.\nPratos: [lista]. Tenho 1 forno.\nMonte um cronograma de trás\npara frente: o que fazer a cada\nhora e o que dá para adiantar.",
+   "apoio": "Partir do horário da ceia mostra quando começar cada prato, e avisar do forno evita dois assados na mesma hora.",
+   "fim": "Mande para quem vai cozinhar a ceia hoje."
+  }
+ ]
+}
