@@ -1,0 +1,16 @@
+{
+ "formato": "reel",
+ "duracao": 19,
+ "slides": [
+  {
+   "tipo": "reel",
+   "rotulo": "PROMPT",
+   "gancho": "Sobrou comida da ceia?",
+   "texto": "Peça para a IA transformar as sobras em pratos novos:",
+   "linguagem": "Prompt",
+   "codigo": "Sobrou da ceia: [peru, arroz,\nfarofa, salpicão]. Sugira 3\npratos novos com essas sobras,\nusando o que tenho em casa:\n[ingredientes]. Até 30 min cada.",
+   "apoio": "Dizer o que sobrou e o que tem em casa evita receita que pede ida ao mercado, e o limite de tempo deixa tudo prático.",
+   "fim": "Mande para quem está com a geladeira cheia de sobras."
+  }
+ ]
+}

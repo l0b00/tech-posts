@@ -758,5 +758,57 @@
   "midia": [
    "stories/chamada chatgpt reunioes/story.mp4"
   ]
+ },
+ {
+  "id": "post ia concorda com tudo",
+  "quando": "2026-12-25T08:00:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/ia concorda com tudo/slide_1.jpg",
+   "posts/ia concorda com tudo/slide_2.jpg",
+   "posts/ia concorda com tudo/slide_3.jpg",
+   "posts/ia concorda com tudo/slide_4.jpg",
+   "posts/ia concorda com tudo/slide_5.jpg",
+   "posts/ia concorda com tudo/slide_6.jpg",
+   "posts/ia concorda com tudo/slide_7.jpg",
+   "posts/ia concorda com tudo/slide_8.jpg"
+  ],
+  "legenda": "Prompt para a IA parar de elogiar tudo e dar uma opinião honesta 🧐\n\nVocê pergunta \"ficou bom?\" e a IA só elogia. Isso tem nome: bajulação. Os modelos tendem a concordar com você, ainda mais quando você mostra que gostou.\nO jeito de virar o jogo é não dizer que o trabalho é seu, dar critérios (para quem é e o que precisa conseguir) e pedir os problemas primeiro, com nota de 0 a 10.\nE lembre: a crítica da IA também não é verdade absoluta. A decisão final é sua.\n\nArraste para ver o prompt pronto e o exemplo da proposta da Júlia ➡️\n\nSalve para a próxima revisão e mande para aquele colega que confia em todo elogio da IA.\n\nA IA já te elogiou por algo que depois deu errado?\n\n#promptsdeia #inteligenciaartificial #chatgpt #produtividade #dicasdeia"
+ },
+ {
+  "id": "reel prompt sobras da ceia",
+  "quando": "2026-12-25T10:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/prompt sobras da ceia/reel.mp4",
+   "reels/prompt sobras da ceia/capa.jpg"
+  ],
+  "legenda": "Prompt para aproveitar as sobras da ceia de Natal 🍽️\n\nO Natal passou e a geladeira está cheia de peru, arroz, farofa e salpicão. Comer a mesma coisa por três dias ninguém merece.\nDiga à IA o que sobrou, o que mais você tem em casa e quanto tempo quer gastar. Ela sugere pratos novos sem precisar de ida ao mercado.\nConfira se as sobras foram guardadas na geladeira e use o seu bom senso com o que já está há muito tempo fora.\n\nMande para quem está com a geladeira cheia de sobras.\n\nQual sobra da ceia sempre fica na sua casa?\n\n#promptsdeia #natal #receitas #inteligenciaartificial #ianodiaadia"
+ },
+ {
+  "id": "story peca um checklist",
+  "quando": "2026-12-25T12:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/peca um checklist/story.mp4"
+  ]
+ },
+ {
+  "id": "reel chatgpt cria sons",
+  "quando": "2026-12-25T18:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/chatgpt cria sons/reel.mp4",
+   "reels/chatgpt cria sons/capa.jpg"
+  ],
+  "legenda": "ChatGPT agora cria efeitos sonoros, ambiente e música instrumental 🔊\n\nQuem faz vídeo ou apresentação conhece a novela: procurar o barulho certo em banco de sons e torcer para combinar.\nDesde 23/12, nos planos pagos do ChatGPT (web e computador), dá para descrever o som e ele gera efeitos, ambiente, música instrumental e fala. Exemplo da própria OpenAI: \"chuva fraca ao fundo e um rangido quando a porta abrir\".\nNo ChatGPT, o recurso pede o modo com mais raciocínio, e ainda não está na API.\n\nMande para aquele amigo que edita vídeo e vive caçando efeito sonoro.\n\nQue som você criaria primeiro?\n\nFonte: notas de versão do ChatGPT (OpenAI), 23/12/2026.\n\n#chatgpt #openai #inteligenciaartificial #ianoticias #edicaodevideo"
+ },
+ {
+  "id": "story chamada chatgpt sons",
+  "quando": "2026-12-25T20:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada chatgpt sons/story.mp4"
+  ]
  }
 ]

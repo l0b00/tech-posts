@@ -1,0 +1,46 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "IA: prompts",
+   "titulo": "A IA elogia tudo o que você mostra?",
+   "subtitulo": "Ela tende a concordar com você. Veja como arrancar uma opinião honesta sobre o seu texto, ideia ou código."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "A situação",
+   "corpo": "Você cola seu texto e pergunta: \"Ficou bom?\"\n\nA IA responde: \"Ótimo texto! Claro e bem estruturado.\"\n\nVocê manda para o chefe, e ele devolve com cinco correções."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Por que isso acontece",
+   "corpo": "Parte do treino dos modelos usa notas dadas por pessoas, e pessoas costumam preferir respostas agradáveis.\n\nPor isso a IA tende a concordar com você e suavizar as críticas. Esse comportamento tem nome: bajulação.\n\nE quanto mais você mostra que gostou, mais ela concorda."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Como pedir uma opinião honesta",
+   "corpo": "1. Não diga que o trabalho é seu nem que gostou dele.\n\n2. Dê critérios: para quem é e o que precisa conseguir.\n\n3. Peça os problemas primeiro, do mais grave ao menos grave.\n\n4. Peça uma nota de 0 a 10 e o que falta para chegar ao 10."
+  },
+  {
+   "tipo": "codigo",
+   "titulo": "Prompt pronto",
+   "linguagem": "Prompt",
+   "codigo": "Avalie o texto abaixo como um\nrevisor exigente. Público:\n[quem vai ler]. Objetivo: [o que\nprecisa conseguir]. Liste os 3\nmaiores problemas, do mais grave\nao menos grave. Dê nota de 0 a 10\ne diga o que falta para o 10.\nNão elogie antes das críticas.",
+   "legenda": "Troque \"texto\" por ideia, currículo ou código. Funciona do mesmo jeito."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Exemplo prático",
+   "corpo": "A Júlia ia mandar uma proposta para um cliente.\n\nPerguntando \"ficou bom?\", ouviu só elogios.\n\nCom o prompt, a IA deu nota 6 e apontou: o preço aparecia antes do benefício e o prazo não estava claro.\n\nEla mudou a ordem, deixou o prazo explícito e mandou uma versão bem mais forte."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Um cuidado",
+   "corpo": "A crítica da IA também não é verdade absoluta.\n\nSe ela apontar um problema que não faz sentido para o seu caso, pergunte por quê. Se a explicação não convencer, ignore.\n\nA decisão final continua sendo sua."
+  },
+  {
+   "tipo": "fim",
+   "texto": "Salve para a próxima revisão e mande para quem confia em todo elogio da IA."
+  }
+ ]
+}

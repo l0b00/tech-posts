@@ -78,3 +78,8 @@ Uma publicação por linha, a mais recente no fim. Usado para não repetir temas
 | 2026-12-24 | 12:30 | story | edite a sua pergunta | IA: prompts | Editar a primeira mensagem (lápis) em vez de acumular correções na conversa |
 | 2026-12-24 | 18:00 | reel | chatgpt anota reunioes | IA: notícias | Dot do ChatGPT anota reuniões (22/12): app do Mac, áudio do computador, notas e tarefas, sem entrar na chamada; só Business e Enterprise; pedir permissão a todos |
 | 2026-12-24 | 20:30 | story | chamada chatgpt reunioes | IA: notícias | Chamada para o Reel do ChatGPT que anota reuniões |
+| 2026-12-25 | 08:00 | carrossel | ia concorda com tudo | IA: prompts | IA que elogia tudo (bajulação): por que acontece, 4 passos para opinião honesta (não dizer que é seu, critérios, problemas primeiro, nota 0-10), prompt de revisor exigente, exemplo da proposta da Júlia e cuidado |
+| 2026-12-25 | 10:00 | reel | prompt sobras da ceia | IA no dia a dia | Prompt para transformar sobras da ceia em 3 pratos novos com o que tem em casa, até 30 min |
+| 2026-12-25 | 12:30 | story | peca um checklist | IA: prompts | Pedir que a IA transforme a resposta longa em checklist na ordem de execução |
+| 2026-12-25 | 18:00 | reel | chatgpt cria sons | IA: notícias | ChatGPT gera sons (23/12): efeitos, ambiente, música instrumental e fala por texto; planos pagos, web e computador; modo com mais raciocínio; fora da API |
+| 2026-12-25 | 20:30 | story | chamada chatgpt sons | IA: notícias | Chamada para o Reel do ChatGPT que cria sons |

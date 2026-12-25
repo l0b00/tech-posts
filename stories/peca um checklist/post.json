@@ -1,0 +1,14 @@
+{
+ "formato": "story",
+ "slides": [
+  {
+   "tipo": "story",
+   "rotulo": "Dica rápida",
+   "gancho": "Olha essa dica para não se perder numa resposta enorme da IA:",
+   "texto": "Peça para ela virar um checklist",
+   "codigo": "Transforme essa resposta em um\nchecklist, na ordem em que\ndevo fazer cada coisa.",
+   "linguagem": "Prompt",
+   "apoio": "O textão vira passos curtos para marcar um por um, e fica fácil ver o que já fez e o que falta."
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "formato": "reel",
+ "duracao": 20,
+ "slides": [
+  {
+   "tipo": "reel",
+   "rotulo": "NOTÍCIA",
+   "gancho": "O ChatGPT agora cria sons",
+   "texto": "Desde 23/12, nos planos pagos (web e computador), você descreve e ele gera efeitos, ambiente, música instrumental e fala.",
+   "linguagem": "Prompt",
+   "codigo": "Coloque chuva fraca ao fundo e\num rangido quando a porta abrir.",
+   "apoio": "Dá para sonorizar vídeos e apresentações sem caçar áudio em banco de sons. Fonte: OpenAI.",
+   "fim": "Mande para quem edita vídeo e vive procurando efeito sonoro."
+  }
+ ]
+}
