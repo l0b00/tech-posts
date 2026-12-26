@@ -1,0 +1,14 @@
+{
+ "formato": "story",
+ "slides": [
+  {
+   "tipo": "story",
+   "rotulo": "Dica rápida",
+   "gancho": "Olha essa dica para a IA responder como alguém que entende do assunto:",
+   "texto": "Diga quem ela deve ser",
+   "codigo": "Aja como um contador experiente\ne me explique, sem termos\ntécnicos, como funciona a\n[declaração anual do MEI].",
+   "linguagem": "Prompt",
+   "apoio": "O papel muda o vocabulário e o que ela prioriza na resposta. Só não substitui um profissional em decisão importante."
+  }
+ ]
+}

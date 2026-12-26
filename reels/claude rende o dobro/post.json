@@ -1,0 +1,14 @@
+{
+ "formato": "reel",
+ "duracao": 19,
+ "slides": [
+  {
+   "tipo": "reel",
+   "rotulo": "NOTÍCIA",
+   "gancho": "O Claude rende o dobro até 3/1",
+   "texto": "Nos planos pagos (Pro, Max, Ultra e Team), o uso conta pela metade nos limites de 5 horas e semanal até 3/1. O plano grátis fica de fora.",
+   "apoio": "É a hora de tirar do papel aquela tarefa grande que você adiava por medo do limite. Fonte: Anthropic.",
+   "fim": "Mande para quem vive batendo no limite do Claude."
+  }
+ ]
+}

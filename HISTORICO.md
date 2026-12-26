@@ -83,3 +83,8 @@ Uma publicação por linha, a mais recente no fim. Usado para não repetir temas
 | 2026-12-25 | 12:30 | story | peca um checklist | IA: prompts | Pedir que a IA transforme a resposta longa em checklist na ordem de execução |
 | 2026-12-25 | 18:00 | reel | chatgpt cria sons | IA: notícias | ChatGPT gera sons (23/12): efeitos, ambiente, música instrumental e fala por texto; planos pagos, web e computador; modo com mais raciocínio; fora da API |
 | 2026-12-25 | 20:30 | story | chamada chatgpt sons | IA: notícias | Chamada para o Reel do ChatGPT que cria sons |
+| 2026-12-26 | 08:00 | carrossel | data de corte da ia | IA sem mistério | Data de corte: por que a IA dá informação desatualizada com confiança, 4 passos (busca na web, link e data, período das fontes, abrir o link), prompt pronto, exemplo da bagagem de mão do Rafael e quando a busca não é necessária |
+| 2026-12-26 | 10:00 | reel | prompt lista de mala | IA no dia a dia | Prompt para lista de mala do réveillon com destino, dias, clima, programa, só bagagem de mão, por categoria e o que deixar de levar |
+| 2026-12-26 | 12:30 | story | de um papel para a ia | IA: prompts | Dar um papel à IA ("aja como um contador experiente") e o limite disso |
+| 2026-12-26 | 18:00 | reel | claude rende o dobro | IA: notícias | Promoção de fim de ano do Claude (21/12 a 3/1): uso conta pela metade nos limites de 5h e semanal em Pro, Max, Ultra e Team; grátis e API fora |
+| 2026-12-26 | 20:30 | story | chamada claude dobro | IA: notícias | Chamada para o Reel do Claude com uso em dobro até 3/1 |

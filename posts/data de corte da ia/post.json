@@ -1,0 +1,46 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "IA sem mistério",
+   "titulo": "Por que a IA não sabe o que aconteceu ontem?",
+   "subtitulo": "Ela pode te passar uma informação velha com toda a confiança. Entenda a data de corte e como pedir a resposta atualizada."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "A situação",
+   "corpo": "Você pergunta à IA o preço de um produto, a versão mais nova de um app ou uma regra que mudou.\n\nEla responde com segurança.\n\nSó que a informação é de meses atrás, e ela não avisa."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Por que isso acontece",
+   "corpo": "O modelo aprende com textos coletados até uma certa data. Isso se chama data de corte.\n\nO que aconteceu depois disso ficou de fora do treino.\n\nE como a IA sempre tenta responder, ela preenche a lacuna com o que sabia, mesmo que esteja desatualizado."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Como pedir a resposta atualizada",
+   "corpo": "1. Ative a busca na web quando o assunto muda rápido: preço, lei, versão, horário, notícia.\n\n2. Peça o link e a data de cada fonte.\n\n3. Diga de quando as fontes precisam ser.\n\n4. Abra pelo menos um link antes de usar a informação."
+  },
+  {
+   "tipo": "codigo",
+   "titulo": "Prompt pronto",
+   "linguagem": "Prompt",
+   "codigo": "Pesquise na web antes de\nresponder: [sua pergunta].\nUse fontes dos últimos [30 dias].\nPara cada informação, mostre o\nlink e a data da fonte. Se não\nachar nada recente, diga isso\nem vez de chutar.",
+   "legenda": "Use nos assistentes com busca na web, como ChatGPT, Claude, Gemini e Copilot."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Exemplo prático",
+   "corpo": "O Rafael perguntou qual era o limite da bagagem de mão na companhia aérea da viagem de réveillon.\n\nSem busca, a IA deu uma regra antiga.\n\nCom o prompt, ela trouxe o link da página da companhia, com a data, e a regra tinha mudado.\n\nEle conferiu no site e fez a mala certa."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Quando não precisa de busca",
+   "corpo": "Para explicar um conceito, revisar um texto seu ou ter ideias, a data de corte quase não pesa.\n\nLigue a busca quando a resposta depende do que é verdade hoje.\n\nRegra simples: se a resposta pode ter mudado desde o ano passado, peça a fonte."
+  },
+  {
+   "tipo": "fim",
+   "texto": "Salve para lembrar de ligar a busca e mande para quem confia em tudo o que a IA responde."
+  }
+ ]
+}

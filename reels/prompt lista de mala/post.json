@@ -1,0 +1,16 @@
+{
+ "formato": "reel",
+ "duracao": 19,
+ "slides": [
+  {
+   "tipo": "reel",
+   "rotulo": "PROMPT",
+   "gancho": "Sempre esquece algo na viagem?",
+   "texto": "Peça para a IA montar a sua lista de mala:",
+   "linguagem": "Prompt",
+   "codigo": "Vou para [destino] por [5] dias.\nClima: [previsão]. Programa:\n[praia, festa de réveillon].\nSó bagagem de mão. Monte a lista\nde mala por categoria e diga o\nque posso deixar de levar.",
+   "apoio": "Com clima, programa e tipo de bagagem, a lista sai do seu jeito, e não aquela lista genérica da internet.",
+   "fim": "Mande para quem vai viajar no réveillon."
+  }
+ ]
+}

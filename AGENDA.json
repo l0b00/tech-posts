@@ -810,5 +810,57 @@
   "midia": [
    "stories/chamada chatgpt sons/story.mp4"
   ]
+ },
+ {
+  "id": "post data de corte da ia",
+  "quando": "2026-12-26T08:00:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/data de corte da ia/slide_1.jpg",
+   "posts/data de corte da ia/slide_2.jpg",
+   "posts/data de corte da ia/slide_3.jpg",
+   "posts/data de corte da ia/slide_4.jpg",
+   "posts/data de corte da ia/slide_5.jpg",
+   "posts/data de corte da ia/slide_6.jpg",
+   "posts/data de corte da ia/slide_7.jpg",
+   "posts/data de corte da ia/slide_8.jpg"
+  ],
+  "legenda": "IA desatualizada: por que ela não sabe o que aconteceu ontem 📅\n\nVocê pergunta um preço, uma regra ou a versão de um app e a IA responde com toda a confiança. Só que a informação pode ser de meses atrás.\nIsso tem nome: data de corte. O modelo aprende com textos até uma certa data, e o que veio depois ficou de fora do treino.\nA saída é ligar a busca na web quando o assunto muda rápido e pedir o link e a data de cada fonte. Para explicar conceitos ou revisar seus textos, a data de corte quase não pesa.\n\nArraste para ver o prompt pronto e o exemplo da bagagem de mão do Rafael ➡️\n\nSalve para lembrar de ligar a busca e mande para aquele amigo que confia em tudo o que a IA responde.\n\nA IA já te passou uma informação desatualizada?\n\n#inteligenciaartificial #iasemmisterio #chatgpt #promptsdeia #dicasdeia"
+ },
+ {
+  "id": "reel prompt lista de mala",
+  "quando": "2026-12-26T10:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/prompt lista de mala/reel.mp4",
+   "reels/prompt lista de mala/capa.jpg"
+  ],
+  "legenda": "Prompt para montar a lista de mala da viagem de réveillon 🧳\n\nTodo ano é a mesma coisa: você chega no destino e percebe que esqueceu o carregador, o protetor solar ou a roupa da virada.\nPeça para a IA montar a lista contando o destino, os dias, o clima, o que vai fazer e se vai só com bagagem de mão. Assim a lista sai do seu jeito, separada por categoria, e ainda mostra o que dá para deixar em casa.\nConfira a previsão do tempo e as regras de bagagem da sua companhia antes de fechar a mala.\n\nMande para quem vai viajar no réveillon.\n\nQual item você sempre esquece de levar?\n\n#promptsdeia #viagem #reveillon #inteligenciaartificial #ianodiaadia"
+ },
+ {
+  "id": "story de um papel para a ia",
+  "quando": "2026-12-26T12:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/de um papel para a ia/story.mp4"
+  ]
+ },
+ {
+  "id": "reel claude rende o dobro",
+  "quando": "2026-12-26T18:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/claude rende o dobro/reel.mp4",
+   "reels/claude rende o dobro/capa.jpg"
+  ],
+  "legenda": "Claude: uso em dobro nos planos pagos até 3 de janeiro ⚡\n\nQuem usa o Claude para tarefas grandes conhece a mensagem de limite atingido bem no meio do trabalho.\nDesde 21/12 e até 3/1 (às 16h no horário do Pacífico, 21h em Brasília), nos planos Pro, Max, Ultra e Team (e Enterprise por assento), o uso conta pela metade nos limites de 5 horas e semanal. Na prática, rende o dobro. Vale no site, no app e no Claude Code.\nFicam de fora o plano grátis e o uso pela API. Bom momento para tirar do papel aquele projeto que você adiava por medo do limite.\n\nMande para aquele amigo que vive batendo no limite do Claude.\n\nO que você faria com o dobro de uso?\n\nFonte: Central de Ajuda do Claude (Anthropic), \"Holiday 2026 usage promotion\".\n\n#claude #anthropic #inteligenciaartificial #ianoticias #produtividade"
+ },
+ {
+  "id": "story chamada claude dobro",
+  "quando": "2026-12-26T20:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada claude dobro/story.mp4"
+  ]
  }
 ]
