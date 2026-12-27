@@ -1,0 +1,14 @@
+{
+ "formato": "story",
+ "slides": [
+  {
+   "tipo": "story",
+   "rotulo": "Dica rápida",
+   "gancho": "Olha essa dica para quando a IA revisa o seu texto e você não sabe o que ela mexeu:",
+   "texto": "Peça a lista das mudanças",
+   "codigo": "Revise o texto abaixo e, no fim,\nliste cada mudança que fez e\no motivo de cada uma.",
+   "linguagem": "Prompt",
+   "apoio": "Você confere se ela não mudou o sentido, aceita só o que concorda e ainda aprende com os ajustes."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "formato": "reel",
+ "duracao": 19,
+ "slides": [
+  {
+   "tipo": "reel",
+   "rotulo": "NOTÍCIA",
+   "gancho": "Um tradutor com IA que não guarda nada",
+   "texto": "A Proton lançou o Proton Translate (21/12): traduz texto, foto, PDF e Word em 75 idiomas, grátis no site, até 2.000 caracteres sem conta.",
+   "apoio": "A empresa promete não guardar registros nem treinar IA com o que você traduz. Fonte: TechCrunch.",
+   "fim": "Mande para quem traduz documento de trabalho no Google Tradutor."
+  }
+ ]
+}

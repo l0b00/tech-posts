@@ -1,0 +1,46 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "IA: prompts",
+   "titulo": "Pediu tudo num prompt só e veio um texto genérico?",
+   "subtitulo": "Tarefa grande pede conversa em etapas. Veja como dividir o pedido e por que o resultado melhora tanto."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "A situação",
+   "corpo": "Você escreve: \"Faça um relatório completo sobre as vendas do ano, com análise e sugestões\".\n\nA IA entrega na hora três páginas bonitas.\n\nSó que é tudo vago, com sugestões que serviriam para qualquer empresa."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Por que isso acontece",
+   "corpo": "Num pedido gigante, a IA precisa adivinhar ao mesmo tempo o que é importante, a estrutura e o tom.\n\nE ela escreve tudo de uma vez, sem você poder corrigir o rumo no meio.\n\nUm erro no começo contamina o texto inteiro."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Como dividir em etapas",
+   "corpo": "1. Entender: peça que ela faça perguntas sobre o que falta.\n\n2. Estrutura: peça só o roteiro, com os tópicos. Ajuste.\n\n3. Rascunho: uma parte por vez, conferindo cada uma.\n\n4. Revisão: peça que ela aponte furos e repetições no texto pronto."
+  },
+  {
+   "tipo": "codigo",
+   "titulo": "Prompt para começar",
+   "linguagem": "Prompt",
+   "codigo": "Quero fazer [um relatório de\nvendas de 2026 para a diretoria].\nNão escreva nada ainda.\nPrimeiro me faça as perguntas\nque faltam e depois proponha\nsó o roteiro, em tópicos.\nVamos fazer uma parte por vez.",
+   "legenda": "A frase \"não escreva nada ainda\" é o que segura a IA na primeira etapa."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Exemplo prático",
+   "corpo": "A Carla precisava do relatório anual da loja.\n\nNas perguntas, a IA descobriu que a diretoria só queria saber por que dezembro caiu.\n\nO roteiro virou 4 tópicos, ela trocou um deles e cada parte foi revisada antes da próxima.\n\nSaiu curto, focado e sem enrolação."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Quando vale a pena",
+   "corpo": "Use etapas em textos longos, planos, apresentações, códigos com várias partes e análises.\n\nPara uma pergunta rápida ou um e-mail curto, um prompt só resolve.\n\nRegra simples: se você levaria mais de uma hora fazendo sozinho, divida."
+  },
+  {
+   "tipo": "fim",
+   "texto": "Salve para o próximo projeto grande e mande para quem pede tudo num prompt só."
+  }
+ ]
+}

@@ -88,3 +88,8 @@ Uma publicação por linha, a mais recente no fim. Usado para não repetir temas
 | 2026-12-26 | 12:30 | story | de um papel para a ia | IA: prompts | Dar um papel à IA ("aja como um contador experiente") e o limite disso |
 | 2026-12-26 | 18:00 | reel | claude rende o dobro | IA: notícias | Promoção de fim de ano do Claude (21/12 a 3/1): uso conta pela metade nos limites de 5h e semanal em Pro, Max, Ultra e Team; grátis e API fora |
 | 2026-12-26 | 20:30 | story | chamada claude dobro | IA: notícias | Chamada para o Reel do Claude com uso em dobro até 3/1 |
+| 2026-12-27 | 08:00 | carrossel | tarefa grande em etapas | IA: prompts | Tarefa grande em etapas (encadear prompts): por que o pedido único sai genérico, 4 etapas (perguntas, roteiro, parte por vez, revisão), prompt "não escreva nada ainda", exemplo do relatório da Carla e quando vale a pena |
+| 2026-12-27 | 10:00 | reel | prompt contas de janeiro | IA no dia a dia | Prompt para organizar as contas de janeiro (IPVA, IPTU, material escolar, fatura) em tabela com data, valor e o que parcelar, sem inventar valores |
+| 2026-12-27 | 12:30 | story | peca para mostrar o que mudou | IA: prompts | Pedir que a IA liste cada mudança que fez ao revisar o texto e o motivo |
+| 2026-12-27 | 18:00 | reel | proton translate | IA: notícias | Proton Translate (21/12): tradutor com IA da Proton, texto/foto/PDF/Word em 75 idiomas, grátis até 2.000 caracteres sem conta; promete não guardar registros nem treinar IA; servidor abre o texto |
+| 2026-12-27 | 20:30 | story | chamada proton translate | IA: notícias | Chamada para o Reel do Proton Translate |

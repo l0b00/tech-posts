@@ -862,5 +862,57 @@
   "midia": [
    "stories/chamada claude dobro/story.mp4"
   ]
+ },
+ {
+  "id": "post tarefa grande em etapas",
+  "quando": "2026-12-27T08:00:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/tarefa grande em etapas/slide_1.jpg",
+   "posts/tarefa grande em etapas/slide_2.jpg",
+   "posts/tarefa grande em etapas/slide_3.jpg",
+   "posts/tarefa grande em etapas/slide_4.jpg",
+   "posts/tarefa grande em etapas/slide_5.jpg",
+   "posts/tarefa grande em etapas/slide_6.jpg",
+   "posts/tarefa grande em etapas/slide_7.jpg",
+   "posts/tarefa grande em etapas/slide_8.jpg"
+  ],
+  "legenda": "Prompt para tarefa grande: pare de pedir tudo de uma vez 🧩\n\nVocê pede \"um relatório completo com análise e sugestões\" e a IA entrega três páginas bonitas, mas vagas, que serviriam para qualquer empresa.\nIsso acontece porque, num pedido gigante, ela precisa adivinhar o que importa, a estrutura e o tom de uma vez só, e você não consegue corrigir o rumo no meio.\nA saída é dividir em etapas: primeiro ela faz perguntas, depois propõe só o roteiro, aí escreve uma parte por vez e, no fim, revisa. Cada etapa corrige a anterior.\n\nArraste para ver o prompt para começar e o exemplo do relatório da Carla ➡️\n\nSalve para o próximo projeto grande e mande para aquele colega que pede tudo num prompt só.\n\nQual tarefa grande você vai testar em etapas?\n\n#promptsdeia #inteligenciaartificial #ianotrabalho #chatgpt #dicasdeia"
+ },
+ {
+  "id": "reel prompt contas de janeiro",
+  "quando": "2026-12-27T10:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/prompt contas de janeiro/reel.mp4",
+   "reels/prompt contas de janeiro/capa.jpg"
+  ],
+  "legenda": "Prompt para organizar as contas de janeiro 💸\n\nJaneiro junta tudo: IPVA, IPTU, material escolar e a fatura das compras de fim de ano. Quando você vê, o dinheiro acabou antes do mês.\nPeça para a IA montar uma tabela com cada conta, a data de vencimento, o valor e o que dá para parcelar, comparando com a sua renda. Assim você enxerga o aperto antes de ele chegar.\nConfira os valores e as condições de parcelamento nos boletos e sites oficiais, e use marcadores no lugar de dados bancários.\n\nMande para quem vai começar o ano no aperto.\n\nQual conta mais pesa no seu janeiro?\n\n#promptsdeia #financaspessoais #inteligenciaartificial #ianodiaadia #organizacao"
+ },
+ {
+  "id": "story peca para mostrar o que mudou",
+  "quando": "2026-12-27T12:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/peca para mostrar o que mudou/story.mp4"
+  ]
+ },
+ {
+  "id": "reel proton translate",
+  "quando": "2026-12-27T18:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/proton translate/reel.mp4",
+   "reels/proton translate/capa.jpg"
+  ],
+  "legenda": "Tradutor com IA: a Proton lançou o Proton Translate, focado em privacidade 🔒\n\nMuita gente cola contrato, e-mail de cliente e documento interno no tradutor sem pensar para onde esse texto vai.\nO Proton Translate, lançado em 21/12, traduz texto, foto, PDF, Word e PowerPoint em 75 idiomas, no site. É grátis: até 2.000 caracteres por vez sem conta e 5.000 com conta gratuita.\nA Proton promete não guardar registros e não treinar IA com o que você traduz. Um cuidado: o servidor precisa abrir o texto para traduzir, então a privacidade depende dessa promessa. Ainda não há app de celular.\n\nMande para aquele colega que traduz documento de trabalho em qualquer tradutor.\n\nVocê se preocupa com o que cola no tradutor?\n\nFonte: TechCrunch, \"Proton takes on Google Translate with a privacy-focused translation service\" (21/12/2026).\n\n#tradutor #privacidade #inteligenciaartificial #ianoticias #proton"
+ },
+ {
+  "id": "story chamada proton translate",
+  "quando": "2026-12-27T20:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada proton translate/story.mp4"
+  ]
  }
 ]

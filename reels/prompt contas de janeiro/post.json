@@ -1,0 +1,16 @@
+{
+ "formato": "reel",
+ "duracao": 19,
+ "slides": [
+  {
+   "tipo": "reel",
+   "rotulo": "PROMPT",
+   "gancho": "Janeiro chegou e as contas também?",
+   "texto": "Peça para a IA organizar as contas do mês:",
+   "linguagem": "Prompt",
+   "codigo": "Minha renda em janeiro: [valor].\nContas: [IPVA, IPTU, material\nescolar, fatura do cartão...].\nMonte uma tabela com data,\nvalor e o que dá para parcelar.\nNão invente valores.",
+   "apoio": "Com tudo numa tabela por data, você vê o aperto antes de ele chegar e decide o que parcelar.",
+   "fim": "Mande para quem vai começar o ano no aperto."
+  }
+ ]
+}
