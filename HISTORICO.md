@@ -93,3 +93,8 @@ Uma publicação por linha, a mais recente no fim. Usado para não repetir temas
 | 2026-12-27 | 12:30 | story | peca para mostrar o que mudou | IA: prompts | Pedir que a IA liste cada mudança que fez ao revisar o texto e o motivo |
 | 2026-12-27 | 18:00 | reel | proton translate | IA: notícias | Proton Translate (21/12): tradutor com IA da Proton, texto/foto/PDF/Word em 75 idiomas, grátis até 2.000 caracteres sem conta; promete não guardar registros nem treinar IA; servidor abre o texto |
 | 2026-12-27 | 20:30 | story | chamada proton translate | IA: notícias | Chamada para o Reel do Proton Translate |
+| 2026-12-28 | 08:00 | carrossel | ia responde diferente | IA sem mistério | Por que a IA responde diferente à mesma pergunta (escolha com sorteio): variar é bom em ideias e alerta em fatos; gerar duas vezes e ir na fonte se discordar; prompt com critérios fixos; exemplo do prazo de devolução do Bruno (CDC, 7 dias) |
+| 2026-12-28 | 10:00 | reel | prompt dividir despesas da viagem | IA no dia a dia | Prompt para dividir despesas da viagem de réveillon: quem pagou o quê, divisão igual, mínimo de Pix e mostrar a conta |
+| 2026-12-28 | 12:30 | story | mande uma foto | IA: prompts | Mandar foto (erro na tela, rótulo, manual) em vez de descrever o problema; sem documentos com dados pessoais |
+| 2026-12-28 | 18:00 | reel | claude salva senhas | IA: notícias | Logins salvos do Claude (22/12, beta, Pro/Max/Ultra nos EUA): guarda senhas e entra nos sites em tarefas do navegador; modo "perguntar sempre" com biometria x "sempre permitir"; senhas apagadas em 90 dias |
+| 2026-12-28 | 20:30 | story | chamada claude senhas | IA: notícias | Chamada para o Reel dos logins salvos do Claude |

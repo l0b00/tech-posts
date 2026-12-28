@@ -1,0 +1,14 @@
+{
+ "formato": "reel",
+ "duracao": 19,
+ "slides": [
+  {
+   "tipo": "reel",
+   "rotulo": "NOTÍCIA",
+   "gancho": "Deixaria a IA entrar nas suas contas?",
+   "texto": "O Claude agora guarda senhas de sites e faz login sozinho nas tarefas no navegador (22/12, em teste, por enquanto só nos EUA).",
+   "apoio": "No modo padrão você confirma cada login com a biometria; no \"sempre permitir\" ele entra sem perguntar. Fonte: Windows Report.",
+   "fim": "Mande para quem já quer deixar a IA fazer tudo sozinha."
+  }
+ ]
+}

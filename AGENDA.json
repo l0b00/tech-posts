@@ -914,5 +914,57 @@
   "midia": [
    "stories/chamada proton translate/story.mp4"
   ]
+ },
+ {
+  "id": "post ia responde diferente",
+  "quando": "2026-12-28T08:00:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/ia responde diferente/slide_1.jpg",
+   "posts/ia responde diferente/slide_2.jpg",
+   "posts/ia responde diferente/slide_3.jpg",
+   "posts/ia responde diferente/slide_4.jpg",
+   "posts/ia responde diferente/slide_5.jpg",
+   "posts/ia responde diferente/slide_6.jpg",
+   "posts/ia responde diferente/slide_7.jpg",
+   "posts/ia responde diferente/slide_8.jpg"
+  ],
+  "legenda": "IA sem mistério: por que a IA responde diferente a mesma pergunta? 🎲\n\nVocê gera a resposta de novo e ela muda. Em ideias de nome ou legenda, isso é ótimo. Mas num prazo, num valor ou numa regra, qual das duas está certa?\nA IA escreve palavra por palavra e, a cada passo, escolhe entre várias opções prováveis com uma pitada de sorteio. Quando ela não sabe bem um fato, cada tentativa pode sair para um lado.\nUse isso a seu favor: varie de propósito nos textos criativos, dê critérios fixos nas avaliações e, em pergunta importante, gere duas vezes. Se as respostas discordarem, vá na fonte oficial.\n\nArraste para ver o prompt com critérios fixos e o exemplo do prazo de devolução do Bruno ➡️\n\nSalve para lembrar na próxima resposta importante e mande para aquele amigo que acredita na primeira coisa que a IA diz.\n\nJá pegou a IA dando duas respostas diferentes para a mesma pergunta?\n\n#inteligenciaartificial #iasemmisterio #chatgpt #dicasdeia #promptsdeia"
+ },
+ {
+  "id": "reel prompt dividir despesas da viagem",
+  "quando": "2026-12-28T10:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/prompt dividir despesas da viagem/reel.mp4",
+   "reels/prompt dividir despesas da viagem/capa.jpg"
+  ],
+  "legenda": "Prompt para dividir as despesas da viagem sem confusão 🧾\n\nNa volta do réveillon sempre vem a pergunta: quem pagou a casa, quem pagou o mercado e, no fim, quem deve quanto a quem?\nCole na IA a lista do que cada um pagou e peça a divisão com o menor número de Pix. Em vez de todo mundo transferir para todo mundo, cada pessoa faz no máximo uma ou duas transferências.\nO detalhe que faz diferença: peça para ela mostrar a conta. Assim você confere os números antes de cobrar alguém no grupo.\n\nMande no grupo da viagem e salve para o próximo rolê.\n\nNo seu grupo, quem sempre fica com a planilha dos gastos?\n\n#promptsdeia #ianodiaadia #inteligenciaartificial #viagemcomamigos #financaspessoais"
+ },
+ {
+  "id": "story mande uma foto",
+  "quando": "2026-12-28T12:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/mande uma foto/story.mp4"
+  ]
+ },
+ {
+  "id": "reel claude salva senhas",
+  "quando": "2026-12-28T18:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/claude salva senhas/reel.mp4",
+   "reels/claude salva senhas/capa.jpg"
+  ],
+  "legenda": "Claude: agora a IA pode guardar suas senhas e fazer login nos sites por você 🔐\n\nPara a IA fazer tarefas no navegador, como conferir um pedido ou preencher um cadastro, muitas vezes ela trava na tela de login.\nA Anthropic lançou em 22/12 os logins salvos do Claude, em teste para assinantes Pro, Max e Ultra nos EUA (web, Mac e iPhone). Você salva o login de um site e o Claude entra sozinho durante a tarefa; a senha vai direto para a página de login, não aparece no chat.\nHá dois modos. No padrão, \"perguntar sempre\", você confirma cada login com biometria e a senha fica protegida por uma chave de acesso que a Anthropic não tem. No \"sempre permitir\", ele entra sem perguntar, até em tarefas agendadas, e a Anthropic guarda a chave. As senhas são apagadas depois de 90 dias.\nNossa dica: se um dia chegar para você, comece pelo modo padrão e só em sites onde um erro não custa caro.\n\nMande para aquele amigo que já quer deixar a IA fazer tudo sozinha.\n\nVocê deixaria a IA entrar nas suas contas?\n\nFonte: Windows Report, \"Claude's new saved logins feature allows it to login to websites on your behalf\" (22/12/2026).\n\n#claude #segurancadigital #inteligenciaartificial #ianoticias #senhas"
+ },
+ {
+  "id": "story chamada claude senhas",
+  "quando": "2026-12-28T20:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada claude senhas/story.mp4"
+  ]
  }
 ]

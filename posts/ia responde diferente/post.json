@@ -1,0 +1,46 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "IA sem mistério",
+   "titulo": "Fez a mesma pergunta duas vezes e a IA respondeu diferente?",
+   "subtitulo": "Não é defeito. Entenda por que isso acontece e como usar a seu favor, sem cair em resposta errada."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "A situação",
+   "corpo": "Você pede uma ideia de nome para o seu projeto. Não gosta, clica em gerar de novo e vem outra lista.\n\nAté aí, ótimo.\n\nMas aí você pergunta um prazo, um valor ou uma regra, repete a pergunta e a resposta muda. E agora, em qual acreditar?"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Por que isso acontece",
+   "corpo": "A IA escreve palavra por palavra. A cada passo, ela tem várias opções prováveis e escolhe uma com uma pitada de sorteio.\n\nEssa variação é proposital: deixa os textos menos repetitivos e mais criativos.\n\nO efeito colateral: num fato que ela não sabe bem, cada tentativa pode sair para um lado."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Como usar a seu favor",
+   "corpo": "1. Ideias e textos: gere de novo de propósito e junte o melhor de cada versão.\n\n2. Fatos e números: se duas respostas discordam, é sinal de alerta. Vá na fonte.\n\n3. Avaliações: dê critérios fixos e um formato de resposta.\n\n4. Tarefas repetidas: salve o prompt que funcionou e use sempre o mesmo."
+  },
+  {
+   "tipo": "codigo",
+   "titulo": "Prompt com critérios fixos",
+   "linguagem": "Prompt",
+   "codigo": "Avalie [este currículo] de 0 a 10\nusando só estes critérios:\n1. [experiência na área]\n2. [clareza do texto]\n3. [resultados com números]\nDê a nota de cada critério e\njustifique cada uma em 1 linha.",
+   "legenda": "Com os mesmos critérios e o mesmo formato, as respostas ficam parecidas de uma vez para outra e dá para comparar."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Exemplo prático",
+   "corpo": "O Bruno perguntou à IA quanto tempo tinha para devolver um fone comprado pela internet.\n\nNa primeira vez: 7 dias. Gerando de novo: 30 dias.\n\nA divergência acendeu o alerta. Ele foi no Código de Defesa do Consumidor: são 7 dias de arrependimento para compras fora da loja.\n\nDevolveu no prazo certo."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "A regra para guardar",
+   "corpo": "Variar é bom em ideias, títulos, legendas e textos.\n\nVariar é alerta em fatos, números, contas, leis e saúde.\n\nPergunta importante? Gere a resposta duas vezes. Se elas discordarem, a IA não tem certeza, e quem decide é a fonte oficial."
+  },
+  {
+   "tipo": "fim",
+   "texto": "Salve para lembrar na próxima resposta importante e mande para quem acredita na primeira coisa que a IA diz."
+  }
+ ]
+}

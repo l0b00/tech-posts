@@ -1,0 +1,16 @@
+{
+ "formato": "reel",
+ "duracao": 19,
+ "slides": [
+  {
+   "tipo": "reel",
+   "rotulo": "PROMPT",
+   "gancho": "Quem deve quanto na viagem?",
+   "texto": "Cole quem pagou o quê e peça o acerto com o menor número de Pix.",
+   "codigo": "Viagem de [4] amigos. Gastos:\n[Ana pagou R$ 800 da casa]\n[Leo pagou R$ 300 do mercado]\nDivida igual e diga quem paga\nquanto a quem, com o mínimo\nde Pix. Mostre a conta.",
+   "linguagem": "Prompt",
+   "apoio": "Menos Pix para todo mundo, e uma conta que você confere antes de cobrar.",
+   "fim": "Mande no grupo da viagem de réveillon."
+  }
+ ]
+}

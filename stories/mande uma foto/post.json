@@ -1,0 +1,14 @@
+{
+ "formato": "story",
+ "slides": [
+  {
+   "tipo": "story",
+   "rotulo": "Dica rápida",
+   "gancho": "Olha essa dica para quando você não sabe nem como descrever o problema:",
+   "texto": "Mande uma foto em vez de explicar",
+   "codigo": "Na foto está [a mensagem de erro\nda impressora]. O que significa\ne como resolvo, passo a passo?",
+   "linguagem": "Prompt",
+   "apoio": "A IA lê a tela, o rótulo ou o manual direto da imagem, e você não perde detalhe tentando descrever. Só não fotografe documentos com dados pessoais."
+  }
+ ]
+}
