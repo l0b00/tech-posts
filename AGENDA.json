@@ -966,5 +966,57 @@
   "midia": [
    "stories/chamada claude senhas/story.mp4"
   ]
+ },
+ {
+  "id": "post mostre um exemplo para a ia",
+  "quando": "2026-12-29T08:00:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/mostre um exemplo para a ia/slide_1.jpg",
+   "posts/mostre um exemplo para a ia/slide_2.jpg",
+   "posts/mostre um exemplo para a ia/slide_3.jpg",
+   "posts/mostre um exemplo para a ia/slide_4.jpg",
+   "posts/mostre um exemplo para a ia/slide_5.jpg",
+   "posts/mostre um exemplo para a ia/slide_6.jpg",
+   "posts/mostre um exemplo para a ia/slide_7.jpg",
+   "posts/mostre um exemplo para a ia/slide_8.jpg"
+  ],
+  "legenda": "Prompt com exemplo: o jeito mais rápido de a IA acertar o tom que você quer.\n\nVocê pede um texto \"leve, mas profissional\" e a IA erra de novo e de novo. O motivo: cada pessoa entende esses adjetivos de um jeito.\n\nQuando você cola um exemplo do que gosta, a IA copia o tamanho, o ritmo e a estrutura. No jargão, isso se chama few-shot.\n\nArraste para ver o passo a passo, o prompt pronto e o exemplo do relatório da Paula.\n\nSalve para o próximo texto que sair com o tom errado e mande para aquele colega que vive reescrevendo o prompt.\n\nQue tipo de texto você mais pede para a IA escrever?\n\n#inteligenciaartificial #promptsdeia #chatgpt #dicasdeia #produtividade"
+ },
+ {
+  "id": "reel prompt retrospectiva do ano",
+  "quando": "2026-12-29T10:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/prompt retrospectiva do ano/reel.mp4",
+   "reels/prompt retrospectiva do ano/capa.jpg"
+  ],
+  "legenda": "Prompt para retrospectiva do ano: transforme 2026 em lições para 2027.\n\nNo fim do ano a gente tenta lembrar o que fez e só vem o último mês na cabeça.\n\nCole na IA o que você tem: agenda, notas, lista de tarefas, até a legenda das fotos. Peça a organização por mês, 3 coisas que deram certo e 3 que faria diferente.\n\nAs lições viram ponto de partida para as metas de janeiro. Só tire dados pessoais de outras pessoas antes de colar.\n\nMande para quem vai fazer a retrospectiva de fim de ano.\n\nQual foi a maior conquista do seu 2026?\n\n#inteligenciaartificial #promptsdeia #retrospectiva2026 #dicasdeia #organizacao"
+ },
+ {
+  "id": "story peca as suposicoes",
+  "quando": "2026-12-29T12:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/peca as suposicoes/story.mp4"
+  ]
+ },
+ {
+  "id": "reel copilot com claude no word",
+  "quando": "2026-12-29T18:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/copilot com claude no word/reel.mp4",
+   "reels/copilot com claude no word/capa.jpg"
+  ],
+  "legenda": "Copilot com Claude: agora dá para escolher o modelo da Anthropic no Word, Excel e PowerPoint.\n\nDesde 22/12, a Microsoft está liberando o Claude Opus 5.6 e o Sonnet 5.6 dentro do Copilot: no chat, no Copilot Studio e nos apps do Office.\n\nNa prática: se você usa o Copilot pela empresa, pode aparecer uma opção nova na lista de modelos. Quem decide se ela aparece é o TI, e a liberação chega aos poucos, conforme a conta e a região.\n\nVale testar o mesmo pedido nos dois modelos e ver qual entrega melhor para o seu tipo de tarefa.\n\nMande para o colega que vive no Excel com o Copilot.\n\nNo seu trabalho, a empresa já libera alguma IA?\n\nFonte: Neowin\n\n#inteligenciaartificial #microsoftcopilot #claude #ianotrabalho #noticiasdeia"
+ },
+ {
+  "id": "story chamada copilot com claude",
+  "quando": "2026-12-29T20:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada copilot com claude/story.mp4"
+  ]
  }
 ]

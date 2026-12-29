@@ -1,0 +1,14 @@
+{
+ "formato": "story",
+ "slides": [
+  {
+   "tipo": "story",
+   "rotulo": "Dica rápida",
+   "gancho": "Olha essa dica para quando a resposta da IA parece boa, mas não serve para você:",
+   "texto": "Peça para ela dizer o que supôs",
+   "codigo": "Antes da resposta, liste o que\nvocê está supondo sobre a minha\nsituação. Eu corrijo o que\nestiver errado.",
+   "linguagem": "Prompt",
+   "apoio": "A IA preenche o que você não contou com chutes (orçamento, prazo, nível). Vendo as suposições, você corrige em segundos."
+  }
+ ]
+}

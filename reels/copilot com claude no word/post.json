@@ -1,0 +1,14 @@
+{
+ "formato": "reel",
+ "duracao": 19,
+ "slides": [
+  {
+   "tipo": "reel",
+   "rotulo": "NOTÍCIA",
+   "gancho": "Usa Copilot no trabalho? Olha isso",
+   "texto": "O Copilot da Microsoft agora deixa escolher o Claude (Opus 5.6 e Sonnet 5.6) no Word, Excel, PowerPoint e no chat (22/12).",
+   "apoio": "Aparece na lista de modelos se o TI da empresa liberar, e chega aos poucos conforme a conta e a região. Fonte: Neowin.",
+   "fim": "Mande para o colega que vive no Excel com o Copilot."
+  }
+ ]
+}

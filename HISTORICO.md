@@ -98,3 +98,8 @@ Uma publicação por linha, a mais recente no fim. Usado para não repetir temas
 | 2026-12-28 | 12:30 | story | mande uma foto | IA: prompts | Mandar foto (erro na tela, rótulo, manual) em vez de descrever o problema; sem documentos com dados pessoais |
 | 2026-12-28 | 18:00 | reel | claude salva senhas | IA: notícias | Logins salvos do Claude (22/12, beta, Pro/Max/Ultra nos EUA): guarda senhas e entra nos sites em tarefas do navegador; modo "perguntar sempre" com biometria x "sempre permitir"; senhas apagadas em 90 dias |
 | 2026-12-28 | 20:30 | story | chamada claude senhas | IA: notícias | Chamada para o Reel dos logins salvos do Claude |
+| 2026-12-29 | 08:00 | carrossel | mostre um exemplo para a ia | IA: prompts | Exemplo no prompt (few-shot): por que adjetivos de tom falham, 4 passos (1 a 3 exemplos, o que copiar, o que não copiar, pedido novo), prompt pronto, exemplo do relatório semanal da Paula e onde mais usar; tirar dados pessoais |
+| 2026-12-29 | 10:00 | reel | prompt retrospectiva do ano | IA no dia a dia | Prompt para retrospectiva de 2026: colar agenda/notas, organizar por mês, 3 acertos e 3 coisas a fazer diferente |
+| 2026-12-29 | 12:30 | story | peca as suposicoes | IA: prompts | Pedir que a IA liste o que está supondo sobre a sua situação antes de responder, para corrigir |
+| 2026-12-29 | 18:00 | reel | copilot com claude no word | IA: notícias | Claude Opus 5.6 e Sonnet 5.6 no Microsoft Copilot (22/12): Word, Excel, PowerPoint, Copilot Chat e Studio; depende de o TI liberar, conta e região |
+| 2026-12-29 | 20:30 | story | chamada copilot com claude | IA: notícias | Chamada para o Reel do Claude no Copilot |

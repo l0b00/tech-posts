@@ -1,0 +1,16 @@
+{
+ "formato": "reel",
+ "duracao": 19,
+ "slides": [
+  {
+   "tipo": "reel",
+   "rotulo": "PROMPT",
+   "gancho": "2026 passou e você nem lembra?",
+   "texto": "Cole suas anotações do ano e peça uma retrospectiva com lições para 2027.",
+   "codigo": "Estas são minhas anotações de 2026:\n[cole agenda, notas, fotos]\nOrganize por mês o que eu fiz,\n3 coisas que deram certo e\n3 que eu faria diferente.",
+   "linguagem": "Prompt",
+   "apoio": "Ela lembra o que você esqueceu e transforma o ano em lições práticas, não em lista solta.",
+   "fim": "Mande para quem vai fazer a retrospectiva de fim de ano."
+  }
+ ]
+}

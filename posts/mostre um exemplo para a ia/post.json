@@ -1,0 +1,46 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Prompt na prática",
+   "titulo": "Já explicou três vezes o tom que queria e a IA não acertou?",
+   "subtitulo": "Pare de descrever. Mostre um exemplo. Entenda por que isso funciona melhor do que qualquer adjetivo."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "A situação",
+   "corpo": "Você pede: \"escreva uma legenda leve, divertida, mas profissional\".\n\nVem um texto cheio de exclamação e emoji. Você corrige. Vem formal demais.\n\nO problema não é a IA. É que \"leve\" e \"profissional\" significam coisas diferentes para cada pessoa."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Por que o exemplo funciona",
+   "corpo": "A IA é muito boa em imitar padrões. Quando vê um modelo pronto, ela copia o tamanho, o ritmo, o vocabulário e a estrutura.\n\nUm exemplo carrega dezenas de detalhes que você levaria um parágrafo inteiro para explicar, e que talvez nem perceberia que importam.\n\nNo jargão, isso se chama few-shot: dar alguns exemplos antes do pedido."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Como fazer, passo a passo",
+   "corpo": "1. Separe 1 a 3 exemplos do que você gosta: textos seus, de colegas, de um modelo aprovado.\n\n2. Diga o que copiar: o tom, o tamanho, a estrutura.\n\n3. Diga o que NÃO copiar: o assunto e os dados.\n\n4. Só então faça o pedido novo, com as informações dele."
+  },
+  {
+   "tipo": "codigo",
+   "titulo": "Prompt pronto",
+   "linguagem": "Prompt",
+   "codigo": "Veja este exemplo de [legenda]\nque eu gosto:\n\"[cole o exemplo aqui]\"\nCopie o tom, o tamanho e a\nestrutura, mas não o assunto.\nAgora escreva uma sobre [tema].",
+   "legenda": "Com 2 ou 3 exemplos diferentes, a IA entende o padrão e não copia só um deles."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Exemplo prático",
+   "corpo": "A Paula precisava escrever o relatório semanal no formato que o gestor gosta.\n\nEm vez de explicar, colou dois relatórios antigos aprovados e pediu: \"mesmo formato, com estes dados da semana\".\n\nSaiu com os mesmos tópicos, na mesma ordem e no mesmo tamanho. Ela só conferiu os números."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Onde mais usar",
+   "corpo": "• Responder clientes no padrão da empresa\n• Escrever no seu jeito, colando textos seus\n• Montar tabelas no mesmo formato de sempre\n• Classificar itens: mostre 3 já classificados\n\nCuidado: tire nomes, CPFs e dados de clientes dos exemplos antes de colar."
+  },
+  {
+   "tipo": "fim",
+   "texto": "Salve para o próximo texto que a IA errar o tom e mande para quem vive reescrevendo o prompt."
+  }
+ ]
+}
