@@ -1,0 +1,12 @@
+{
+ "slides": [
+  {"tipo": "capa", "rotulo": "IA: ferramentas", "titulo": "Toda conversa nova com a IA você explica tudo de novo?", "subtitulo": "Use os Projetos: um espaço com suas instruções e arquivos que a IA lê sempre. Veja como montar o seu."},
+  {"tipo": "texto", "titulo": "A situação", "corpo": "Você abre um chat novo e cola, de novo: quem você é, o que a empresa faz, o tom que prefere, o modelo do relatório.\n\nSão cinco minutos antes da primeira pergunta.\n\nE se esquecer um detalhe, a resposta sai genérica e você começa a corrigir."},
+  {"tipo": "texto", "titulo": "O que é um Projeto", "corpo": "É uma pasta dentro da ferramenta de IA. Nela ficam instruções fixas e arquivos de referência.\n\nTodo chat aberto ali dentro já começa sabendo disso.\n\nNo ChatGPT e no Claude o nome é Projetos. No Gemini, o recurso parecido são os Gems. Diferente das instruções personalizadas, que valem para tudo, o projeto vale só para aquele assunto."},
+  {"tipo": "texto", "titulo": "Como montar, passo a passo", "corpo": "1. Crie um projeto por assunto que se repete: um cliente, uma matéria, o TCC.\n\n2. Escreva instruções curtas: quem é você, para quem escreve, o tom e o formato.\n\n3. Suba 2 ou 3 arquivos de referência: um modelo aprovado, um glossário, o briefing.\n\n4. Abra os chats sempre de dentro dele."},
+  {"tipo": "codigo", "titulo": "Instruções prontas", "linguagem": "Prompt", "codigo": "Sou [cargo] na [empresa],\nque faz [o quê].\nEscrevo para [público].\nTom: [direto, sem jargão].\nUse os arquivos como referência\nde formato e de termos.\nSe faltar informação, pergunte.", "legenda": "Cole no campo de instruções do projeto e troque o que está entre colchetes."},
+  {"tipo": "texto", "titulo": "Exemplo prático", "corpo": "O Diego atende três clientes e vivia misturando o tom de um com o do outro.\n\nCriou um projeto por cliente, com o manual da marca e dois posts aprovados de cada um.\n\nAgora abre o projeto certo e pede: \"3 legendas sobre a promoção de janeiro\". Sai no tom do cliente de primeira."},
+  {"tipo": "texto", "titulo": "Cuidados", "corpo": "• Os arquivos ficam guardados na sua conta: não suba contratos, CPFs ou dados de clientes sem a empresa permitir.\n\n• Atualize o projeto quando algo mudar, como preço ou prazo.\n\n• Prefira arquivos curtos e direto ao ponto.\n\n• Recursos e limites mudam conforme o plano."},
+  {"tipo": "fim", "texto": "Salve para montar o seu hoje e mande para quem cola o mesmo contexto toda vez."}
+ ]
+}

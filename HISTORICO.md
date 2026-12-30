@@ -103,3 +103,8 @@ Uma publicação por linha, a mais recente no fim. Usado para não repetir temas
 | 2026-12-29 | 12:30 | story | peca as suposicoes | IA: prompts | Pedir que a IA liste o que está supondo sobre a sua situação antes de responder, para corrigir |
 | 2026-12-29 | 18:00 | reel | copilot com claude no word | IA: notícias | Claude Opus 5.6 e Sonnet 5.6 no Microsoft Copilot (22/12): Word, Excel, PowerPoint, Copilot Chat e Studio; depende de o TI liberar, conta e região |
 | 2026-12-29 | 20:30 | story | chamada copilot com claude | IA: notícias | Chamada para o Reel do Claude no Copilot |
+| 2026-12-30 | 08:00 | carrossel | projetos na ia | IA: ferramentas | Projetos (ChatGPT/Claude) e Gems (Gemini): parar de colar o mesmo contexto, 4 passos (um por assunto, instruções curtas, 2-3 arquivos de referência, abrir chats de dentro), instruções prontas, exemplo do Diego com 3 clientes e cuidados com dados |
+| 2026-12-30 | 10:00 | reel | prompt mensagem de ausencia | IA no trabalho | Prompt para resposta automática de férias: datas, sem acesso, contato para urgência, até 4 linhas, português e inglês |
+| 2026-12-30 | 12:30 | story | pergunte o que ficou de fora | IA: prompts | Perguntar à IA "que pergunta importante eu não fiz e deveria ter feito?" para achar pontos cegos |
+| 2026-12-30 | 18:00 | reel | claude desktop teste desligado | IA: notícias | Anthropic desligou (28/12) teste escondido no Claude Desktop que coletava dados do computador (sistema, idioma, região, rede) de parte das contas para pegar revenda; diz que não lia conversas; conferir atualização |
+| 2026-12-30 | 20:30 | story | chamada claude desktop teste | IA: notícias | Chamada para o Reel do teste desligado no Claude Desktop |

@@ -1018,5 +1018,57 @@
   "midia": [
    "stories/chamada copilot com claude/story.mp4"
   ]
+ },
+ {
+  "id": "post projetos na ia",
+  "quando": "2026-12-30T08:00:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/projetos na ia/slide_1.jpg",
+   "posts/projetos na ia/slide_2.jpg",
+   "posts/projetos na ia/slide_3.jpg",
+   "posts/projetos na ia/slide_4.jpg",
+   "posts/projetos na ia/slide_5.jpg",
+   "posts/projetos na ia/slide_6.jpg",
+   "posts/projetos na ia/slide_7.jpg",
+   "posts/projetos na ia/slide_8.jpg"
+  ],
+  "legenda": "Projetos na IA: pare de explicar tudo de novo a cada conversa.\n\nToda vez que abre um chat novo, você cola quem é, o que a empresa faz, o tom e o modelo do relatório. E se esquece um detalhe, a resposta sai genérica.\n\nOs Projetos (no ChatGPT e no Claude) e os Gems (no Gemini) guardam instruções fixas e arquivos de referência. Todo chat aberto ali já começa sabendo do seu contexto.\n\nArraste para ver o passo a passo, as instruções prontas para copiar e o exemplo do Diego, que atende três clientes.\n\nSalve para montar o seu hoje e mande para aquele colega que cola o mesmo contexto toda vez.\n\nPara qual assunto você criaria o seu primeiro projeto?\n\n#inteligenciaartificial #chatgpt #ianotrabalho #dicasdeia #produtividade"
+ },
+ {
+  "id": "reel prompt mensagem de ausencia",
+  "quando": "2026-12-30T10:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/prompt mensagem de ausencia/reel.mp4",
+   "reels/prompt mensagem de ausencia/capa.jpg"
+  ],
+  "legenda": "Prompt para mensagem de ausência: saia de férias sem deixar ninguém no vácuo.\n\nFim de ano é quando todo mundo sai de recesso e esquece a resposta automática. Aí o cliente manda e-mail, não recebe nada e acha que foi ignorado.\n\nPeça para a IA escrever com as datas, quem procurar em caso de urgência e o contato, em poucas linhas e em dois idiomas se você atende gente de fora.\n\nCole no e-mail, ative a resposta automática e descanse.\n\nMande para o colega que sai de férias nesta semana.\n\nVocê vai tirar recesso neste fim de ano?\n\n#inteligenciaartificial #promptsdeia #ianotrabalho #dicasdeia #ferias"
+ },
+ {
+  "id": "story pergunte o que ficou de fora",
+  "quando": "2026-12-30T12:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/pergunte o que ficou de fora/story.mp4"
+  ]
+ },
+ {
+  "id": "reel claude desktop teste desligado",
+  "quando": "2026-12-30T18:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/claude desktop teste desligado/reel.mp4",
+   "reels/claude desktop teste desligado/capa.jpg"
+  ],
+  "legenda": "Claude no computador: a Anthropic desligou um teste escondido que coletava dados do aparelho.\n\nNo fim de semana, um desenvolvedor encontrou no app do Claude para Windows, Mac e Linux um módulo que verificava detalhes do computador, como sistema, idioma, região e rede. Os usuários não tinham sido avisados.\n\nA Anthropic disse que era um teste em parte das contas para pegar revenda de acesso, que não lia conversas, e desligou o teste com uma atualização em 28/12.\n\nNa prática: abra o app e confira se ele está atualizado. E vale a lição para qualquer app de IA instalado no computador: ele tem mais acesso ao seu aparelho do que a versão no navegador.\n\nMande para quem usa o Claude no computador.\n\nVocê usa IA pelo navegador ou pelo app instalado?\n\nFonte: SiliconANGLE e The Mac Observer\n\n#inteligenciaartificial #claude #privacidade #noticiasdeia #seguranca"
+ },
+ {
+  "id": "story chamada claude desktop teste",
+  "quando": "2026-12-30T20:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada claude desktop teste/story.mp4"
+  ]
  }
 ]

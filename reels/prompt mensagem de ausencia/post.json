@@ -1,0 +1,7 @@
+{"formato": "reel", "duracao": 19, "slides": [{"tipo": "reel", "rotulo": "PROMPT",
+ "gancho": "Saindo de férias sem aviso de ausência?",
+ "texto": "Peça para a IA escrever a resposta automática com tudo o que quem te procura precisa saber.",
+ "codigo": "Escreva minha resposta de ausência:\nfora de [data] a [data],\nsem acesso ao e-mail.\nUrgente: [nome e contato].\nTom cordial, até 4 linhas,\nem português e inglês.",
+ "linguagem": "Prompt",
+ "apoio": "Ninguém fica sem resposta e todo mundo sabe a quem recorrer. Você descansa sem o celular apitando.",
+ "fim": "Mande para o colega que sai de férias nesta semana."}]}
