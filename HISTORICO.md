@@ -108,3 +108,8 @@ Uma publicação por linha, a mais recente no fim. Usado para não repetir temas
 | 2026-12-30 | 12:30 | story | pergunte o que ficou de fora | IA: prompts | Perguntar à IA "que pergunta importante eu não fiz e deveria ter feito?" para achar pontos cegos |
 | 2026-12-30 | 18:00 | reel | claude desktop teste desligado | IA: notícias | Anthropic desligou (28/12) teste escondido no Claude Desktop que coletava dados do computador (sistema, idioma, região, rede) de parte das contas para pegar revenda; diz que não lia conversas; conferir atualização |
 | 2026-12-30 | 20:30 | story | chamada claude desktop teste | IA: notícias | Chamada para o Reel do teste desligado no Claude Desktop |
+| 2026-12-31 | 08:00 | carrossel | conectores na ia | IA: ferramentas | Conectores/apps (e-mail, Drive, agenda): parar de copiar e colar no chat, o que é, 4 passos (configurações, ligar só o necessário, dizer onde e período, citar o item), prompt de pendências com cliente, exemplo da Júlia na volta do recesso e cuidados de privacidade |
+| 2026-12-31 | 10:00 | reel | prompt comparar ofertas | IA no dia a dia | Prompt para comparar planos/ofertas de janeiro em tabela: custo no ano, multa, o que inclui, letras miúdas e qual serve para o seu uso |
+| 2026-12-31 | 12:30 | story | peca uma nota com criterio | IA: prompts | Pedir nota de 0 a 10 para a clareza do texto e o que falta para o 10, para fugir do elogio genérico |
+| 2026-12-31 | 18:00 | reel | o que e um llm | IA sem mistério | LLM sem mistério: prevê o próximo pedaço de texto mais provável ("O céu está... azul"); soa natural, mas soar certo não é estar certo |
+| 2026-12-31 | 20:30 | story | chamada o que e um llm | IA sem mistério | Chamada para o Reel do que é um LLM |

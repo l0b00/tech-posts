@@ -1,0 +1,7 @@
+{"formato": "reel", "duracao": 19, "slides": [{"tipo": "reel", "rotulo": "PROMPT",
+ "gancho": "Na dúvida entre 3 planos ou ofertas?",
+ "texto": "Peça para a IA comparar o que pesa no bolso.",
+ "codigo": "Compare em tabela: [ofertas]\nCusto no ano, multa,\no que inclui, letras miúdas.\nQual serve para [meu uso]?",
+ "linguagem": "Prompt",
+ "apoio": "Promoção de janeiro esconde fidelidade e reajuste; a tabela mostra o custo real.",
+ "fim": "Mande para quem vai assinar academia ou plano em janeiro."}]}

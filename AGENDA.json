@@ -1070,5 +1070,57 @@
   "midia": [
    "stories/chamada claude desktop teste/story.mp4"
   ]
+ },
+ {
+  "id": "post conectores na ia",
+  "quando": "2026-12-31T08:00:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/conectores na ia/slide_1.jpg",
+   "posts/conectores na ia/slide_2.jpg",
+   "posts/conectores na ia/slide_3.jpg",
+   "posts/conectores na ia/slide_4.jpg",
+   "posts/conectores na ia/slide_5.jpg",
+   "posts/conectores na ia/slide_6.jpg",
+   "posts/conectores na ia/slide_7.jpg",
+   "posts/conectores na ia/slide_8.jpg"
+  ],
+  "legenda": "Conectores na IA: pare de copiar e colar e-mails e arquivos no chat.\n\nVocê quer saber o que ficou pendente com um cliente e passa minutos copiando mensagens e anexos para a IA. Se esquece uma, a resposta sai pela metade.\n\nOs conectores (ou apps, conforme a ferramenta) ligam a IA ao seu e-mail, Drive e agenda, com a sua autorização. Ela busca sozinha o que precisa e cita de onde tirou, para você conferir.\n\nArraste para ver o passo a passo, o prompt pronto, o exemplo da Júlia na volta do recesso e os cuidados com privacidade.\n\nSalve para ligar o seu na volta do recesso e mande para quem passa o dia copiando e colando na IA.\n\nQual serviço você conectaria primeiro: e-mail, Drive ou agenda?\n\n#inteligenciaartificial #ianotrabalho #dicasdeia #produtividade #chatgpt"
+ },
+ {
+  "id": "reel prompt comparar ofertas",
+  "quando": "2026-12-31T10:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/prompt comparar ofertas/reel.mp4",
+   "reels/prompt comparar ofertas/capa.jpg"
+  ],
+  "legenda": "Prompt para comparar ofertas: descubra qual plano sai mais barato de verdade.\n\nJaneiro é mês de promoção de academia, celular, internet e streaming. E é aí que mora a fidelidade, a multa e o reajuste depois do terceiro mês.\n\nCole as ofertas na IA e peça uma tabela com o custo no ano, a multa, o que inclui e as letras miúdas, mais qual serve para o seu uso. Confira os valores no site antes de assinar.\n\nMande para quem vai assinar academia ou plano em janeiro.\n\nQual assinatura você está pensando em fazer (ou cancelar) em 2027?\n\n#inteligenciaartificial #promptsdeia #dicasdeia #iadodiaadia #financaspessoais"
+ },
+ {
+  "id": "story peca uma nota com criterio",
+  "quando": "2026-12-31T12:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/peca uma nota com criterio/story.mp4"
+  ]
+ },
+ {
+  "id": "reel o que e um llm",
+  "quando": "2026-12-31T18:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/o que e um llm/reel.mp4",
+   "reels/o que e um llm/capa.jpg"
+  ],
+  "legenda": "O que é um LLM: entenda como a IA escreve tão bem, sem mistério.\n\nLLM é o motor por trás do ChatGPT, do Claude e do Gemini. Ele escreve prevendo o próximo pedaço de texto mais provável, um depois do outro.\n\nComo aprendeu padrões lendo uma quantidade enorme de textos, a resposta soa natural e confiante. Mas soar certo não é o mesmo que estar certo: em número, data, lei ou saúde, confira na fonte.\n\nMande para quem acha que a IA sabe tudo o que diz.\n\nVocê já pegou a IA errando com toda a confiança? Conta aqui.\n\n#inteligenciaartificial #iasemmisterio #llm #chatgpt #aprendaia"
+ },
+ {
+  "id": "story chamada o que e um llm",
+  "quando": "2026-12-31T20:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada o que e um llm/story.mp4"
+  ]
  }
 ]

@@ -1,0 +1,7 @@
+{"formato": "reel", "duracao": 19, "slides": [{"tipo": "reel", "rotulo": "IA SEM MISTÉRIO",
+ "gancho": "Como a IA escreve tão bem?",
+ "texto": "Um LLM, o motor do ChatGPT e do Claude, prevê o próximo pedaço de texto mais provável.",
+ "codigo": "\"O céu está...\"\n→ azul (mais provável)\n→ nublado",
+ "linguagem": "Exemplo",
+ "apoio": "Aprendeu padrões em bilhões de textos, por isso soa natural. Soar certo não é estar certo.",
+ "fim": "Mande para quem acha que a IA sabe tudo o que diz."}]}

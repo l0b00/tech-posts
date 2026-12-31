@@ -1,0 +1,6 @@
+{"formato": "story", "slides": [{"tipo": "story", "rotulo": "Dica rápida",
+ "gancho": "Olha essa dica para quando a IA só elogia o seu texto:",
+ "texto": "Peça uma nota com critério",
+ "codigo": "Dê uma nota de 0 a 10 para a\nclareza deste texto e diga\no que falta para chegar ao 10.",
+ "linguagem": "Prompt",
+ "apoio": "Com uma escala e um critério, ela sai do \"ficou ótimo\" e aponta o que mudar. Peça a nota de novo depois de ajustar."}]}

@@ -1,0 +1,12 @@
+{
+ "slides": [
+  {"tipo": "capa", "rotulo": "IA: ferramentas", "titulo": "Ainda copia e cola e-mails e arquivos na IA?", "subtitulo": "Os conectores ligam a IA ao seu e-mail, Drive e agenda. Veja como usar sem se expor."},
+  {"tipo": "texto", "titulo": "A situação", "corpo": "Você quer saber o que ficou pendente com um cliente. Abre o e-mail, copia três mensagens, cola no chat, volta para buscar o anexo...\n\nNo fim, gastou mais tempo copiando do que a IA levou para responder.\n\nE se esquecer uma mensagem, a resposta sai pela metade."},
+  {"tipo": "texto", "titulo": "O que é um conector", "corpo": "É uma ligação que você autoriza entre a IA e um serviço, como Gmail, Google Drive, agenda ou Outlook.\n\nCom ela ligada, a IA busca sozinha o que precisa para responder, em vez de depender só do que você colou.\n\nO nome muda conforme a ferramenta: conectores, apps ou extensões. O que aparece depende do plano e da conta."},
+  {"tipo": "texto", "titulo": "Como usar, passo a passo", "corpo": "1. Nas configurações da IA, procure Conectores ou Apps.\n\n2. Ligue só o serviço que vai usar agora e veja o que ele pode acessar.\n\n3. No pedido, diga onde procurar e qual período.\n\n4. Peça que cite o assunto ou o nome de cada item, para você conferir."},
+  {"tipo": "codigo", "titulo": "Prompt pronto", "linguagem": "Prompt", "codigo": "Procure no meu e-mail as mensagens\ncom [cliente] dos últimos 30 dias.\nListe o que ficou pendente,\nquem precisa responder e o prazo.\nCite o assunto de cada e-mail\npara eu conferir.", "legenda": "Troque o que está entre colchetes. A mesma ideia vale para o Drive ou a agenda."},
+  {"tipo": "texto", "titulo": "Exemplo prático", "corpo": "A Júlia volta do recesso com 200 e-mails.\n\nCom o e-mail conectado, ela pede: \"o que chegou de 22/12 até hoje que precisa de resposta minha?\"\n\nRecebe uma lista de 6 itens, cada um com o assunto do e-mail. Abre só esses e responde primeiro o que tem prazo."},
+  {"tipo": "texto", "titulo": "Cuidados", "corpo": "• A IA passa a ler o que você autorizar: no computador do trabalho, siga a regra da empresa.\n\n• Se o conector puder enviar ou apagar algo, revise antes de confirmar.\n\n• Desligue o que não usar mais.\n\n• Em decisão importante, confira no e-mail ou arquivo original."},
+  {"tipo": "fim", "texto": "Salve para ligar o seu na volta do recesso e mande para quem passa o dia copiando e colando na IA."}
+ ]
+}
