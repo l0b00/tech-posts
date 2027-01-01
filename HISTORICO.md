@@ -113,3 +113,8 @@ Uma publicação por linha, a mais recente no fim. Usado para não repetir temas
 | 2026-12-31 | 12:30 | story | peca uma nota com criterio | IA: prompts | Pedir nota de 0 a 10 para a clareza do texto e o que falta para o 10, para fugir do elogio genérico |
 | 2026-12-31 | 18:00 | reel | o que e um llm | IA sem mistério | LLM sem mistério: prevê o próximo pedaço de texto mais provável ("O céu está... azul"); soa natural, mas soar certo não é estar certo |
 | 2026-12-31 | 20:30 | story | chamada o que e um llm | IA sem mistério | Chamada para o Reel do que é um LLM |
+| 2027-01-01 | 08:00 | carrossel | ia para treinar ingles | IA nos estudos | IA como parceira de conversa em inglês: problema de travar ao falar, por que funciona, 4 passos (nível e objetivo, situação real, correções no fim, lista de erros), prompt pronto, exemplo da Marina treinando entrevista e cuidados |
+| 2027-01-01 | 10:00 | reel | prompt cardapio da semana | IA no dia a dia | Prompt para planejar 5 jantares (pessoas, até 30 min, o que já tem em casa) e lista de compras por seção do mercado |
+| 2027-01-01 | 12:30 | story | resumo para chat novo | IA: prompts | Em conversa longa, pedir resumo do que foi decidido e do que falta para colar num chat novo |
+| 2027-01-01 | 18:00 | reel | playstation treina ia com seus dados | IA: notícias | Nova política de privacidade da PlayStation (e-mails no fim de dez/2026, vale desde 29/09) permite treinar IA com dados dos jogadores, sem opção de recusar; dá para limitar parte da coleta; fonte PC Gamer |
+| 2027-01-01 | 20:30 | story | chamada playstation ia | IA: notícias | Chamada para o Reel da PlayStation treinando IA com dados |

@@ -1,0 +1,7 @@
+{"formato": "reel", "duracao": 19, "slides": [{"tipo": "reel", "rotulo": "PROMPT",
+ "gancho": "O que fazer de janta, de novo?",
+ "texto": "Peça para a IA planejar a semana e montar a lista de compras.",
+ "codigo": "Monte jantares para 5 dias,\npara [2 pessoas], até 30 min.\nUse o que já tenho: [itens].\nNo fim, lista de compras\npor seção do mercado.",
+ "linguagem": "Prompt",
+ "apoio": "Você decide uma vez só e vai ao mercado uma vez só, aproveitando o que já está na geladeira.",
+ "fim": "Mande para quem divide a casa (e a dúvida da janta) com você."}]}

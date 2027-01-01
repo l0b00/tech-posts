@@ -1,0 +1,6 @@
+{"formato": "story", "slides": [{"tipo": "story", "rotulo": "Dica rápida",
+ "gancho": "Olha essa dica para quando a conversa com a IA fica longa demais:",
+ "texto": "Peça um resumo e continue num chat novo",
+ "codigo": "Resuma em tópicos o que já\ndecidimos e o que falta fazer,\npara eu colar num chat novo.",
+ "linguagem": "Prompt",
+ "apoio": "Em conversa muito longa, a IA começa a esquecer o começo. No chat novo, ela parte só do que importa."}]}

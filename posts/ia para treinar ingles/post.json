@@ -1,0 +1,12 @@
+{
+ "slides": [
+  {"tipo": "capa", "rotulo": "IA nos estudos", "titulo": "Inglês na lista de metas de 2027 de novo?", "subtitulo": "Use a IA como parceira de conversa: 10 minutos por dia, no seu nível e sobre a sua vida real."},
+  {"tipo": "texto", "titulo": "O problema", "corpo": "Você entende uma série com legenda, mas trava na hora de falar ou escrever.\n\nAula de gramática não resolve isso. O que falta é praticar, errar e ser corrigido, sem vergonha e sem marcar horário.\n\nÉ exatamente aí que a IA ajuda."},
+  {"tipo": "texto", "titulo": "Por que funciona", "corpo": "A IA conversa no ritmo que você pedir, sobre o assunto que você escolher, a qualquer hora.\n\nEla ajusta o vocabulário ao seu nível e explica cada erro em português.\n\nE como não há ninguém olhando, você arrisca frases que não arriscaria numa aula."},
+  {"tipo": "texto", "titulo": "Como fazer, passo a passo", "corpo": "1. Diga o seu nível e o seu objetivo (trabalho, viagem, entrevista).\n\n2. Escolha uma situação real para a conversa.\n\n3. Peça as correções só no fim, para não quebrar o ritmo.\n\n4. Guarde a lista de erros e comece o dia seguinte por ela."},
+  {"tipo": "codigo", "titulo": "Prompt pronto", "linguagem": "Prompt", "codigo": "Quero treinar inglês. Meu nível é\n[básico/intermediário] e meu objetivo\né [trabalho]. Converse comigo sobre\n[uma reunião], uma pergunta por vez.\nNo fim, liste meus erros com a\nforma certa e explique em português.", "legenda": "Troque o que está entre colchetes. No app, use o modo de voz para treinar a fala."},
+  {"tipo": "texto", "titulo": "Exemplo prático", "corpo": "A Marina tem entrevista em inglês em fevereiro.\n\nTodo dia, pede para a IA fazer o papel do recrutador e responde por voz.\n\nNo fim, recebe os 3 erros que mais repetiu (como \"I have 5 years in\" em vez de \"I have 5 years of experience in\") e treina de novo só essas respostas."},
+  {"tipo": "texto", "titulo": "Cuidados", "corpo": "• A IA também erra: em expressão que soar estranha, confira num dicionário.\n\n• Ela tende a ser gentil demais; peça: \"corrija tudo, sem poupar\".\n\n• Não substitui conversar com pessoas; use como treino entre uma e outra.\n\n• Constância vale mais que tempo: 10 minutos por dia rendem mais que 2 horas no sábado."},
+  {"tipo": "fim", "texto": "Salve para começar hoje e mande para quem colocou inglês na lista de metas (de novo)."}
+ ]
+}

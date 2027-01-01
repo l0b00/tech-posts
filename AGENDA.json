@@ -1122,5 +1122,57 @@
   "midia": [
    "stories/chamada o que e um llm/story.mp4"
   ]
+ },
+ {
+  "id": "post ia para treinar ingles",
+  "quando": "2027-01-01T08:00:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/ia para treinar ingles/slide_1.jpg",
+   "posts/ia para treinar ingles/slide_2.jpg",
+   "posts/ia para treinar ingles/slide_3.jpg",
+   "posts/ia para treinar ingles/slide_4.jpg",
+   "posts/ia para treinar ingles/slide_5.jpg",
+   "posts/ia para treinar ingles/slide_6.jpg",
+   "posts/ia para treinar ingles/slide_7.jpg",
+   "posts/ia para treinar ingles/slide_8.jpg"
+  ],
+  "legenda": "IA para treinar inglês: 10 minutos por dia de conversa no seu nível, sobre a sua vida real.\n\nInglês entrou na lista de metas de 2027 (de novo)? O que costuma faltar não é gramática, é praticar, errar e ser corrigido sem vergonha e sem marcar horário.\n\nA IA faz o papel de parceira de conversa: fala sobre o assunto que você escolher, ajusta o vocabulário ao seu nível e, no fim, lista seus erros com a forma certa, explicados em português.\n\nArraste para ver o passo a passo, o prompt pronto, o exemplo da Marina treinando para uma entrevista e os cuidados.\n\nSalve para começar hoje e mande para quem colocou inglês na lista de metas (de novo).\n\nQual situação você mais quer treinar em inglês: trabalho, viagem ou entrevista?\n\n#inteligenciaartificial #aprenderingles #ianosestudos #dicasdeia #metas2027"
+ },
+ {
+  "id": "reel prompt cardapio da semana",
+  "quando": "2027-01-01T10:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/prompt cardapio da semana/reel.mp4",
+   "reels/prompt cardapio da semana/capa.jpg"
+  ],
+  "legenda": "Prompt para planejar os jantares da semana e já sair com a lista de compras.\n\nTodo fim de tarde a mesma dúvida: o que fazer de janta? E aí vem a ida ao mercado no meio da semana e a comida esquecida no fundo da geladeira.\n\nDiga para a IA quantas pessoas, quanto tempo você tem e o que já está em casa. Ela monta 5 jantares e uma lista de compras separada por seção do mercado. Se não gostar de um prato, peça para trocar só ele.\n\nMande para quem divide a casa (e a dúvida da janta) com você.\n\nQual é o jantar que mais se repete aí na sua casa?\n\n#inteligenciaartificial #promptsdeia #dicasdeia #iadodiaadia #organizacao"
+ },
+ {
+  "id": "story resumo para chat novo",
+  "quando": "2027-01-01T12:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/resumo para chat novo/story.mp4"
+  ]
+ },
+ {
+  "id": "reel playstation treina ia com seus dados",
+  "quando": "2027-01-01T18:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/playstation treina ia com seus dados/reel.mp4",
+   "reels/playstation treina ia com seus dados/capa.jpg"
+  ],
+  "legenda": "PlayStation e IA: a nova política de privacidade da Sony permite treinar IA com os dados dos jogadores.\n\nNos últimos dias, donos de PlayStation receberam um e-mail sobre a \"atualização global da política de privacidade\". O texto diz que a mudança já vale desde 29/09/2026 e que você não precisa fazer nada.\n\nNa prática: a política passou a permitir o uso de dados pessoais para desenvolver e treinar IA, e não há uma opção para recusar esse uso específico. A lista de dados coletados inclui conta, gravações e ações nos jogos, mensagens e chamadas ao suporte. A versão em português, válida no Brasil, traz o mesmo trecho.\n\nO que dá para fazer: limitar parte da coleta (dados do aparelho, transcrição de voz, anúncios personalizados) nas configurações de privacidade da conta. A Sony não diz se isso tira seus dados do treino. Pela LGPD, você pode pedir acesso aos dados que a empresa tem sobre você.\n\nMande para aquele amigo que vive no PlayStation.\n\nVocê lê esses e-mails de \"atualizamos nossa política\" ou apaga direto?\n\nFonte: PC Gamer e política de privacidade da PlayStation (Brasil)\n\n#inteligenciaartificial #privacidade #playstation #noticiasdeia #lgpd"
+ },
+ {
+  "id": "story chamada playstation ia",
+  "quando": "2027-01-01T20:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada playstation ia/story.mp4"
+  ]
  }
 ]
