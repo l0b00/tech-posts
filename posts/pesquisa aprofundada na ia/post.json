@@ -1,0 +1,12 @@
+{
+ "slides": [
+  {"tipo": "capa", "rotulo": "IA: ferramentas", "titulo": "Pesquisa que levaria uma tarde? A IA faz em minutos", "subtitulo": "O modo de pesquisa aprofundada lê dezenas de sites e entrega um relatório com fontes. Veja como pedir direito."},
+  {"tipo": "texto", "titulo": "O problema", "corpo": "Você precisa comparar opções, entender um assunto novo ou levantar dados.\n\nAbre 20 abas, lê tudo pela metade e perde o fio.\n\nNo chat comum, a IA responde rápido, mas com poucas fontes e, às vezes, de memória e desatualizada."},
+  {"tipo": "texto", "titulo": "O que é", "corpo": "É um modo em que a IA planeja a busca, lê muitas páginas, cruza as informações e monta um relatório com os links.\n\nAparece como Deep Research ou Pesquisa no ChatGPT, no Gemini e no Claude.\n\nLeva alguns minutos, e alguns planos limitam quantas vezes dá para usar."},
+  {"tipo": "texto", "titulo": "Como pedir, passo a passo", "corpo": "1. Diga o objetivo e a decisão que você vai tomar.\n\n2. Defina o recorte: país, período e tipo de fonte.\n\n3. Diga o formato: tabela, tópicos, tamanho.\n\n4. Responda às perguntas que ela fizer antes de começar. É aí que a pesquisa acerta o alvo."},
+  {"tipo": "codigo", "titulo": "Prompt pronto", "linguagem": "Prompt", "codigo": "Pesquise [tema] para me ajudar\na decidir [decisão].\nFoque no Brasil e em fontes\ndos últimos 12 meses.\nEntregue: resumo de 5 linhas,\ntabela comparativa e links.\nAponte onde as fontes discordam.", "legenda": "Troque o que está entre colchetes e ative o modo de pesquisa antes de enviar."},
+  {"tipo": "texto", "titulo": "Exemplo prático", "corpo": "O Lucas precisa trocar o notebook do trabalho e tem R$ 5 mil.\n\nPediu uma pesquisa de modelos à venda no Brasil, com foco em bateria e tela.\n\nRecebeu uma tabela com 5 opções, prós e contras e o link de cada análise. Em vez de uma tarde de abas, gastou 15 minutos conferindo os 2 finalistas."},
+  {"tipo": "texto", "titulo": "Cuidados", "corpo": "• O relatório parece completo, mas pode usar fonte fraca ou ler algo errado: abra os links dos números que importam.\n\n• Preço e estoque mudam rápido: confira na loja.\n\n• Para pergunta simples, o chat comum basta.\n\n• Não coloque dados sigilosos da empresa no pedido."},
+  {"tipo": "fim", "texto": "Salve para a próxima pesquisa e mande para quem ainda vive com 20 abas abertas."}
+ ]
+}

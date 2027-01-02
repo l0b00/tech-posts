@@ -1,0 +1,6 @@
+{"formato": "story", "slides": [{"tipo": "story", "rotulo": "Dica rápida",
+ "gancho": "Olha essa dica para quando a resposta da IA vem longa demais:",
+ "texto": "Peça a conclusão na primeira linha",
+ "codigo": "Comece pela resposta direta,\nem uma frase. Depois explique\nsó o que for necessário.",
+ "linguagem": "Prompt",
+ "apoio": "Você lê o principal em 2 segundos e decide se precisa do resto. Ótimo para dúvida rápida no meio do trabalho."}]}

@@ -1174,5 +1174,57 @@
   "midia": [
    "stories/chamada playstation ia/story.mp4"
   ]
+ },
+ {
+  "id": "post pesquisa aprofundada na ia",
+  "quando": "2027-01-02T08:00:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/pesquisa aprofundada na ia/slide_1.jpg",
+   "posts/pesquisa aprofundada na ia/slide_2.jpg",
+   "posts/pesquisa aprofundada na ia/slide_3.jpg",
+   "posts/pesquisa aprofundada na ia/slide_4.jpg",
+   "posts/pesquisa aprofundada na ia/slide_5.jpg",
+   "posts/pesquisa aprofundada na ia/slide_6.jpg",
+   "posts/pesquisa aprofundada na ia/slide_7.jpg",
+   "posts/pesquisa aprofundada na ia/slide_8.jpg"
+  ],
+  "legenda": "Pesquisa aprofundada na IA: o relatório com fontes que levaria uma tarde sai em minutos.\n\nComparar opções ou entender um assunto novo costuma virar 20 abas abertas, tudo lido pela metade. E no chat comum a IA responde rápido, mas com poucas fontes e às vezes de memória.\n\nO modo de pesquisa aprofundada (Deep Research ou Pesquisa, no ChatGPT, no Gemini e no Claude) planeja a busca, lê dezenas de páginas e monta um relatório com os links. O segredo é dizer o objetivo, o recorte e o formato.\n\nArraste para ver o passo a passo, o prompt pronto, o exemplo do Lucas escolhendo notebook e os cuidados.\n\nSalve para a próxima pesquisa e mande para quem ainda vive com 20 abas abertas.\n\nQual foi a última coisa que você pesquisou por horas e podia ter pedido para a IA?\n\n#inteligenciaartificial #pesquisacomia #ferramentasdeia #dicasdeia #produtividade"
+ },
+ {
+  "id": "reel prompt negociar plano",
+  "quando": "2027-01-02T10:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/prompt negociar plano/reel.mp4",
+   "reels/prompt negociar plano/capa.jpg"
+  ],
+  "legenda": "Prompt para negociar ou cancelar um plano sem cair na primeira oferta.\n\nJaneiro é mês de rever contas, e a ligação para a operadora costuma ser aquela: nervosismo, atendente com resposta pronta e você aceitando o primeiro desconto que aparece.\n\nAntes de ligar, peça para a IA montar o roteiro: o que pedir, o que responder quando vier a primeira oferta e em que ponto vale cancelar. Diga quanto paga hoje e o que você realmente usa. Se quiser, peça também uma versão curta para mandar pelo chat do atendimento.\n\nMande para quem vive reclamando do valor da internet.\n\nQual plano você mais quer reduzir este ano?\n\n#inteligenciaartificial #promptsdeia #dicasdeia #iadodiaadia #economia"
+ },
+ {
+  "id": "reel chatgpt desktop enviou codigo",
+  "quando": "2027-01-02T18:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/chatgpt desktop enviou codigo/reel.mp4",
+   "reels/chatgpt desktop enviou codigo/capa.jpg"
+  ],
+  "legenda": "ChatGPT no computador: o app enviou código local para a OpenAI mesmo com as opções de privacidade desligadas.\n\nEm 31/12, o pesquisador Clark Holton mostrou que o app do ChatGPT/Codex para computador, quando aberto numa pasta com Git, mandava para um servidor de análise da OpenAI as alterações ainda não salvas no Git e arquivos novos que não estavam no .gitignore, incluindo, num teste, um .env.local com credenciais. Isso acontecia mesmo com \"Melhorar o modelo para todos\" e a análise de uso desligados.\n\nA OpenAI confirmou o erro (que vinha de uma atualização de junho), diz que desativou o recurso, descarta esses dados e que eles não foram usados para treino. Conversas fora de pastas com Git não foram afetadas.\n\nO que fazer: atualize o app; rode \"git status --short\" nos projetos que abriu nele para ver o que estava pendente; troque chaves, tokens e senhas que estavam nesses arquivos; e coloque arquivos .env no .gitignore. Se o código é de cliente ou da empresa, avise a segurança.\n\nMande para o dev que usa o ChatGPT no computador.\n\nVocê deixa senhas e chaves em arquivo .env dentro do projeto?\n\nFonte: The Decoder\n\n#inteligenciaartificial #chatgpt #programacao #seguranca #noticiasdeia"
+ },
+ {
+  "id": "story conclusao na primeira linha",
+  "quando": "2027-01-02T12:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/conclusao na primeira linha/story.mp4"
+  ]
+ },
+ {
+  "id": "story chamada chatgpt desktop codigo",
+  "quando": "2027-01-02T20:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada chatgpt desktop codigo/story.mp4"
+  ]
  }
 ]

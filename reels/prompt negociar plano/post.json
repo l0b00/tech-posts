@@ -1,0 +1,7 @@
+{"formato": "reel", "duracao": 19, "slides": [{"tipo": "reel", "rotulo": "PROMPT",
+ "gancho": "Vai ligar para cancelar o plano?",
+ "texto": "Peça para a IA montar o roteiro da conversa antes de ligar.",
+ "codigo": "Quero reduzir [meu plano de\ninternet], que custa [R$ X].\nMonte um roteiro curto: o que\npedir, o que responder à 1ª\noferta e quando cancelar.",
+ "linguagem": "Prompt",
+ "apoio": "Você liga sabendo o que quer e não aceita a primeira oferta só por nervosismo.",
+ "fim": "Mande para quem vive reclamando do valor da internet."}]}

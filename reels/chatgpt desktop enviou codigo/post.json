@@ -1,0 +1,7 @@
+{"formato": "reel", "duracao": 19, "slides": [{"tipo": "reel", "rotulo": "NOTÍCIA",
+ "gancho": "O ChatGPT do PC enviou seu código?",
+ "texto": "O app do ChatGPT/Codex para computador mandou código local à OpenAI, mesmo com a privacidade desligada.",
+ "codigo": "git status --short",
+ "linguagem": "Terminal",
+ "apoio": "Só em pastas com Git; a OpenAI diz que corrigiu, mas troque chaves e senhas que estavam nesses arquivos. Fonte: The Decoder",
+ "fim": "Mande para o dev que usa o ChatGPT no computador."}]}
